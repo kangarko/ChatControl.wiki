@@ -1,9 +1,20 @@
-Rules are regular expressions tested against every message and, when matched, they can execute numerous operators you define.
+Rules are regular expressions tested against every message and, when matched, they can execute numerous operators you define. The rules/ folder contains files for all aspects of the game, with rules in the global file being applied for everything. 
 
-The rules/ folder contains files for all aspects of the game, with rules in the global file being applied for everything. 
+You can remove/edit everything in rules/ as you wish. We apply rules from top to bottom order.¨
 
-You can remove/edit everything in rules/ as you wish.
-We apply rules from top to bottom order.
+Rules are not only used to match [advertisements](https://mineacademy.org) in messages, swear words and other prohibited stuff, but so much more. You can send custom messages based on player chat or command output and replace 10s of other plugins with our unique rules system.
+
+## Group captures
+
+The plugin supports regex capturing groups and it is possible to refer to them in other operators with `$<number>`. TIP: If the `$1` is not displaying relevant information, use `$0` instead.
+
+Don't forget to define groups by `()` brackets in your matching expressions!
+
+Example:
+````
+match (You are being teleported to) (.*)
+then rewrite You have been moved to . Do /spawn to get back.
+````
 
 ## Operators:
 For operators, the `<>` parameters are must-have whereas the `[]` ones are optional.
