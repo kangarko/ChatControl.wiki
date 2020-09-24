@@ -1,0 +1,1 @@
+© MineAcademy.org | [Learn To Code Your Own Minecraft Plugins.](https://mineacademy.org)
