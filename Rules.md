@@ -104,6 +104,14 @@ ignore type sign|book|anvil
 ### `ignore script <javascript returning a boolean>`
 See "require script", except that, if this script here returns true, the rule will not be applied.
 
+### `ignore command <command>`
+Ignore the given command labels. Use | to separate multiple labels to ignore.
+
+Example:
+````
+ignore command /register|/reg|/r
+````
+
 ### `ignore gamemode <survival/creative/adventure/spectate>`
 If sender has the given gamemode, the rule will not apply for him. You can use | to specify multiple gamemodes to ignore.
 
