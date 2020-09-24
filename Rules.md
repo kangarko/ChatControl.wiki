@@ -179,12 +179,15 @@ Example:
 then sound ENTITY_ARROW_HIT_PLAYER 1.0 0.1
 ````
 
-### `then notify <permission> <message>`
+### `then notify <permission> <message or format>`
 Send the given message to every other player on your network/server that has the given permission. Used for staff notifications.
+
+You can also specify a format name there to be used.
 
 Example:
 ````
 then notify chatcontrol.rules.swear &8[&4{rule_name} violation&8] &c{player} wrote: {message}
+then notify chatcontrol.rules.ad Ad_Info
 ````
 
 ### `then fine <amount>`
