@@ -242,6 +242,14 @@ Example:
 then deny
 ````
 
+### `dont verbose`
+If you have Rules.Verbose enabled in settings.yml, the rule won't be shown in the console.
+
+Example:
+````
+dont verbose
+````
+
 ### `dont log`
 If you have Log enabled in settings.yml, the rule won't be logged.
 
