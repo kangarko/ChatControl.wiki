@@ -286,3 +286,11 @@ Example:
 ````
 dont log
 ````
+
+### `disabled`
+This operator makes the rule disabled. It is used by the "/chatcontrol rule toggle" command.
+
+Example:
+````
+disabled
+````
