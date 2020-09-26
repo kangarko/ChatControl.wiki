@@ -4,7 +4,17 @@ You can remove/edit everything in rules/ as you wish. We apply rules from top to
 
 Rules are not only used to match [advertisements](https://mineacademy.org) in messages, swear words and other prohibited stuff, but so much more. You can send custom messages based on player chat or command output and replace 10s of other plugins with our unique rules system.
 
-## Group captures
+## Groups
+
+You can bulk the operators below together in groups.rs file and then use `group <group name>` to run them from multiple rules. That way, you can deal with of 100s swear words easily without having to copy-paste operators under every rule.
+
+## Imports
+
+Every rule .rs file can import rules from other rs files (except from groups.rs) by using the follow operator below. You can add multiple operators if you wish, but you cannot create your own files.
+
+`@import <rule type>`
+
+## Regular expression group captures
 
 The plugin supports regex capturing groups and it is possible to refer to them in other operators with `$<number>`. TIP: If the `$1` is not displaying relevant information, use `$0` instead.
 
