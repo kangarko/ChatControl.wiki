@@ -253,6 +253,14 @@ Example:
 then deny
 ````
 
+### `then deny silently`
+Prevent the message from appearing for others but send it to sender, making him believe it was really sent out. Useful for blocking ads so that the player will not continue to spam them but will believe his advertisement has been seen (where in reality only admins have seen it and can take proper massive action).
+
+Example:
+````
+then deny silently
+````
+
 ### `dont verbose`
 If you have Rules.Verbose enabled in settings.yml, the rule won't be shown in the console.
 
