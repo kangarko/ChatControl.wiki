@@ -159,7 +159,7 @@ ignore world anarchy|anarchy _nether|anarchy _the_end
 ````
 
 ### `ignore region <region name>`
-If sender is the given region(s), bypass the rule. Use | to separate multiple worlds to ignore.
+If sender is the given region(s), bypass the rule. Use | to separate multiple regions to ignore.
 
 Example:
 ````
