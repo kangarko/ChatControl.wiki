@@ -89,6 +89,24 @@ require script {sender_is_player}
 require script player.getHandle().ping > 10
 ````
 
+### `require world <world name>`
+If sender is not within any of the given world(s), ignore the rule. Use | to separate multiple worlds to ignore.
+
+Example:
+````
+require world flat
+require world flat|flat_nether
+````
+
+### `require region <region name>`
+If sender is not within any of the given region(s), ignore the rule. Use | to separate multiple regions to ignore.
+
+Example:
+````
+require region warzone
+require region warzone|peacezone
+````
+
 ### `ignore perm <permission>`
 A permission the sender will have to bypass the rule.
 
@@ -138,6 +156,15 @@ Example:
 ````
 ignore world anarchy
 ignore world anarchy|anarchy _nether|anarchy _the_end
+````
+
+### `ignore region <region name>`
+If sender is the given region(s), bypass the rule. Use | to separate multiple worlds to ignore.
+
+Example:
+````
+ignore region warzone
+ignore region warzone|peacezone
 ````
 
 ### `ignore channel <channel names>`
