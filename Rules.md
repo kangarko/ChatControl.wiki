@@ -271,8 +271,10 @@ Commands that will be executed in the given order as the sender, with his permis
 ### `then console <command1|command2>`
 Commands that will be executed in the given order from the console, with server privileges. Use | to define multiple commands, and use the `{player}` variable to get the player.
 
-### `then bungeeconsole <command1|command2>`
+### `then bungeeconsole <server> <command1|command2>`
 Commands that will be sent to BungeeCord to be executed. Use | to define multiple commands, and use the `{player}` variable to get the player.
+
+The server variable can either be "bungee" (so we run the command on BungeeCord), or a name of another server where the command should be forwarded.
 
 ### `then abort`
 Stop processing rules that follow after this one. We process rules from top to bottom of your files.
