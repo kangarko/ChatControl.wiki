@@ -9,7 +9,7 @@ Making ChatControl would be impossible without such an amazing community we have
 * [Angel Avila](https://github.com/AngellitoX), for supporting me when times were tough, helping people out in the Issues section, testing and debugging issues and making contributions to ChatControl for a long time now. Congratulations to world's #1 MC server in Mexico! 
 * [tr7zw](https://github.com/tr7zw), the creator of NBTAPI, thanks to his open source library and gracious permission our plugins support old Minecraft versions such as 1.7.10 and 1.8.8.
 * [Bastian Oppermann](https://bstats.org) from bstats.org, making it possible for us to see how many people are using our product.
-* An of course md_5 (Michael) and Aikar that made the Spigot and subsequently Paper, on which ChatControl runs today possible!
+* An of course md_5 (Michael), all the people from SpigotMC, and Aikar that made the Spigot and subsequently Paper, both on which ChatControl runs today, possible!
 
 Thanks to people below, which spent hundreds of hours hanging in the Issues section, reporting bugs and dealing with things I missed, bugs I left out and flaws that needed attention, or sharing their ideas and suggestions to make ChatControl better, thanks to their honest feedback and criticism I was able to make ChatControl what it is today. Thank you! 👍 
 
