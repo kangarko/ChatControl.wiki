@@ -1,6 +1,6 @@
 By using any of "MineAcademy products" such as ChatControl, Boss, CoreArena, Confiscate, Winter and others (hereafter "products" you are agreeing and acknowledging that you have read and understood to the following terms and conditions.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+### PLEASE READ THIS PAGE IN FULL. IT WILL ONLY TAKE A FEW MINUTES.
 
 **Distribution of paid products is not allowed**: You are not allowed to distribute the products. This applies both to the binaries or any sources. Illegal distribution can lead to legal action.
 
@@ -19,3 +19,5 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 **Price changes:** Prices of products can change for new buyers. This can be either through sales or increase of prices due to feature updates.
 
 **End of life:** While this is not something I want - there is the possibility that products will reach an end of life (EOL). This will in my best efforts be announced 1-3 months beforehand.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
