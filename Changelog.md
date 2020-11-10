@@ -46,6 +46,7 @@ Other than that, I'd like to invite you to use this release and hope it will con
 
 ## What's New
 
+* **Major** | Changed how chat works. From now on, we only have channels. That means that the original chat formatting without channels, admin chat and bungee chat has been removed. You can use channels to replace these features completely, and much more. This also prevent us from having to maintain four formatting systems, a task prone to bugs and instabilities. You can totally only have 1 channel and force everyone into it like you would previously with chat formatting.
 * **Major** | Removing chat messages! Using a special chat format found in format/chat.yml file. Yes, this will also remove the message from BungeeCord and even Discord!
 * **Major** | Added mail system using books, which can also be used as a ticket system. Players can also set an expirable auto-responder.
 * **Major** | Added player-customizable nicks, prefixes and suffixes via "/chc tag". Most people will want to create their own /nick command, you can do it under 30 seconds in your commands.yml file. And yes, RULES ARE SUPPORTED so you can prevent inappropriate tags with EASE.
