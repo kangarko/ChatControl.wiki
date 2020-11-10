@@ -27,6 +27,8 @@ Thanks to people below, which spent hundreds of hours hanging in the Issues sect
 * [Mc_Coco](https://github.com/coco0325)
 * [KasearMC](https://github.com/KasearMC)
 
+If I forgot someone please contact me at matej(at)mineacademy.org!
+
 ## Preamble: Our Vision
 
 When making this version I had to tackle three key factors: Make the plugin simple, fast and reliable. Simple, meaning easy-to-use, intuitive design. Fast, meaning high performance with minimal impact on server resources. Reliable, meaning well-tested and free from major bugs and errors.
