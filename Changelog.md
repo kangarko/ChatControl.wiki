@@ -92,6 +92,10 @@ Other than that, I'd like to invite you to use this release and hope it will con
 
 And of course tons of bug fixes and under-the-hood improvements! 
 
+## Upgrading
+
+If you're coming from ChatControl Free, unfortunately you'd have to reset your configuration. If you're coming from ChatControl 8, we offer almost automatic easy migration. See [Upgrading](Upgrading) for more information.
+
 Lines of code:
 ```
 ChatControl: 24 568
