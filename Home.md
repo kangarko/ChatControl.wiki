@@ -1,3 +1,5 @@
+# WORK IN PROGRESS - DO NOT REPORT BROKEN WIKI ARTICLES SINCE WE ARE YET WRITING THOSE
+
 Welcome to the ChatControl Wiki! This documentation covers everything from first using ChatControl to advanced tactics and configurations. You're at the right place to learn how to use our plugin to its fullest potential, fast.
 
 # Before You Buy
@@ -27,7 +29,7 @@ Using your favorite permission plugin you can customize behavior for trusted pla
 
 # Troubleshooting
 
-### [Common Issues](Common Issues)
+### [Common Issues](Common-Issues)
 Most common issues and how to fix them easily. Also contains general information on how to keep plugin maintained and how to avoid issues in the future.
 
 ### [Listener Priorities](Listener-Priorities)
