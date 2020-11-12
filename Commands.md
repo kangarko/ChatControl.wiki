@@ -23,8 +23,117 @@ You can also view the required permission directly in the error message when you
 ![Commands 1](https://i.imgur.com/qLdHToR.png)
 ![Commands 2](https://i.imgur.com/vBqSQLz.png)
 
-To see how a command works and how it can be used, simply hover your mouse over it and additional information will follow. On Minecraft <1.7.10, these information are printed directly in the chat.
+To see more on how commands works and how it can be used, simply hover your mouse over it and additional information will follow. On Minecraft <1.7.10, these information are printed directly in the chat.
+
+### /chc announce
+Send any message to everyone on your server, BungeeCord or Redis network. You can send a chat message, title, boss bar, action bar, toast or even json.
+
+### /chc book
+Create a custom book. You can then read this book by yourself or for other players, using this command, or in chat formatting such as: "Click [here] to read server rules." or in [Rules](rules).
+
+### /chc clear
+Clear the game chat. You can specify the parameters -a for anonymous clearance (hides who cleared it) or -s to avoid announcing anything. BungeeCord is supported. You can also give a clear reason.
+
+### /chc color
+Set yourself a custom chat color and decoration. You can set this via command for yourself or other players or via a GUI menu. For Minecraft 1.16+ we support RGB color codes using HEX such as "#CCDD99".
+
+### /chc debug
+If you want to report a bug, run this command. It will compile all files into a single ZIP file that you can then upload to GitHub when creating an Issue. We remove your MySQL password and other sensitive data.
+
+### /chc forward
+Send any command to be executed on BungeeCord or even on another server.
+
+### /chc info
+Utility command to view player nicks, view saved player data, parse variables to test them or view if player is a newcomer. Newly connected players can have different rules such as longer antispam delays, see [Newcomer](Newcomer).
+
+### /chc inspect
+An excellent tool for power users to decompile Java classes in any plugin or the server itself, or view content of any file or folder on your server.
+
+### /chc log
+Discover what happened in game such as player messages, commands, what books were written, what mails were sent, what private messages were exchanged and much more. With a powerful filtering such as "/chc log all by:kangarko in:1h".
+
+### /chc message
+Manipulate player join, quit, death messages or with timed message broadcasts without leaving the game.
+
+### /chc migrate
+Import or export data from previous ChatControl version or from/to MySQL.
+
+### /chc permissions
+View all permissions the plugin has, what permissions you have and what are given by default.
+
+### /chc points
+Manipulate player warning points. Players can receive punishment points for doing certain things such as spamming or cursing (configurable). We execute certain actions such as mute/kick when they exceed a certain amount of points. Points can be grouped into sets such as "light-swears", "hard-swears", "spam" etc.
+
+### /chc region
+Place 3D regions in the world you can then use in rules using the "require region" or "ignore region" operators, see [Rules](Rules). For example, you can make stricter antispam in your spawn area. Or you can write a rule that completely prevents writing something in your PvP arenas.
+
+### /chc reload
+Reloads the plugin and its configuration. Some things by their nature, such as listener priorities, console filtering etc. cannot be reloaded. PlugMan is unsupported and may break. Please only use /chc reload and restart as soon as possible.
+
+### /chc rule
+Add, import, list, reload or toggle chat filters. A filter, called a rule, is a simple way to catch ANYTHING in your chat, commands, signs, items, books or even server packets and execute actions on it. Such as by typing "apple" player receives a warning. This is used against spam, swears, ads, also to stop bots, or even creating entire help systems, chat bots or new plugin commands (like Skript). See [Rules](Rules).
+
+### /chc script
+Execute a JavaScript script in game. You can use the "player" variable to get the Bukkit player instance. This makes getting NMS stuff easy without having to import the X_R1 packages such as you can type: "player.getHandle().ping" and we will return ping from the NMS class EntityPlayer!
+
+### /chc tag
+Admin command for setting custom nick, prefix or suffix for players. BungeeCord is supported. You can also list offline players' nicks, prefixes and suffixes!
+
+### /chc tour
+A quick tour on getting started with ChatControl, or migrating from a previous version.
 
 # Channels Commands
 
 ![Channels](https://i.imgur.com/4vQzQoj.png)
+
+### /ch join
+Join a player a chat channel in a certain mode, either to write or to read it. BungeeCord is supported.
+
+### /ch leave
+Leave a player (even on BungeeCord) from a chat channel.
+
+### /ch list
+List players in channels. BungeeCord is supported.
+
+### /ch send
+Send message to a channel even if you are not joined in it.
+
+### /ch sendas
+Send message to a channel as someone else. Great for automating, or simply trolling.
+
+# Base Plugin Commands
+
+The following commands don't have a prefix such as /chc or /ch.
+
+### /ignore
+Stop viewing a player's chat messages, toggle ignore for other players or list all ignored players. You can also ban ignored players sending you private messages. 
+
+### /list 
+See who's online on your server or BungeeCord, nicely sorted by any key you define, such as player rank, prefix, the weather, politics etc.
+
+### /mail
+Send long messages in a book form to players, even offline players. Supports advanced features such as auto-responder, forwarding, and inbox/archive folder.
+
+### /me
+Send a formatted message to chat. What else do you need to know? /me is FAPPING right now
+
+### /motd
+When players join, you can configure what message they will receive as a greeting. Use this command to send this message again to anyone.
+
+### /mute
+Mute a player, a channel or the whole server for a given period, with an optional reason. We also prevent join/quit/death messages appearing during mute, prevent private messages, mails, and even certain commands you specify when server or player is muted.
+
+### /reply 
+Reply to a private message, even on BungeeCord or even reply to console.
+
+### /spy 
+See what players are chatting that's outside your reach, such as channels you are not joined in, private messages, books, signs, commands, etc. Toggle via command or a beautiful GUI.
+
+### /tag
+Set yourself a custom nick, prefix or suffix.
+
+### /tell
+Send a private message to a player.
+
+### /toggle
+Disable receiving a certain player message: join, quit, kick or death. You can enable players to disable seeing death messages, or timed messages announcements for example...
