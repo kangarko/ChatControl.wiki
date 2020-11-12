@@ -1,6 +1,6 @@
 ## The Plus Letter And Trailing Space Removal
 
-Everyone knows how frustrating is to end up with trailing spaces if you want to show a factions prefix but a player doesn't have any faction "[VIP]  kangarko: Hi!".
+Everyone knows how frustrating is to end up with trailing spaces if you want to show a factions prefix but a player doesn't have any faction `[VIP]  kangarko: Hi!`.
 
 That's why we made all variables support the "+" operators in front, or at the end of them. Even PlaceholderAPI variables are supported. 
 
