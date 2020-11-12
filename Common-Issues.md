@@ -6,7 +6,9 @@ Here's a list of all of the most "popular" problems and solutions that people ha
 
 2. Plugin saves files in **UTF-8** format. WordPad or Notepad on Windows WILL break them. Use Notepad++ or Sublime Text. You can test different UTF-8 encodings until you find one that works.
 
-3. Read our Wiki. Takes 10 minutes but will save you 2 hours and more.
+3. Do not use PlugMan. Do a clean restart if having issues.
+
+4. Read our Wiki. Takes 10 minutes but will save you 2 hours and more.
 
 ***
 
