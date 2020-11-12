@@ -1,6 +1,6 @@
 Welcome to the ChatControl Wiki! This documentation covers everything from first using ChatControl to advanced tactics and configurations. You're at the right place to learn how to use our plugin to its fullest potential, fast.
 
-## Before You Buy
+# Before You Buy
 
 ### [Compatibility](Compatibility)
 See what is required to run ChatControl properly.
@@ -8,7 +8,7 @@ See what is required to run ChatControl properly.
 ### [Changelog](Changelog)
 What's new between ChatControl 8 and ChatControl 10 and how to upgrade. We skipped the 9th generation intentionally.
 
-## The Basics
+# The Basics
 
 ### [Installation](Installation)
 Installation is pretty straightforward, but there are some small things you should keep in mind. 
@@ -25,7 +25,7 @@ Commands are key essentials to expand the functionality of ChatControl and make 
 ### [Permissions](Permissions)
 Using your favorite permission plugin you can customize behavior for trusted players or administrators. Click the section to view all available permissions.
 
-## Troubleshooting
+# Troubleshooting
 
 ### [Common Issues](Frequently-Asked-Questions#problems-and-solutions)
 Most common issues and how to fix them easily. Also contains general information on how to keep plugin maintained and how to avoid issues in the future.
@@ -33,5 +33,5 @@ Most common issues and how to fix them easily. Also contains general information
 ### [Listener Priorities](Listener-Priorities)
 A very common issue with other chat-related plugins is that they override our features or cause duplicate messages, or no messages at all. Using Towny/EssentialsChat/etc. or even BanManager or others? See this article on how to fix issues.
 
-## Questions?
+# Questions?
 We kindly welcome your inquiries at the Issues section. Make sure you read [Getting Help the Right Way](Getting-Help-the-Right-Way) article first, because sending a well filled bug report will land you response the quickest.
