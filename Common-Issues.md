@@ -2,9 +2,11 @@ Here's a list of all of the most "popular" problems and solutions that people ha
 
 **PLEASE COMPLETE THE FOLLOWING STEPS WHEN HAVING ISSUES**
 
-* This sounds silly, but 99% of bugs are solved on the latest version. Use not only the latest ChatControl, BungeeControl but also ProtocolLib, Essentials etc. We're a tiny team and can't support outdated ChatControl versions what-so-ever.
+1. This sounds silly, but 99% of bugs are solved on the latest version. Use not only the latest ChatControl, BungeeControl but also ProtocolLib, Essentials etc. We're a tiny team and can't support outdated ChatControl versions what-so-ever.
 
-* Plugin saves files in **UTF-8** format. WordPad or Notepad on Windows WILL break them. Use Notepad++ or Sublime Text. You can test different UTF-8 encodings until you find one that works.
+2. Plugin saves files in **UTF-8** format. WordPad or Notepad on Windows WILL break them. Use Notepad++ or Sublime Text. You can test different UTF-8 encodings until you find one that works.
+
+3. Read our Wiki. Takes 10 minutes but will save you 2 hours and more.
 
 ***
 
