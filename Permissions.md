@@ -29,5 +29,5 @@ Some permissions are given to everyone by default, even non-OPs and basic player
 Some permissions are taken away by default, even that OPs won't have them (you have to see how that performs with your permission plugin).
 
 * **chatcontrol.spy.autoenable** We disable players starting to spy everything when they join, by default.
-* **chatcontrol.spy.autoenable** Even if you have "chatcontrol.bypass.range" we still prevent you from chatting across the entire world, if your channel has a Range option. That means you need to give yourself this permission explicitly to chat over your entire world and other connected worlds.
+* **chatcontrol.bypass.range.world** Even if you have "chatcontrol.bypass.range" we still prevent you from chatting across the entire world, if your channel has a Range option. That means you need to give yourself this permission explicitly to chat over your entire world and other connected worlds.
 
