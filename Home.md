@@ -27,7 +27,7 @@ Using your favorite permission plugin you can customize behavior for trusted pla
 
 # Troubleshooting
 
-### [Common Issues](Frequently-Asked-Questions#problems-and-solutions)
+### [Common Issues](Common Issues)
 Most common issues and how to fix them easily. Also contains general information on how to keep plugin maintained and how to avoid issues in the future.
 
 ### [Listener Priorities](Listener-Priorities)
