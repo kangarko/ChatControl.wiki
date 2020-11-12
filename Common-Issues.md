@@ -1,5 +1,11 @@
 Here's a list of all of the most "popular" problems and solutions that people have. Read this and save hours waiting for reply from our support team. If an issue is arising multiple times, we will change things in the plugin to prevent this.
 
+**PLEASE COMPLETE THE FOLLOWING STEPS WHEN HAVING ISSUES**
+
+* This sounds silly, but 99% of bugs are solved on the latest version. Use not only the latest ChatControl, BungeeControl but also ProtocolLib, Essentials etc. We're a tiny team and can't support outdated ChatControl versions what-so-ever.
+
+* Plugin saves files in **UTF-8** format. WordPad or Notepad on Windows WILL break them. Use Notepad++ or Sublime Text. You can test different UTF-8 encodings until you find one that works.
+
 ***
 
 # Critical Issues
@@ -7,7 +13,7 @@ Here's a list of all of the most "popular" problems and solutions that people ha
 ### Plugin won't start or shows up red in /plugins!
 Open a ticket and include a FULL STARTUP LOG from your server till it says 'Done!'. Upload it to pastebin.com and send it to us. Also include your PayPal transaction ID and SpigotMC username to check your identity. Only buyers receive support.
 
-### I purchased the plugin but did not get the access to the download!
+### I purchased the plugin but don't have download access!
 We are not responsible for the paygate between Spigot and PayPal. Sometimes things can take up to 24 hours. However, if you still can't access your plugin, contact us through https://mineacademy.org/contact with your transaction ID and we will fix that quickly.
 
 # Chat
