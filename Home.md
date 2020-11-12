@@ -6,10 +6,7 @@ Welcome to the ChatControl Wiki! This documentation covers everything from first
 See what is required to run ChatControl properly.
 
 ## [Changelog](Changelog)
-What's new between ChatControl 8 and ChatControl 10. We skipped the 9th generation intentionally.
-
-## [Upgrading](Upgrading)
-How to upgrade from ChatControl Free (5.X.X) or ChatControl 8.
+What's new between ChatControl 8 and ChatControl 10 and how to upgrade. We skipped the 9th generation intentionally.
 
 # The Basics
 
