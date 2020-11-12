@@ -1,9 +1,9 @@
 **About**
 * **[Home](https://github.com/kangarko/ChatControl-Red/wiki)**
-* [Common Issues](Common Issues)
+* [Common Issues](Common-Issues)
 * [Changelog](Changelog)
 * [Terms of Service](Terms)
-* [Red Vs Pro/Free Comparison](Comparison)
+* [Red vs. Pro/Free Comparison](Comparison)
 
 **Basics**
 * [Compatibility](Compatibility)
@@ -28,15 +28,15 @@
 * [Newcomer](Newcomer)
 * [Dependencies](Hooks)
 * center and title etc.
-* [Ranged Chat](Ranged Chat)
+* [Ranged Chat](Ranged-Chat)
 * [Variables](Variables)
-* [Custom Commands](Custom Commands)
-* [JavaScript Variables](JavaScript Variables)
-* [Listener Priorities](Listener Priorities)
+* [Custom Commands](Custom-Commands)
+* [JavaScript Variables](JavaScript-Variables)
+* [Listener Priorities](Listener-Priorities)
 * [JSON](JSON)
 * [API](API)
 
 **Help**
-* [Getting Help The Right Way](Getting Help The Right Way)
-* [Use Right Encoding](Use Right Encoding)
+* [Getting Help The Right Way](Getting-Help-The-Right-Way)
+* [Use Right Encoding](Use-Right-Encoding)
 * [Useful Links](Useful-Links)
