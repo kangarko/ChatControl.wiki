@@ -1,0 +1,33 @@
+Here you can view all permissions this plugin supports. We recommend using LuckPerms or PermissionsEx (for older Minecraft versions) as a permission plugin, as these have proven stability over the many years of their course.
+
+***
+
+**TIP: If you are an operator or have the "*" permission and would like something not to apply for you**, simply give yourself that as a negative permission. For example to stop yourself from automatically joining into channels, give yourself "-chatcontrol.channel.autojoin.*" permission. If you have LuckPerms, that would be "chatcontrol.channel.autojoin.*" permission with a value of "false".
+
+One of the best parts about ChatControl is that, you can view the required permission directly within the error message when you attempt to execute a command you don't have access to.
+![Permission](https://i.imgur.com/9srxNEm.png)
+
+## Permissions list
+
+To list all permissions ChatControl has to offer, type "/chc perms".
+
+![/chc perms](https://i.imgur.com/W4UTeIV.png)
+
+You can also view the required permission directly in the error message when you attempt to execute a command you don't have access to.
+
+## Permissions True By Default
+
+Some permissions are given to everyone by default, even non-OPs and basic players. These are:
+
+* **chatcontrol.receive.announcer** See messages you announce via /chc announce command.
+* **chatcontrol.soundnotify** Tag players such as "Hey @kangarko" that uses the Sound Notify feature that will make the tag colorful and send a sound to the tagged player.
+* **chatcontrol.chat.read** See chat messages.
+* **chatcontrol.chat.write** Write chat messages.
+
+## Permissions False By Default
+
+Some permissions are taken away by default, even that OPs won't have them (you have to see how that performs with your permission plugin).
+
+* **chatcontrol.spy.autoenable** We disable players starting to spy everything when they join, by default.
+* **chatcontrol.spy.autoenable** Even if you have "chatcontrol.bypass.range" we still prevent you from chatting across the entire world, if your channel has a Range option. That means you need to give yourself this permission explicitly to chat over your entire world and other connected worlds.
+
