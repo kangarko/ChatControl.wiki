@@ -15,14 +15,16 @@
 * [Permissions](Permissions)
 
 **Learn**
+* [Channels](Channels)
+* [Formats](Formats)
+* [Rules](Rules)
+* [Messages](Messages)
+* [Variables](Variables)
+* [Logs](Logs)
+* [Spying](Spy)
 * [Books](Books)
 * [BungeeCord](BungeeCord)
-* [Channels](Channels)
 * [Discord](Discord)
-* [Formats](Formats)
-* [Logs](Logs)
-* [Messages](Messages)
-* [Rules](Rules)
 
 **Tweaking**
 * [Newcomer](Newcomer)
@@ -30,7 +32,6 @@
 * [Supported Plugins](Hooks)
 * center and title etc.
 * [Ranged Chat](Ranged-Chat)
-* [Variables](Variables)
 * [Custom Commands](Custom-Commands)
 * [JavaScript Variables](JavaScript-Variables)
 * [Listener Priorities](Listener-Priorities)
