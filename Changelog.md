@@ -18,6 +18,7 @@ Thanks to people below, which spent hundreds of hours hanging in the Issues sect
 * [Sikatsu](https://github.com/Sikatsu)
 * [broken1arrow](https://github.com/broken1arrow)
 * [AmazedMender16](https://github.com/AmazedMender16)
+* [Malachiel](https://github.com/Malachiel87)
 * [TheoRetisch1](https://github.com/TheoRetisch1)
 * [LogGits](https://github.com/LogGits)
 * [x1p](https://github.com/x1p)
