@@ -47,6 +47,6 @@ You can run ChatControl Pro on the following Minecraft versions below. Please no
 | 1.7.10 | [BungeeChatAPI](https://www.spigotmc.org/resources/38379/) required. |
 | 1.6.4 | BungeeChatAPI required. |
 | 1.5.2 | BungeeChatAPI required. |
-| 1.4.7 | BungeeChatAPI required. |
-| 1.3.2 | Compatible, but some features are missing. |
+| 1.4.7 | BungeeChatAPI required. Some features are missing. |
+| 1.3.2 | BungeeChatAPI required. Some features are missing. |
 | 1.2.5 | Limited, contact us if you want to use it. |
