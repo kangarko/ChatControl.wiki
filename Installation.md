@@ -7,7 +7,7 @@ The installation process is extremely intuitive and simple.
 3. **Complete the quick starting tour and agree to our Terms of Service.**
 
 The following image illustrates the first launch. You are notified when a new files are made to the plugins/ChatControl/ folder.
-![Launch Image](https://i.imgur.com/Y8xAEkn.png)
+![Launch Image](https://i.imgur.com/aPyXjfu.png)
 
 > Pay special attention to the console on startup. It will tell you helpful information about the installation process, and also inform you what has changed when you update the plugin.
 
