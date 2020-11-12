@@ -26,6 +26,7 @@
 
 **Tweaking**
 * [Newcomer](Newcomer)
+* [Groups](Groups)
 * [Dependencies](Hooks)
 * center and title etc.
 * [Ranged Chat](Ranged-Chat)
