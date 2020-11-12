@@ -26,300 +26,83 @@ match (You are being teleported to) (.*)
 then rewrite You have been moved to . Do /spawn to get back.
 ````
 
-## Operators:
-For operators, the `<>` parameters are must-have whereas the `[]` ones are optional.
+The rules are the most popular feature of ChatControl: They are user-defined filters that catch messages based on regular expressions.
 
-### `match <regular expression>`
-This is the core fundamental of every rule. A player’s message will be tested against the given regular expression and, when matched, the rule’s operators will be executed.
+The rules are based on operators (things like 'match', 'then deny', basically those, who tell the program what to do - they all are located in the header of rules.txt for your convenience). They consist of two parts: rules and handlers. 
+**Rules** catch one single message using regular expressions, and **handlers** are group of actions a rule can be assigned to, avoiding the need of writing instructions twice or more.
 
-You can put plain-English words into it or regular expressions. Use regex101.com to test them first.
+## How to add new rules / filters?
+Simply navigate to your rules/ folder, open the rules file that you want to edit (rules.txt is for all game elements, whereas commands.txt only for / commands, chat.txt for chat etc.) and simply edit the file directly [using a proper text editor](https://github.com/kangarko/ChatControl-Pro/wiki/Use-Right-Encoding). Each rule starts with "match" operator and ends with "then" operators. You can take a look at the rules that are already there, remove them if not needed or copy and paste them and modify them to your advantage.
 
-Example:
-````
-match bitch
-match b(i|!)tch
-````
+## Which placeholders can I use?
+Please see [Variables page](Variables) for a list of placeholders you can use. Please know that not all placeholders are available on all places within the rules files.
 
-### `name <rule name>`
-Give a rule a name that you can later use in alert messages or in groups with the `{rule_name}` variable.
+## Chinese / Cyrillic / Accented languages and rules
+Rules should work fine for your non-English language and we even make it easier to catch swears by replacing accents so that á ä ô and others get replaced into regular a and o. If you want to disable this feature set **Translate_Diacritical_Marks** to **false** in **settings.yml**.
 
-Example:
-````
-name ip
-````
+If you have issues see https://github.com/kangarko/ChatControl-Pro/wiki/Frequently-Asked-Questions#rules-dont-work-for-my-non-english-server---i-use-special-characters-but-they-are-not-matched
 
-### `group <group name>`
-Assign a group to the rule. Multiple rules can have the same group to share operators into, so can easily block e.g. 100s of swear words and execute the same actions for all of them using a single group. Configure groups in rules/groups.rs file.
+## Making Efficient Rules
+Below is an example of a filter which blocks the word "fuck", and is also immune to some bypasses like `f.u.c.k` and even `fuuu-ck`. It is simple to configure it to match other words, too.
 
-Example:
-````
-group advertisement
-````
+[[https://i.imgur.com/98Oew9Z.png]]
 
-### `before replace <regex> [with <replacement>]`
-A regular expression used to match the message, similar to "match". However, this is applied before the match and the message that will be evaluated is edited for the match. 
+---
 
-You can specify the "with" parameter that will edit the message before it will be evaluated against the match with the given replacement. If you do not specify this, we will simply strip out the matched part of the message before matching it with the main "match" operator.
+Here is an example of a rule that catches 'jerk', even in forms like jeeerrk and so on.
 
-This is used to "prepare" messages for advertisement filters, where we remove some letters from players’ messages they typically use to bypass the filter before matching it.
+    match \b(j+(\W|\d|_)*e+(\W|\d|_)*r+(\W|\d|_)*k+(\W|\d|_)*)
+    handle as swear
 
-Example:
-````
-before replace dot|\[|\]|\{|\}|\(|\) with .
-before replace [\(\[\]\)]|\s*
-````
+The 'match' operator has a regular expression that is evaluated against players' messages. If it matches, the rule applies. The latter operator, 'handle as', tells the program to do all the instructions stated in the 'swear' section in `handlers.yml` file. You can write all the operators manually to the rule itself, if you want, but in case you wish to handle multiple swear words the same way, it becomes more convenient to store the instructions in one place.
 
-### `require perm <permission> [message]`
-An optional permission that, if set, will make the rule only execute if the sender has it. You can also specify what message will be sent to the player if he lacks the permission.
+The example above matches the word 'jerk' even if its obfuscated like `jeeerk` or `j.e-r_k`, and it will be handled as 
+a 'swear' (you can configure this in handlers.yml file).
 
-Example:
-````
-require chatcontrol.rule.special
-require chatcontrol.rule.special {error_prefix} You lack the ‘{permission}’ for this action.
-````
+## Blocking words like `sh*t` and `shi*t`
+By default, our filters like the one above already do block shi*t, shi_t and other obfuscated alternatives, but they do not catch the word when letters in the center are replaced. See my answer from a private PM below to fix that.
 
-### `require script <javascript returning a boolean>`
-An optional JavaScript that must return true/false. The rule will only be executed if it returns a value of true. You can use "player" or "sender" variable to get the sender’s instance, or use `{syntax_name}` variables to get strings.
+![a](https://i.imgur.com/Gm2Bbg0.png)
 
-Warning: JavaScript knowledge is required to program the script. We currently don’t have the capacity to do so we don’t offer help with creating your own scripts.
+## Whitelisting / allowing links or IPs
+To allow your server's IP address or website, open rules/rules.txt and use the 'ignore string' operator as per lines 71 and 85, explained under the image. 
+![a](https://i.imgur.com/F0423DM.png)
 
-Example:
-````
-require script {sender_is_player}
-require script player.getHandle().ping > 10
-````
+**a)** To whitelist an IP, locate the IP filter above and add the IP address literally as per the image above.
 
-### `require world <world name>`
-If sender is not within any of the given world(s), ignore the rule. Use | to separate multiple worlds to ignore.
+**b)** To whitelist a dommand, locate the domain filter above and add the domain by adding | and the domain itself at the end of the 'ignore string' operator that is there already. If your domain is "craftblock.com", you would add it as "|craftblock.com"
 
-Example:
-````
-require world flat
-require world flat|flat_nether
-````
+## Whitelisting phrases
+Some rules such as "tits" may catch messages such as "but its" or similar. You can fix this in two ways:
 
-### `require region <region name>`
-If sender is not within any of the given region(s), ignore the rule. Use | to separate multiple regions to ignore.
+**a)** Add the \b characters in the match rule. This makes the rule only match if the message does not have a whitespace either in front (if you put \b in front) or at the end (if you put \b as the last thing in the match):
 
-Example:
-````
-require region warzone
-require region warzone|peacezone
-````
+`match \btits`
 
-### `ignore perm <permission>`
-A permission the sender will have to bypass the rule.
+This will match "tits" but not "but its". Similarly, you can add also add \b at the end to make it only match when it ends with a whitespace. Be aware that such rules are easier to bypass.
 
-### `ignore string <regular expression>`
-Optional regular expression that, if matched against the part of the whole message being matched, it will be ignored.
+**b)** Use "ignore string" operator. This is the best solution to allow certain words and won't make the rule easier to bypass:
 
-Useful when matching "ass" but you want to ignore "grass" from being matched. You can use the | letter from regular expressions to ignore multiple words.
+```
+match anal
+ignore string analog|an all
+```
 
-Example:
-````
-ignore string grass|glass
-````
+This will prevent the two phrases 'analog' and 'an all' being blocked. To ignore multiple words, use the | letter as a separator (shown above, in that case we will ignore both "analog" and "an all").
 
-### `ignore type <chat/command/sign/book/anvil>`
-If your rule is in global.rs file, you can specify what kinds of places you want this rule to ignore. Use | to separate multiple values.
+## Whitespace
+If you wish to block a message containing spaces inside ("f u c k", or "come to m y s e r v e r . c o m"), use the 'before strip' operator. Insert it under each rule you want to affect and all whitespaces will be removed:
 
-Example:
-````
-ignore type chat
-ignore type sign|book|anvil
-````
+```
+match <your rule>
+before strip \s*
+[...]
+```
 
-### `ignore script <javascript returning a boolean>`
-See "require script", except that, if this script here returns true, the rule will not be applied.
-
-### `ignore command <command>`
-Ignore the given command labels. Use | to separate multiple labels to ignore.
-
-Example:
-````
-ignore command /register|/reg|/r
-````
-
-### `ignore gamemode <survival/creative/adventure/spectate>`
-If sender has the given gamemode, the rule will not apply for him. You can use | to specify multiple gamemodes to ignore.
-
-Example: 
-````
-ignore gamemode creative
-ignore gamemode adventure|spectate
-````
-
-### `ignore world <world name>`
-If sender is in the given world, bypass the rule. Use | to separate multiple worlds to ignore.
-
-Example:
-````
-ignore world anarchy
-ignore world anarchy|anarchy _nether|anarchy _the_end
-````
-
-### `ignore region <region name>`
-If sender is the given region(s), bypass the rule. Use | to separate multiple regions to ignore.
-
-Example:
-````
-ignore region warzone
-ignore region warzone|peacezone
-````
-
-### `ignore channel <channel names>`
-Only applied from chatting – when sender sent the message from a certain chat channel, ignore the rule. Use | to separate multiple channels.
-
-Example:
-````
-ignore channel admin
-ignore channel admin|anarchy
-````
-
-### `then warn <message>`
-Optional message to send to the player. Use | to define multiple messages, one of which will be selected randomly. Use the `{player}` variable to get the player and other variables normally.
-
-### `then kick <reason>`
-If specified, player will be kicked with the given message. Use the `{player}` variable to get the player and other variables normally.
-
-### `then discord <channel> <message>`
-Requires DiscordSRV. Send a message to the given Discord channel. Use the `{player}` variable to get the player and other variables normally.
-
-### `then title <title|subtitle>`
-Send a title with subtitle to the player, if possible. Use the `{player}` variable to get the player and other variables normally. Split the message with | to send the other part as subtitle.
-
-Example:
-````
-then title &6Hi {player}|&cThis is a subtitle
-````
-
-### `then actionbar <message>`
-Send action bar message to the player, if possible. Use the `{player}` variable to get the player and other variables normally.
-
-### `then bossbar <color> <style> <seconds to show> <message>`
-Send boss bar to the player, if possible. For message, use the `{player}` variable to get the player and other variables normally.
-
-Use this link to select a color:
-- https://github.com/kangarko/Foundation/blob/master/src/main/java/org/mineacademy/fo/remain/CompBarColor.java
-
-Use this link to select a style:
-- https://github.com/kangarko/Foundation/blob/master/src/main/java/org/mineacademy/fo/remain/CompBarStyle.java
-
-### `then sound <name> <volume> <pitch>`
-Plays a sound to the player. 
-
-- Select the sound names from the following link:
-https://github.com/kangarko/Foundation/blob/master/src/main/java/org/mineacademy/fo/remain/CompSound.java
-
-Example:
-````
-then sound ENTITY_ARROW_HIT_PLAYER 1.0 0.1
-````
-
-### `then notify <permission> <message or format>`
-Send the given message to every other player on your network/server that has the given permission. Used for staff notifications.
-
-You can also specify a format name there to be used.
-
-Example:
-````
-then notify chatcontrol.rules.swear &8[&4{rule_name} violation&8] &c{player} wrote: {message}
-then notify chatcontrol.rules.ad Ad_Info
-````
-
-### `then fine <amount>`
-If specified, and you have Vault plugin installed, we will take the given amount of your currency from the player's bank account. Do not specify the currency symbol.
-
-Example:
-````
-then fine 100
-````
-
-### `then points <warning set> <amount>`
-If you have warning points enabled, we will give the amount of warning points to the given warning set of the player.
-
-Example:
-````
-then points ads 50
-````
-
-### `then replace <replacement>`
-Replace the matched part in the message with the given replacement. Use | to separate multiple replacements. Once will be randomly chosen from those.
-
-Example:
-````
-then replace I am a fool!
-then replace I am a fool!|I am an idiot!
-````
-
-### `then rewrite <replacement>`
-See "then replace" above, except that we will replace the entire message with the replacement(s), not just the matched part of it. You can still use the | separator to specify multiple messages, one of which will randomly be selected.
-
-### `then rewritein <world> <message>`
-Same as "then rewrite" except that the message will only be rewritten in the specified world. You can still use the | separator to specify multiple messages, one of which will randomly be selected.
-
-You can add multiple operators in the same rule for multiple worlds.
-
-Example:
-````
-then rewritein hardcore This action is prohibited on the hardcore world.
-````
-
-### `then command <command1|command2>`
-Commands that will be executed in the given order as the sender, with his permissions. Use | to define multiple commands, and use the `{player}` variable to get the player.
-
-### `then console <command1|command2>`
-Commands that will be executed in the given order from the console, with server privileges. Use | to define multiple commands, and use the `{player}` variable to get the player.
-
-### `then bungeeconsole <server> <command1|command2>`
-Commands that will be sent to BungeeCord to be executed. Use | to define multiple commands, and use the `{player}` variable to get the player.
-
-The server variable can either be "bungee" (so we run the command on BungeeCord), or a name of another server where the command should be forwarded.
-
-### `then abort`
-Stop processing rules that follow after this one. We process rules from top to bottom of your files.
-
-Example:
-````
-then abort
-````
-
-### `then deny`
-Prevent the message from appearing in the chat by canceling it. If this is for books, signs, items etc. we will prevent their creation.
-
-Example:
-````
+## Prevent unicode such as Ⓝ Ⓞ Ⓟ Ⓠ Ⓡ Ⓢ Ⓣ
+Below you will find a rule that denies all special, unicode characters. Those are misused to bypass filters. Please keep in mind that non-english languages might use them as well. You can past it directly to rules/rules.txt.
+```
+match [^\u0000-\u007F]+
+then warn Unicode is prohibited
 then deny
-````
-
-### `then deny silently`
-Prevent the message from appearing for others but send it to sender, making him believe it was really sent out. Useful for blocking ads so that the player will not continue to spam them but will believe his advertisement has been seen (where in reality only admins have seen it and can take proper massive action).
-
-Example:
-````
-then deny silently
-````
-
-### `dont verbose`
-If you have Rules.Verbose enabled in settings.yml, the rule won't be shown in the console.
-
-Example:
-````
-dont verbose
-````
-
-### `dont log`
-If you have Log enabled in settings.yml, the rule won't be logged.
-
-Example:
-````
-dont log
-````
-
-### `disabled`
-This operator makes the rule disabled. It is used by the "/chatcontrol rule toggle" command.
-
-Example:
-````
-disabled
-````
+```
