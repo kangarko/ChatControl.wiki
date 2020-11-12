@@ -8,17 +8,17 @@ ChatControl will print messages regarding what we changed in your files. Major f
 ## Upgrading from ChatControl Pro (8th generation)
 We offer partial automatic migration from ChatControl 8, below is what files and folders are migrated for you.
 
-* **localization/ folder:** not migrated, because a lot of messages have changed and serve different purpose.
-* **logs/ folder:** not migrated, we now use a single log.csv file or MySQL database to store all logs. You can view new logs with /chc log command.
+* **localization/ folder:** _not migrated_, because a lot of messages have changed and serve different purpose.
+* **logs/ folder:** _not migrated_, we now use a single log.csv file or MySQL database to store all logs. You can view new logs with /chc log command.
 * **rules/ folder:** migrated automatically but there are exceptions, see [Rules](Rules) for full operator list.
 * **variables/ folder:** migrated automatically, but there are features now working differently, see [Variables](Variables).
 * **channels.yml file:** migrated automatically.
-* **data.db file: not migrated, please do not attempt to just place the file over as it will corrupt your data.
+* **data.db file:** _not migrated_, please do not attempt to just place the file over as it will corrupt your data.
 * **formatting.yml file:** migrated automatically we recommend learning how it works now at [Formats](Formats).
 * **handlers.yml file:** migrated automatically to our new rule group system in rules/groups.rs.
-* **messages.yml file:** not migrated, we use a totally new system for that right now, please see [Messages](Messages).
+* **messages.yml file:** _not migrated_, we use a totally new system for that right now, please see [Messages](Messages).
 * **settings.yml file:** migrated automatically, but there are exceptions and some settings have changed.
-* **MySQL database: not migrated, format largely changed you can remove your ChatControl_Data. We now have 3 tables ChatControl, ChatControl_Mail and ChatControl_Log.
+* **MySQL database:** not migrated, format largely changed you can remove your ChatControl_Data. We now have 3 tables ChatControl, ChatControl_Mail and ChatControl_Log.
 
 To view what's new in ChatControl Red, please see [Changelog](Changelog).
 
