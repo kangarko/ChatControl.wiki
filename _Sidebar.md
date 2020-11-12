@@ -27,7 +27,7 @@
 **Tweaking**
 * [Newcomer](Newcomer)
 * [Groups](Groups)
-* [Dependencies](Hooks)
+* [Supported Plugins](Hooks)
 * center and title etc.
 * [Ranged Chat](Ranged-Chat)
 * [Variables](Variables)
