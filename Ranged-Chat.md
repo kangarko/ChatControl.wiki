@@ -1,3 +1,6 @@
+
+## TODO MOVE TO CHANNELS
+
 ChatControl can format the chat differently depending on what permissions the player has. This can be used to give players different chat format depending on what world they are in (given your permission plugin supports that).
 
 This tutorial shows you how to do it. Requirements: ChatControl + a permission plugin
