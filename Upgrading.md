@@ -1,4 +1,4 @@
-## Upgrading ChatControl Red
+## Upgrading Between ChatControl Red Versions
 Unlike most plugins, we have fully automatic upgrade between each version of the same generation. That means you can update from version 10.0.0 to version 10.2.5 by just dragging and dropping the new JAR file to your plugins/ folder. Make sure to remove the old one, though. There may be edge cases, so please read the changelogs.
 
 ChatControl will print messages regarding what we changed in your files. Major files such as settings.yml will retain comments even after updating, but anything you put into # comments will be lost. If there's an unused key, we will move it to settings_unused.yml.
