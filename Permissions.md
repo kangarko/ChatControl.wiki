@@ -9,7 +9,7 @@ One of the best parts about ChatControl is that, you can view the required permi
 
 ## Permissions list
 
-To list all permissions ChatControl has to offer, type "/chc perms".
+To list all permissions ChatControl has to offer, type "/chc perms". We moved our permissions list to the game because it was harder to maintain it here, and we can also show what permissions you have when you run this command in game.
 
 ![/chc perms](https://i.imgur.com/W4UTeIV.png)
 
