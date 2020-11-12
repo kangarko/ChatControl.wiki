@@ -2,7 +2,7 @@ If you are a developer, ChatControl offers you a ton of methods to implement you
 
 We are not obfuscating our plugin so you can literally edit anything to your heart's content.
 
-To obtain a free developer license to download ChatControl, visit https://mineacademy.org/contact.
+To obtain a free developer license to download ChatControl binaries, visit https://mineacademy.org/contact.
 
 ## API classes
 
