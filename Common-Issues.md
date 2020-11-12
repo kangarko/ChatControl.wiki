@@ -1,0 +1,90 @@
+Here's a list of all of the most "popular" problems and solutions that people have. Read this and save hours waiting for reply from our support team. If an issue is arising multiple times, we will change things in the plugin to prevent this.
+
+***
+
+# Critical Issues
+
+### Plugin won't start or shows up red in /plugins!
+Open a ticket and include a FULL STARTUP LOG from your server till it says 'Done!'. Upload it to pastebin.com and send it to us. Also include your PayPal transaction ID and SpigotMC username to check your identity. Only buyers receive support.
+
+### I purchased the plugin but did not get the access to the download!
+We are not responsible for the paygate between Spigot and PayPal. Sometimes things can take up to 24 hours. However, if you still can't access your plugin, contact us through https://mineacademy.org/contact with your transaction ID and we will fix that quickly.
+
+# Chat
+
+### How to use HEX colors (Minecraft 1.16+)?
+Simply use the following syntax: `#123456` anywhere as you would with `&c` color codes. Click [here](https://htmlcolorcodes.com/) for a cool RGB color generator.
+
+### How to edit "Goal Reached" for Toast notifications?
+![a](https://i.imgur.com/EHORs3y.png)
+
+The Toast always starts with "Goal Reached". This is due to the nature of Minecraft. Toast notifications are not intended to be used for custom messages; they are there to show advancements and rewards. All you can customize is the text that comes afterwards and the icon (on some places only).
+
+### Toast Private Messages notifications spam the chat!
+Disable the broadcasting of advancements via the command: `/gamerule announceAdvancements false`.
+
+### How can I turn off automatic channel join/spy for ops?
+To disable automatically joining a channel, give yourself or your group negative `chatcontrol.autojoin.{channel}.{mode}` permission. Replace {channel} with your channel name. Replace {mode} with the mode you wish to disable (write, read), or use `chatcontrol.autojoin.*` to completely disable auto-joining.
+
+See [Permissions](Permissions) for help on giving negative permissions.
+
+### Players can speak when muted (e.g. using BanManager / LiteBans)
+Please see [this](Listener-Priorities) article on how to fix it.
+
+### My emoticons :) are just showing as ? / Unicodes / Special characters not working
+### I want » in the formatting but it shows as ?
+You must save the file in the right encoding, see [Use-Right-Encoding]Use-Right-Encoding(). You may need to regenerate your file in case the unicode letters have been corrupted by wrong encoding earlier. For unicode, you can also use the escape characters `\u2642`.
+
+Please also make sure to surround the message that contains these characters with quotes ("").
+
+### Discord integration does not work / stopped working!
+Set the "Debug" option in settings.yml file to "[discord]", restart your server completely (do not reload and do not use PlugMan) and notice the console message when that happens. It will give you instructions on how to fix that, or you can open a ticket and paste the messages there.
+
+# Antispam And Rules
+
+### How to edit messages 'You have to wait X seconds before another message' or 'Please do not post the same or similar messages' or announcement format:
+Edit these messages in localization/messages_en.yml. See [Localization](Localization) for more information.
+
+### How to allow my server's domain or IP address in chat?
+Open rules/global.rs, find "ignore string minecraft:|youtube.com|imgur.com" line and simply put "|yourdomain.com" at the end of it. You can separate multiple domains to ignore with "|".
+
+### Ad filter doesn't work, all dots are removed! (Example: www.google.com becomes www google com)
+This change is not coming from ChatControl. Essentials is known to do that, try adding your players `essentials.chat.url` and `essentials.msg.url` permissions
+
+### Rules, channels or chat don't show or show when not supposed to (Towny/Factions/Plot Squared, ...)
+Please see [this](Listener-Priorities) article on how to fix it.
+
+### Rules don't work for my non-English server - I use Cyrillic / special characters but they are not matched.
+Set **Rules.Strip_Accents** to **false** in **settings.yml**.
+
+### How to prevent spamming one character or limit it to 1 repeat maximum?
+There is a default rule for that hidden in rules/chat.txt, remove # from the two lines after the first line and you be good to go. Edit {3} to change how many characters to allow.
+
+![a](https://i.imgur.com/RIRrdkj.png)
+
+### Tab completion does not work correctly!
+Make sure you have tab-complete set to -1 in your spigot.yml file in the root server folder.
+
+# Commands
+
+### '/chc' is interfering with another plugin! (e.g ChestCommands)!
+Remove chc from **Command_Aliases** in settings.yml. You can write your own command to invoke /chc there instead.
+
+```yaml
+Command_Aliases: [chatcontrol, chc, anotheralias]
+```
+
+### /tell and /reply is causing lag!
+
+If you have Toast notifications enabled (Private_Messages.Toasts in your settings.yml), note that this naturally causes some lag since the advancements must be written on a file and immediately deleted. 
+
+You can also disable the Spy and the Log features being applied to private messages by removing "private_message" from Apply_On sections in settings.yml for these features.
+
+### ChatControl won't override /w or other aliases for private messages!
+Add
+```
+aliases:
+  w:
+  - []
+```
+to commands.yml in server directory to fix this.
