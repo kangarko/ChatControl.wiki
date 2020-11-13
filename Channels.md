@@ -86,3 +86,41 @@ dont verbose
 then command channel send helpop $2
 then deny
 ````
+
+## Creating Channels
+
+You can create, edit or remove channels in "Channels.List" section of settings.yml. You can remove everything that is in that section when you first install ChatControl.
+
+To add a new channel, simply place it in the "Channel.List" like you see with the standard, admin and global channels below. Writing such key there will create a new channel. Everything inside your channel key is channel configuration.
+
+![Channels section](https://i.imgur.com/gN0zG2Z.png)
+
+### Configuration
+
+We made it extremely clean to configure channels. You only have to type those options you actually will use. Below you find what options are supported.
+
+#### "Format"
+The only mandatory option. Represents the style of the message when sent into the channel.
+
+Either type the format directly such as "{player}: {message}" there, or type the name of a [Format](Formats) from your formats/ folder, such as "chat" if your format file is called chat.yml. Formats can have fancy hoverable and clickable parts.
+
+You can use all variables here, see [Variables](Variables).
+
+#### "Format_Console"
+Represents how the channel message will look in the console. If you don't specify this, we use the default console formatting from Channels section of settings.yml above.
+
+To hide from console, set it to "none".
+
+#### "Format_Discord"
+How your message will look on Discord. If not specified, we use default Discord formatting from Channels section of settings.yml above.
+
+To hide from Discord, set it to "none". We only will send it to Discord if you connect your channels to it, see [Discord](Discord) for quick tutorial.
+
+#### "Range"
+How far in blocks around player should others see the message? 
+
+To make the range per-world, set it to "*", otherwise set it to a number such as "50" that would be 50 blocks around the sender.
+
+Staff with `chatcontrol.bypass.range` permission will reach everyone on all worlds.
+
+Players with `chatcontrol.bypass.range.world` will reach everyone on the same world and linked worlds.
