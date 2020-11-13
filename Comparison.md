@@ -1,8 +1,6 @@
-Coming soon
--Procrastinator
+ChatControl Red differs itself from its previous generation in both features, performance and stability. During the five years since the plugin was available as premium, the entire core has been rewritten in Red to optimize performance and stability. It is written according to my latest knowledge and coding standards, based on thousands of customers questions, complaints and ideas.
 
-hex codes support
-bungee
-discord better 
-[item] in chat
-better death messages
+## Feature Comparison
+Please see the following comparison for the main features that are available in ChatControl Red. Not everything is covered; the configuration files have also been greatly expanded and offer much more easier setup.
+
+![Feature Comparison](https://i.imgur.com/dgszteL.png)
