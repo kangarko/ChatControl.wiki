@@ -16,6 +16,10 @@ We have an `Join_Read_Old` option that saves you time by automatically making yo
 
 You can also disable Channels completely on certain worlds, that is useful if you have a minigames world where chat is handled by another plugin.
 
+If you have /ignore feature enabled, players will not see messages of players they ignore. Also, vanished players are hidden and prevented from chatting to prevent accidental typing.
+
+You can mute channel for a certain duration with an optional reason, so only administrators will be able to write to it.
+
 Channels fully support [BungeeCord](BungeeCord) and [Discord](Discord). You don't even have to name your Discord channels the same.
 
 Channels can be either:
@@ -124,3 +128,19 @@ To make the range per-world, set it to "*", otherwise set it to a number such as
 Staff with `chatcontrol.bypass.range` permission will reach everyone on all worlds.
 
 Players with `chatcontrol.bypass.range.world` will reach everyone on the same world and linked worlds.
+
+#### "Party"
+This option will make channel messages only go to players in the same party of a third party plugin. You can combine this option with Range.
+
+Available parties are:
+* factions-faction: Factions, FactionsUUID or FactionsX players in the same faction.
+* plotsquared-plot: PlotSquared players in the same plot.
+* towny-town: Towny players in the same town.
+* towny-nation: Towny players in the same nation.
+* mcmmo-party: mcMMO players in the same party.
+* lands-land: Lands players in the same land.
+
+#### "Message_Delay"
+How long should players write between each messages to this channel? This overrides Anti_Spam.Chat.Delay from settings.yml section below Channels. If not set, we use the Anti_Spam option.
+
+This supports [Groups](Groups) so VIP players or staff can type faster. Discord is also supported.
