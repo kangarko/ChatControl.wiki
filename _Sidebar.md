@@ -1,21 +1,21 @@
 **About**
-* **[Home](https://github.com/kangarko/ChatControl-Red/wiki)**
-* [Common Issues](Common-Issues)
-* [Changelog](Changelog)
-* [Terms of Service](Terms)
-* [Red vs. Pro/Free Comparison](Comparison)
+* OK **[Home](https://github.com/kangarko/ChatControl-Red/wiki)**
+* OK [Common Issues](Common-Issues)
+* OK [Changelog](Changelog)
+* OK [Terms of Service](Terms)
+* OK [Red vs. Pro/Free Comparison](Comparison)
 
 **Basics**
-* [Compatibility](Compatibility)
-* [Installation](Installation)
-* [Upgrading](Upgrading)
-* [Commands](Commands)
-* [Configuration](Configuration)
-* [Localization](Localization)
-* [Permissions](Permissions)
+* OK [Compatibility](Compatibility)
+* VIDEO [Installation](Installation)
+* OK [Upgrading](Upgrading)
+* VIDEO [Commands](Commands)
+* VIDEO [Configuration](Configuration)
+* VIDEO [Localization](Localization)
+* VIDEO [Permissions](Permissions)
 
 **Learn**
-* [Channels](Channels)
+* VIDEO,IMG [Channels](Channels)
 * [Formats](Formats)
 * [Rules](Rules)
 * [Messages](Messages)
@@ -36,9 +36,9 @@
 * [JavaScript Variables](JavaScript-Variables)
 * [Listener Priorities](Listener-Priorities)
 * [JSON](JSON)
-* [API](API)
+* OK [API](API)
 
 **Help**
-* [Getting Help The Right Way](Getting-Help-The-Right-Way)
-* [Use Right Encoding](Use-Right-Encoding)
-* [Useful Links](Useful-Links)
+* OK [Getting Help The Right Way](Getting-Help-The-Right-Way)
+* OK [Use Right Encoding](Use-Right-Encoding)
+* OK [Useful Links](Useful-Links)
