@@ -2,12 +2,87 @@ Having every chat message under a single place becomes messy as your server grow
 
 In other words, channels are chatting rooms where players can talk about different topics, or admins can chat together, with their messages only being visible to other members in the same chat room. 
 
-## Creating / Removing Channels
+_TODO: Image here of players chatting or switching channels_
 
-Also keys and config here.
+***
 
-## Auto Join
+## How Channels Work?
 
-> TIP: To understand how auto-join works in-game, set Debug to [channels-join] in settings.yml and restart.
+By default channels are disabled. You can enable them in "Channels" section of settings.yml. You can also change what command invokes channels if you don't like the default "/channel" and "/ch".
 
-## Custom channel commands
+Players can either read or write to channels. Admins can also spy them, but that's covered in another section of this Wiki. Each player can write in 1 channel at a time. You can specify how many channels a player can read, also make this limit different for different [Groups](Groups) such as VIP or staff.
+
+We have an `Join_Read_Old` option that saves you time by automatically making you read a channel when you leave it, or switch it. 
+
+You can also disable Channels completely on certain worlds, that is useful if you have a minigames world where chat is handled by another plugin.
+
+Channels fully support [BungeeCord](BungeeCord) and [Discord](Discord). You don't even have to name your Discord channels the same.
+
+Channels can be either:
+
+1. Global: everyone on your server or network sees the message
+2. Blocks ranged: everyone in distance near you sees your message
+3. World ranged: everyone on your world and connected worlds sees your message
+4. Party: everyone in your party such as Factions sees your message (you can also make a party channel have blocks or worlds range!)
+
+### Auto Join
+
+For your convenience, we can automatically join players to channels for writing or reading when they join. The permission to achieve this is as follows:
+
+`chatcontrol.channel.autojoin.{channel}.{mode}`
+
+For example, give players `chatcontrol.channel.autojoin.standard.write` to automatically join them to write to standard channel on join.
+
+**IMPORTANT**: If players decide to leave the channel you joined them into, we save their preference and won't automatically join them next time their login. To prevent this, take away the `chatcontrol.channel.leave.{channel}` permission for the said channel, so they won't be able to leave it.
+
+TIP: To understand how auto-join works in-game, set Debug key in settings.yml to [channels-join] and restart.
+
+### Channel commands
+
+#### /ch join
+Join a player to channel. Depending on your settings, your old channel will be switched to reading.
+
+#### /ch leave
+Leave a player from channel.
+
+#### /ch send
+Send message to channel, even if you're not a part of it.
+
+#### /ch sendas
+Send message to channel as someone else.
+
+#### /ch list
+List players in channels.
+
+### Custom channel commands
+
+Using our [Rules](Rules) you can create new in-game commands to send channel messages.
+
+For example, typing "!hello everyone" would send this message to "global" channel even if the sender is writing to "standard" channel. To achieve this, paste the following rule to rules/chat.rs:
+
+````
+# Send messages starting with "!" to global channel
+match ^(\!)(.*)
+then command channel send global $2
+then deny
+dont verbose
+````
+
+You can learn about how this rule works in [Rules](Rules).
+
+You can also create a custom channel command using 2 rules that will send channel messages using a custom command like /adminchat or /helpop. Place this to rules/commands.rs:
+
+````
+# Catch "/helpop" command and send usage.
+match ^/helpop$
+dont verbose
+then warn &cDescription: Send a message to online staff members.
+then warn &cUsage: /helpop <message>
+then deny
+
+# Catch "/helpop <message>" and redirect to the helpop channel.
+match ^(/helpop) (.*)
+dont verbose
+then command channel send helpop $2
+then deny
+````
