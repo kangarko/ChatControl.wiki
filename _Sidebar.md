@@ -16,7 +16,7 @@
 
 **Learn**
 * VIDEO,IMG [Channels](Channels)
-* [Formats](Formats)
+* VIDEO,IMG [Formats](Formats)
 * [Rules](Rules)
 * [Messages](Messages)
 * [Variables](Variables)
