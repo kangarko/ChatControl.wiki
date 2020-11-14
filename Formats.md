@@ -21,16 +21,77 @@ Each format has unlimited amount of parts. Each part has different settings, suc
 
 That's it.
 
-### Creating Our First Format
+## Creating Our First Format
  
 I really recommend you check out formats/chat.yml to see an example format. Don't worry, this is a beast of a format so don't expect to be an overnight expert on it. We start very simple, by creating a "first-format.yml" file in formats/ folder.
 
+![first format](https://i.imgur.com/xtF0sVV.png)
 
+Now we have a fully finished format we can use elsewhere, such as in [Channels](Channels) by setting the "Format" key in channel configuration to "first-format".
 
-## Part Options
-You can write multiple options to each part enhance its functionality up to your requirements. Simply write the setting key and a value from the list below and effect will take place upon when you reload the plugin (/chc reload).
+This format has no variables and so it will always print "Hello World". It has two parts that are meaningless, so let's add some variables and effects. I also renamed the format parts to be more appropriately named.
 
-### TIP: Making Player Prefixes
+![chat format](https://i.imgur.com/o90ybjV.png)
+
+Such format is suitable to use as a chat message. It has three parts. The Prefix part, which simply prints the player prefix (if the player has it, it will also append a space " " at the end thanks to the "+" you see at the variable end). It also shows hover information when hovering over player's prefix with your mouse, and opens the given URL when clicking on it.
+
+The second part, PlayerName, simply shows player name and will suggest the /tell command when clicked. The last part, Message, prints player's suffix and the message he typed. 
+
+### Configuration
+
+Below you find every option that you can put into any part. You can create infinite amount of parts and delete those you don't need. Again, please see chat.yml for cool examples and uses.
+
+#### "Message"
+The only mandatory part option. Specifies what message this part prints to chat or console.
+
+#### "Sender_Permission"
+Optional permission that the message sender must have, for this part to be shown to players.
+
+#### "Receiver_Permission"
+Permission that makes the part only show to the receivers having it, regardless if the sender has it or not. Useful for showing administrators extra message information.
+
+#### "Sender_Condition"
+A JavaScript script that must return true (boolean) for this part to show. You can use "player" variable in the script to get Bukkit Player class as the sender.
+
+You can use variables inside that condition, but you must make the script return either true or false.
+
+See chat.yml format for examples.
+
+#### "Receiver_Condition"
+Works like sender condition but is evaluated against every receiver and so the "player" variable will change for every receiver.
+
+#### "Hover"
+Simple list of texts to show when hovering over this part with mouse.
+
+#### "Hover_Item"
+A JavaScript script with "player" instance as variable that must return a valid ItemStack to show when hovering over this part (e.g. "player.getItemInHand()")
+
+#### "Open_Url"
+What website should we open when clicking on this part?
+
+#### "Suggest_Command"
+What command to put into player's command window when clicking on this part?
+
+#### "Run_Command"
+What command to run when clicking on this part? It will run for the receiving player with his permissions. Only 1 command is supported in Minecraft
+
+#### "Insertion"
+The text to insert into the chat when this component (and child components) are clicked while pressing the shift key
+
+#### "Inherit"
+(Limited) A name of another format from another file to import and use.
+
+#### "Inherit_Part"
+(Limited) A name of another part from the same file to import and use.
+
+#### "Gradient"
+Make the entire part in gradient colors. Requires MC 1.16+.
+
+Syntax: <from> - <to>
+
+Examples: "RED - GOLD" or "#123456 - #123456"
+
+## TIP: Making Player Prefixes
 
 Some people prefer to use ChatControl instead of any prefix-management or permission plugin for different ranks. 
 
