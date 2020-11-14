@@ -1,8 +1,22 @@
-ChatControl Pro supports dynamic, high performance variables you can create! They can be used across the plugin, for example in formatting your chat or death messages. Currently, the folder /variables stores all custom variables in each separate yml file.
+ChatControl supports dynamic, high performance variables you create! They can be used across the plugin, for example in formatting your chat or death messages. Currently, the folder variables/ stores all custom variables in each separate yml file.
 
-Variables can not only be used to display information, but because you can write your own full code in JavaScript to display them, they can also do whatever you would wish for your players/server, such as sending sounds or spawning monsters.
+Variables can not only be used to display information, but because you can write your own full code in JavaScript to display them, they can also do whatever you would wish for your players/server, such as sneaking in code to send sounds or spawn monsters.
 
-> You can use command "/chc inspect" to enumerate all methods or fields in a class, which lets you to make new variables easier.
+### Variable Types
+
+There are two variable types, which have different syntax and can be used at different places:
+
+**Note: **You _cannot_ change the syntax, either use {name} or [name] depending on the type:
+
+1. **Format variables:** Used in formats/ folder, you can place them into your [Formats](Formats) using the {name} syntax, such as {player}.
+
+2. **Message variables:** Used by players in chat by [name] syntax. Such as players can write "I hold an [item]" and the item is your custom variable that will actually show the item they hold!
+
+### Useful Commands
+
+You can use command "/chc inspect" to enumerate all methods or fields in a class, which lets you to make new variables easier.
+
+And use "/chc info variable <message>" to test different variables in a demo message.
 
 ## Requirements
 It is recommended you know a little bit of Java, knowing how to access methods in Bukkit, and have some basic knowledge of JavaScript itself, or at least know how to use Google properly and adjust and debug others' JavaScript code to your needs.
