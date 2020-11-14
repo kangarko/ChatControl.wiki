@@ -1,30 +1,30 @@
-Rules are the #1 way to filter anything in your chat. That means swears, advertisements, abusive behavior, begging for OP status, anything! 
+Rules are the #1 way to filter anything in your chat.
+
+Rules are used to match [advertisements](https://mineacademy.org) in messages, swear words and other prohibited stuff, but so much more. You can send custom messages based on player chat or command output and replace 10s of other plugins with our unique rules system.
+
+***
 
 How they work is that they are simple regular expressions that we test against every message. When matched, they can execute numerous operators you define. The rules/ folder contains files for all aspects of the game:
 
-* anvil.rs
+* anvil.rs: Rules applied to items when renamed on anvil.
+* book.rs: Rules applied to books when edited or signed.
+* chat.rs: Rules applied to chat messages.
+* command.rs: Rules applied to commands.
+* global.rs: Rules applied to everything, if you import this file, see below.
+* groups.rs: Groups of rule operators, so you can catch 50 curse words all of which will alert your staff members the same way but don't have to copy paste the alert message 50 times. You simple create a group and reference to it later. See below.
+* packet.rs: (Requires ProtocolLib) Rules applied to ANY messages from any plugin or even server itself.
+* sign.rs: Rules applied to signs when placed.
+* tag.rs: Rules applied to /tag command when players set their own nick, prefix or suffix.
 
-To open RS files, you need to pay $49 to download our premium RulesOpener. Just kidding guys, simply open it with any text editor, see [Use Right Encoding](Use-Right-Encoding)
+To open RS files, you need to pay $49 to download our premium RulesOpener. Just kidding guys, simply open it with any supported text editor, see [Use Right Encoding](Use-Right-Encoding).
 
 You can remove/edit everything in rules/ as you wish. We apply rules from top to bottom order.
 
-Rules are not only used to match [advertisements](https://mineacademy.org) in messages, swear words and other prohibited stuff, but so much more. You can send custom messages based on player chat or command output and replace 10s of other plugins with our unique rules system.
-
-## Groups
-
-You can bulk the operators below together in groups.rs file and then use `group <group name>` to run them from multiple rules. That way, you can deal with of 100s swear words easily without having to copy-paste operators under every rule.
-
-## Imports
-
-Every rule .rs file can import rules from other rs files (except from groups.rs) by using the follow operator below. You can add multiple operators if you wish, but you cannot create your own files.
-
-`@import <rule type>`
-
 ## Operators
 
-## Operators:
+Each rule consists of different things, we call them operators. We invented a custom language to write these because there simply was no other way and yaml was ineffective.
 
-For operators, the `<>` parameters are must-have whereas the `[]` ones are optional.
+Below, the `<>` parameters are must-have whereas the `[]` ones are optional.
 
 #### `match <regular expression>`
 This is the core fundamental of every rule. A player’s message will be tested against the given regular expression and, when matched, the rule’s operators will be executed.
@@ -425,33 +425,25 @@ Example:
 disabled
 ````
 
-## Regular expression group captures
+## Groups
 
-The plugin supports regex capturing groups and it is possible to refer to them in other operators with `$<number>`. TIP: If the `$1` is not displaying relevant information, use `$0` instead.
+You can bulk the operators above together in groups.rs file. 
 
-Don't forget to define groups by `()` brackets in your matching expressions!
+In this file, simply create rules using the same operators as above but instead of "match" use "group <name>" to create a rule. Then return back to your rules files and reference to this group using "group <name>".
 
-Example:
-````
-match (You are being teleported to) (.*)
-then rewrite You have been moved to . Do /spawn to get back.
-````
+That way, you can deal with of 100s swear words easily without having to copy-paste operators under every rule.
 
-The rules are the most popular feature of ChatControl: They are user-defined filters that catch messages based on regular expressions.
+## Imports
 
-The rules are based on operators (things like 'match', 'then deny', basically those, who tell the program what to do - they all are located in the header of rules.txt for your convenience). They consist of two parts: rules and handlers. 
-**Rules** catch one single message using regular expressions, and **handlers** are group of actions a rule can be assigned to, avoiding the need of writing instructions twice or more.
+Every rule .rs file can import rules from other rs files (except from groups.rs) by using the follow operator below. You can add multiple operators if you wish, but you cannot create your own files.
 
-## How to add new rules / filters?
-Simply navigate to your rules/ folder, open the rules file that you want to edit (rules.txt is for all game elements, whereas commands.txt only for / commands, chat.txt for chat etc.) and simply edit the file directly [using a proper text editor](https://github.com/kangarko/ChatControl-Pro/wiki/Use-Right-Encoding). Each rule starts with "match" operator and ends with "then" operators. You can take a look at the rules that are already there, remove them if not needed or copy and paste them and modify them to your advantage.
+`@import <rule type>`
 
 ## Which placeholders can I use?
 Please see [Variables page](Variables) for a list of placeholders you can use. Please know that not all placeholders are available on all places within the rules files.
 
 ## Chinese / Cyrillic / Accented languages and rules
-Rules should work fine for your non-English language and we even make it easier to catch swears by replacing accents so that á ä ô and others get replaced into regular a and o. If you want to disable this feature set **Translate_Diacritical_Marks** to **false** in **settings.yml**.
-
-If you have issues see https://github.com/kangarko/ChatControl-Pro/wiki/Frequently-Asked-Questions#rules-dont-work-for-my-non-english-server---i-use-special-characters-but-they-are-not-matched
+Rules should work fine for your non-English language and we even make it easier to catch swears by replacing accents so that á ä ô and others get replaced into regular a and o. If you want to disable this feature set **Rules.Strip_Accents** to **false** in **settings.yml**.
 
 ## Making Efficient Rules
 Below is an example of a filter which blocks the word "fuck", and is also immune to some bypasses like `f.u.c.k` and even `fuuu-ck`. It is simple to configure it to match other words, too.
@@ -463,12 +455,9 @@ Below is an example of a filter which blocks the word "fuck", and is also immune
 Here is an example of a rule that catches 'jerk', even in forms like jeeerrk and so on.
 
     match \b(j+(\W|\d|_)*e+(\W|\d|_)*r+(\W|\d|_)*k+(\W|\d|_)*)
-    handle as swear
+    group swear
 
-The 'match' operator has a regular expression that is evaluated against players' messages. If it matches, the rule applies. The latter operator, 'handle as', tells the program to do all the instructions stated in the 'swear' section in `handlers.yml` file. You can write all the operators manually to the rule itself, if you want, but in case you wish to handle multiple swear words the same way, it becomes more convenient to store the instructions in one place.
-
-The example above matches the word 'jerk' even if its obfuscated like `jeeerk` or `j.e-r_k`, and it will be handled as 
-a 'swear' (you can configure this in handlers.yml file).
+The 'match' operator has a regular expression that is evaluated against players' messages. If it matches, the rule applies. The latter operator, 'group', tells the program to do all the instructions stated in the 'swear' group in `groups.rs` file. You can write all the operators manually to the rule itself, if you want, but in case you wish to handle multiple swear words the same way, it becomes more convenient to store the instructions in one place.
 
 ## Blocking words like `sh*t` and `shi*t`
 By default, our filters like the one above already do block shi*t, shi_t and other obfuscated alternatives, but they do not catch the word when letters in the center are replaced. See my answer from a private PM below to fix that.
@@ -517,3 +506,15 @@ match [^\u0000-\u007F]+
 then warn Unicode is prohibited
 then deny
 ```
+
+## Regular expression group captures
+
+The plugin supports regex capturing groups and it is possible to refer to them in other operators with `$<number>`. TIP: If the `$1` is not displaying relevant information, use `$0` instead.
+
+Don't forget to define groups by `()` brackets in your matching expressions!
+
+Example:
+````
+match (You are being teleported to) (.*)
+then rewrite You have been moved to . Do /spawn to get back.
+````
