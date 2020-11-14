@@ -2,7 +2,7 @@ You can use ChatControl to create, edit, and open books for players.
 
 **Note:** When creating books, we use the same interface as mails have. That's why you will see messages that your mail is ready to sent, etc. This is intended.
 
-![books](https://i.imgur.com/txBAmLm.mp4)
+![books](https://i.imgur.com/txBAmLm.gif)
 
 ### Books Commands
 
