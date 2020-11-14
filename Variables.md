@@ -26,6 +26,7 @@ Sometimes we provide more variables than the ones above, such as {message} when 
 | {nation} | Towny plugin: Player's native, if any. |
 | {faction} | Factions, FactionsUUID or FactionsX: Player's faction, if any. |
 | {player_vanished} | Returns true or false if the player is vanished. |
+| {player_newcomer} | Returns true or false if the player is a [Newcomer](Newcomer). |
 | {country_code} | MAY BLOCK THE MAIN THREAD: Looks up player's country code from his IP. |
 | {country_name} | MAY BLOCK THE MAIN THREAD: Looks up player's country name from his IP. |
 | {region_name} | MAY BLOCK THE MAIN THREAD: Looks up player's region name from his IP. |
