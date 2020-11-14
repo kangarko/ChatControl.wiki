@@ -34,7 +34,7 @@
 * [Ranged Chat](Ranged-Chat)
 * [Custom Commands](Custom-Commands)
 * [JavaScript Variables](JavaScript-Variables)
-* [Listener Priorities](Listener-Priorities)
+* OK [Listener Priorities](Listener-Priorities)
 * OK [JSON](JSON)
 * OK [API](API)
 
