@@ -1,1 +1,46 @@
-nothin'
+ChatControl offers great support for popular third party plugins to extend its features.
+
+### AuthMe
+We support AuthMe by hiding the quit message if player is not logged in.
+
+### BanManager
+Muted players won't be able to chat in channels. You may need to adjust your [Listener Priority](Listener-Priority) first.
+
+### Boss and MythicMobs
+You can print customized death messages, see [Messages](Messages) at the bottom, if player was killed by a Boss.
+
+### CMI
+Support for afk, vanish status, and a few other features.
+
+### DiscordSRV
+Connect your channels with [Discord](Discord) and send any message to any Discord channel.
+
+### Vault
+Essential plugin to get players' data such as ranks, groups, prefixes, suffixes and permissions.
+
+### Essentials
+Support for afk, vanish status, and a few other features.
+
+### Factions, FactionsX or FactionsUUID
+Support for party chat, see [Channels](Channels).
+
+### Lands
+Support for party chat, see [Channels](Channels).
+
+### mcMMO
+Spying for party chat and support for party chat, see [Channels](Channels).
+
+### Multiverse-Core
+We use world name aliases from Multiverse-Core in the {world} variable.
+
+### PlaceholderAPI
+Full support for all placeholders, see [Variables](Variables).
+
+### PlotSquared
+Support for party chat, see [Channels](Channels)
+
+### ProtocolLib
+Support for removing chat messages with [X], see [Channels](Channels).
+
+### Towny and TownyChat
+Spying on towny chat and support for party chat, see [Channels](Channels).
