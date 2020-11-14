@@ -2,6 +2,8 @@ In additional to sending messages to chat in the typical boring way, we offer nu
 
 The following information mostly applies to localization/messages_en.yml, but you'll also find it working many other places where you send messages, throughout the plugin.
 
+![actionbar](https://i.imgur.com/mHUoKfq.gif)
+
 ## Multiline Messages
 
 In your localization file, you can turn any message into a list to send it over multiple lines:
