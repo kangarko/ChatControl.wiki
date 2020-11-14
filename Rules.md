@@ -1,6 +1,12 @@
-Rules are regular expressions tested against every message and, when matched, they can execute numerous operators you define. The rules/ folder contains files for all aspects of the game, with rules in the global file being applied for everything. 
+Rules are the #1 way to filter anything in your chat. That means swears, advertisements, abusive behavior, begging for OP status, anything! 
 
-You can remove/edit everything in rules/ as you wish. We apply rules from top to bottom order.¨
+How they work is that they are simple regular expressions that we test against every message. When matched, they can execute numerous operators you define. The rules/ folder contains files for all aspects of the game:
+
+* anvil.rs
+
+To open RS files, you need to pay $49 to download our premium RulesOpener. Just kidding guys, simply open it with any text editor, see [Use Right Encoding](Use-Right-Encoding)
+
+You can remove/edit everything in rules/ as you wish. We apply rules from top to bottom order.
 
 Rules are not only used to match [advertisements](https://mineacademy.org) in messages, swear words and other prohibited stuff, but so much more. You can send custom messages based on player chat or command output and replace 10s of other plugins with our unique rules system.
 
