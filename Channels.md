@@ -2,7 +2,7 @@ Having every chat message under a single place becomes messy as your server grow
 
 In other words, channels are chatting rooms where players can talk about different topics, or admins can chat together, with their messages only being visible to other members in the same chat room. 
 
-_TODO: Image here of players chatting or switching channels_
+![channels](https://i.imgur.com/Erxwd5D.png)
 
 ***
 
