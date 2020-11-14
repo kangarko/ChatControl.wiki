@@ -24,14 +24,14 @@
 * IMG [Logs](Logs)
 * IMG [Spying](Spy)
 * IMG [Books](Books)
-* [BungeeCord](BungeeCord)
+* IMG [BungeeCord](BungeeCord)
 * OK [Discord](Discord)
 
 **Tweaking**
 * [Newcomer](Newcomer)
 * [Groups](Groups)
 * [Supported Plugins](Hooks)
-* center and title etc.
+* IMG [Alternative Messages](Alternative-Messages).
 * [Ranged Chat](Ranged-Chat)
 * [Custom Commands](Custom-Commands)
 * OK [Listener Priorities](Listener-Priorities)
