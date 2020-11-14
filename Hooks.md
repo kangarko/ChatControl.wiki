@@ -44,3 +44,5 @@ Support for removing chat messages with [X], see [Channels](Channels).
 
 ### Towny and TownyChat
 Spying on towny chat and support for party chat, see [Channels](Channels).
+
+That's not it! We support a lot more plugins than that, thanks to Vault, you can see what Vault supports here: https://dev.bukkit.org/projects/vault
