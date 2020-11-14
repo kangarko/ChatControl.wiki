@@ -1,5 +1,7 @@
 Using logs, you can see what happened in game while you were offline. If you have MySQL enabled, these logs will go directly to your database.
 
+![logs](https://i.imgur.com/hx6nkjm.gif)
+
 You can use logs on these aspects of game:
 
 * Chat, 
@@ -9,8 +11,6 @@ You can use logs on these aspects of game:
 * signs, 
 * books, and
 * items renamed on anvil.
-
-_TODO fancy img here_
 
 You can use the "/chc log" command in game to view, and sort logs.
 
