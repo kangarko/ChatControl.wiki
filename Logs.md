@@ -1,6 +1,6 @@
 Using logs, you can see what happened in game while you were offline. If you have MySQL enabled, these logs will go directly to your database.
 
-![logs](https://i.imgur.com/hx6nkjm.gif)
+![logs](https://i.imgur.com/xnqgICe.gif)
 
 You can use logs on these aspects of game:
 
