@@ -22,7 +22,7 @@
 * IMG [Variables](Variables)
 * IMG [JavaScript Variables](JavaScript-Variables)
 * IMG [Logs](Logs)
-* [Spying](Spy)
+* IMG [Spying](Spy)
 * [Books](Books)
 * [BungeeCord](BungeeCord)
 * OK [Discord](Discord)
