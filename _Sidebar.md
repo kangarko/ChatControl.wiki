@@ -32,7 +32,7 @@
 * OK [Groups](Groups)
 * IMG [Sound Notify](Sound-Notify)
 * IMG [Supported Plugins](Hooks)
-* IMG [Alternative Messages](Alternative-Messages).
+* IMG [Alternative Messages](Alternative-Messages)
 * OK [Custom Commands](Custom-Commands)
 * OK [Listener Priorities](Listener-Priorities)
 * OK [JSON](JSON)
