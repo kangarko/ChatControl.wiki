@@ -17,4 +17,4 @@ You can also send different welcome message to newcomers using `Motd.Format_Motd
 
 ### Newcomer Variable
 
-Use the {player_newcomer} as conditions to show a format in [Formats](Formats) or custom [Variables](Variables).
+The {player_newcomer} variable returns true or false. You can so use it in JavaScript conditions to show a format in [Formats](Formats) or custom [JavaScript Variables](JavaScript-Variables).
