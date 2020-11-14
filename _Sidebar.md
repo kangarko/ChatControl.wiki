@@ -33,7 +33,6 @@
 * IMG [Sound Notify](Sound-Notify)
 * [Supported Plugins](Hooks)
 * IMG [Alternative Messages](Alternative-Messages).
-* [Ranged Chat](Ranged-Chat)
 * [Custom Commands](Custom-Commands)
 * OK [Listener Priorities](Listener-Priorities)
 * OK [JSON](JSON)
