@@ -4,6 +4,8 @@ A variable (placeholder) is a message in brackets `{}`, which is replaced by the
 
 For a tutorial on variables in variables/ folder, see [JavaScript Variables](JavaScript-Variables).
 
+> TIP: Use "/chc info variable <message>" to test different variables in a demo message.
+
 ## Native Variables
 
 By default we support the following variables almost everywhere. If you need more, install PlaceholderAPI or MVdWPlaceholderAPI.
