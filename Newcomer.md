@@ -7,6 +7,8 @@ Newcomers can have the following attributes:
 * Have chatting or seeing chat disabled
 * Have certain commands disabled (blacklist or whitelist are both supported)
 
+You can configure everything in the Newcomer section of settings.yml.
+
 ![settings](https://i.imgur.com/mzUFFcW.png)
 
 ### Newcomer Message Of The Day
