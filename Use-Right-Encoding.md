@@ -6,6 +6,8 @@ Our plugin saves files like `settings.yml` in a format called UTF-8. You must us
 
 ## Windows
 
+**Important:** On some machines, smileys and icons won't work and turn into garbage. Unfortunately this is an operating system problem.
+
 On Windows, using [Notepad++](https://notepad-plus-plus.org/downloads/) for editing your configuration is strong recommended. 
 
 It's extremely lightweight, tiny and loads up lightning fast.
