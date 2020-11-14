@@ -1,7 +1,3 @@
-
-## TODO: command rules
-## TODO: also suggest commands.yml file
-
 Commands like '/tag nick' are long and can be annoying. In the following example, I illustrate how you can allow the players to just type '/nick' instead.
 
 You can put this code into rules/command.rs and learn more about how it works at [Rules](Rules).
