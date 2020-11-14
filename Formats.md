@@ -10,7 +10,7 @@ We support PlaceholderAPI and thousands of variables you can use in your chat me
 
 You can also allow players to use certain placeholders in chat, such as "[item]". 
 
-_TODO IMG HERE_
+![chat](https://i.imgur.com/c1AiZ6H.gif)
 
 See [Variables](Variables).
 
