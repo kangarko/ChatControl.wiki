@@ -1,5 +1,7 @@
 You can make ChatControl behave differently for players that spend less than a configured time on your server, and/or is located on a certain world.
 
+***
+
 Newcomers can have the following attributes:
 
 * Different permissions
@@ -11,10 +13,10 @@ You can configure everything in the Newcomer section of settings.yml.
 
 ![settings](https://i.imgur.com/mzUFFcW.png)
 
-### Newcomer Message Of The Day
+## Newcomer Message Of The Day
 
 You can also send different welcome message to newcomers using `Motd.Format_Motd_Newcomer` option from settings.yml.
 
-### Newcomer Variable
+## Newcomer Variable
 
 The {player_newcomer} variable returns true or false. You can so use it in JavaScript conditions to show a format in [Formats](Formats) or custom [JavaScript Variables](JavaScript-Variables).
