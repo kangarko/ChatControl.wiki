@@ -1,3 +1,5 @@
+![A](https://i.imgur.com/PsU5yL5.png)
+
 # WORK IN PROGRESS - DO NOT REPORT BROKEN WIKI ARTICLES SINCE WE ARE YET WRITING THOSE
 
 Welcome to the ChatControl Wiki! This documentation covers everything from first using ChatControl to advanced tactics and configurations. You're at the right place to learn how to use our plugin to its fullest potential, fast.
