@@ -28,7 +28,7 @@
 * OK [Discord](Discord)
 
 **Tweaking**
-* [Newcomer](Newcomer)
+* OK [Newcomer](Newcomer)
 * [Groups](Groups)
 * [Supported Plugins](Hooks)
 * IMG [Alternative Messages](Alternative-Messages).
