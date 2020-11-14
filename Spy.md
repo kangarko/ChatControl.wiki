@@ -1,5 +1,9 @@
 Spying allows to see messages, commands, private messages, books, renamed items and more from other players. Talking about privacy rights!
 
+Spying also works on BungeeCord.
+
+If you miss spying while you're offline, don't worry, you can always view what happened in game using "/chc log", see [Logs](Logs).
+
 ### Spying Sections
 
 You can control where you want spying enabled by configuring Apply_On in Spy section of settings. We can spy:
@@ -39,6 +43,10 @@ Enable or disable spying by clicking buttons frantically.
 #### /spy toggle
 Enable or disable only spying certain parts of plugin such as mails, or certain chat channels, for player. 
 
+### Never Be Spied On
+
+Give yourself "chatcontrol.bypass.spy" and your actions will never be spied on.
+
 ### Automatically Toggle Spying
 
-Give staff chatcontrol.spy.autoenable permission to automatically enable spying for them on join.
+Give staff "chatcontrol.spy.autoenable" permission to automatically enable spying for them on join.
