@@ -33,7 +33,7 @@
 * center and title etc.
 * [Ranged Chat](Ranged-Chat)
 * [Custom Commands](Custom-Commands)
-* [JavaScript Variables](JavaScript-Variables)
+* IMG [JavaScript Variables](JavaScript-Variables)
 * OK [Listener Priorities](Listener-Priorities)
 * OK [JSON](JSON)
 * OK [API](API)
