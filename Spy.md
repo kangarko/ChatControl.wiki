@@ -29,7 +29,7 @@ _TODO_ Menu Image
 ### Spy Commands
 
 #### /spy on
-Very difficult command, do not use.
+Very difficult command, do not use. I am f kidding, this will enable all spying.
 
 #### /spy off
 Disable spying everything.
