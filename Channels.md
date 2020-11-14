@@ -47,6 +47,9 @@ If you have ProtocolLib installed, there's a way to remove every chat message, e
 
 ### Channel commands
 
+#### /ch or /channel
+List your channels.
+
 #### /ch join
 Join a player to channel. Depending on your settings, your old channel will be switched to reading.
 
