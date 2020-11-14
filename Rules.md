@@ -2,6 +2,8 @@ Rules are the #1 way to filter anything in your chat.
 
 Rules are used to match [advertisements](https://mineacademy.org) in messages, swear words and other prohibited stuff, but so much more. You can send custom messages based on player chat or command output and replace 10s of other plugins with our unique rules system.
 
+![filter](https://i.imgur.com/2GeqdSJ.gif)
+
 ***
 
 How they work is that they are simple regular expressions that we test against every message. When matched, they can execute numerous operators you define. The rules/ folder contains files for all aspects of the game:
