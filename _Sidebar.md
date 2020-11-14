@@ -31,9 +31,9 @@
 * OK [Newcomer](Newcomer)
 * OK [Groups](Groups)
 * IMG [Sound Notify](Sound-Notify)
-* [Supported Plugins](Hooks)
+* IMG [Supported Plugins](Hooks)
 * IMG [Alternative Messages](Alternative-Messages).
-* [Custom Commands](Custom-Commands)
+* OK [Custom Commands](Custom-Commands)
 * OK [Listener Priorities](Listener-Priorities)
 * OK [JSON](JSON)
 * OK [API](API)
