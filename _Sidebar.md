@@ -25,7 +25,7 @@
 * [Spying](Spy)
 * [Books](Books)
 * [BungeeCord](BungeeCord)
-* [Discord](Discord)
+* OK [Discord](Discord)
 
 **Tweaking**
 * [Newcomer](Newcomer)
