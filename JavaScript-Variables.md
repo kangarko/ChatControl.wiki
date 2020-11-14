@@ -6,7 +6,7 @@ Variables can not only be used to display information, but because you can write
 
 There are two variable types, which have different syntax and can be used at different places:
 
-**Note: **You _cannot_ change the syntax, either use {name} or [name] depending on the type:
+**Note:** You _cannot_ change the syntax, either use {name} or [name] depending on the type:
 
 1. **Format variables:** Used in formats/ folder, you can place them into your [Formats](Formats) using the {name} syntax, such as {player}.
 
