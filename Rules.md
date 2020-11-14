@@ -86,12 +86,13 @@ An optional permission that, if set, will make the rule only execute if the send
 Example:
 
 ````
-require chatcontrol.rule.special
-require chatcontrol.rule.special {error_prefix} You lack the ‘{permission}’ for this action.
+require perm chatcontrol.rule.special
+require perm chatcontrol.rule.special {error_prefix} You lack the ‘{permission}’ for this action.
 ````
 
 #### `require script <javascript returning a boolean>`
-An optional JavaScript that must return true/false. The rule will only be executed if it returns a value of true. You can use "player" or "sender" variable to get the sender’s instance, or use `{syntax_name}` variables to get strings.
+An optional JavaScript that must return true/false. The rule will only be executed if it returns a value of true. You can use "player" or "sender" variable to get the sender’s instance. You can also use [Variables](variables) there and they will be translated in the script directly, so a variable returning "true" will be treated as a boolean, such as "{player_vanished}".
+
 Warning: JavaScript knowledge is required to program the script. We currently don’t have the capacity to do so we don’t offer help with creating your own scripts.
 
 Example:
