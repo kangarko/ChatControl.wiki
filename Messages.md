@@ -10,7 +10,7 @@ We store these files in the messages/ folder. You can simply open RS files using
 
 All messages are constructed similarly to [Rules](Rules), that means we use our custom language to create and edit them.
 
-### How Messages Work?
+## How Messages Work?
 
 Our system is very simple. You create a message "group", that will print one message (or one random message selected from a list) at a given time. You can create multiple groups and place them below each other in the same file.
 
@@ -35,7 +35,7 @@ To send a multiline message, you can either use \n or the following system:
 
 ![multiline](https://i.imgur.com/0YpXgms.png)
 
-## Universal Conditions
+# Universal Conditions
 
 When creating join, kick, quit, death or timed message, you can apply the following conditions, they work in all files.
 
@@ -338,3 +338,40 @@ Example:
 ````
 disabled
 ````
+
+# Join, Quit And Kick Conditions
+
+The files for these messages are: join.rs, quit.rs, kick.rs.
+
+We don't have any special conditions for these messages. Simply set their group name, the message(s) and select options from above.
+
+# Timed Messages Conditions
+
+The file for these messages is timed.rs.
+
+We don't have any special conditions for these messages either. Simply set their group name, the message(s) and select options from above.
+
+However, you can configure Timed_Delay, Timed_Prefix and Timed_Suffix that will apply for every timed messages in settings.yml in Messages section.
+
+# Death Messages Conditions
+
+You can use the conditions from above, with the following new added conditions. 
+
+We don't explain how everything works because most are explained above if you search for the same but replace killer with sender, such as search for "require sender perm" to get help.
+
+* `require killer perm` and `ignore killer perm`
+* `require killer script` and `ignore killer script`
+* `require killer world` and `ignore killer world`
+* `require killer region` and `ignore killer region`
+* `ignore killer channel`
+* `ignore killer gamemode`
+
+In addition, you can use the following conditions. Use | to split multiple.
+
+* `require cause <damage cause>` - Only show the message if the last damage cause to the dead player matched one of the following values: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html
+* `require projectile <entity type>` - Only show the message if the dead player was hit by a projectile matching one of these entities: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html
+* `require block <material>` - Only show the message if the player died by a block damage cause (such as suffocating in a block) and the block matches one of these materials: https://github.com/kangarko/Foundation/blob/master/src/main/java/org/mineacademy/fo/remain/CompMaterial.java
+* `require killer <entity type>` - Only show the message if the dead player's last damage cause was caused by an entity matching one of these: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html
+* `require boss <name>` - (Requires MythicMobs or Boss plugins) Only show message if the player was killed by a boss of the set name.
+* `require damage <number>` - Only show the message if the last damage to player exceeded the given number.
+
