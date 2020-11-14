@@ -2,6 +2,12 @@ Most features such as channels, nicks, warning points etc. are supported on Bung
 
 You can even list BungeeCord players using /list command we have.
 
+Requirements:
+
+* Spigot 1.7.10 or greater.
+* MySQL database.
+* BungeeCord or Waterfall.
+
 Below is a tutorial on setting up BungeeControl.
 
 ### Step 1) Install BungeeControl
