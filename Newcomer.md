@@ -17,6 +17,8 @@ You can configure everything in the Newcomer section of settings.yml.
 
 You can also send different welcome message to newcomers using `Motd.Format_Motd_Newcomer` option from settings.yml.
 
+![a](https://i.imgur.com/YPucDl4.png)
+
 ## Newcomer Variable
 
 The {player_newcomer} variable returns true or false. You can so use it in JavaScript conditions to show a format in [Formats](Formats) or custom [JavaScript Variables](JavaScript-Variables).
