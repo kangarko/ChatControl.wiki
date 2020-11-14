@@ -10,3 +10,6 @@ then deny
 ````
 
 Using our rules you can literally create unlimited amount of aliases, simple and complex, the way you want it and how you need it. Check out our [Rules](Rules) section for how they work, and see the defaults in rules/ for tons of examples.
+
+### On Using Commands.yml
+Some people prefer Bukkit's way of creating command aliases. This is more limited but will work just fine, here's a tutorial on it: https://bukkit.gamepedia.com/Commands.yml
