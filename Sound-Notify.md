@@ -2,7 +2,7 @@ We can allow players to mention others in the chat: "Hello @kangarko!" and play 
 
 You can specify the cooldown between each mention, the sound and the color. You can also restrict this feature only if the player is afk, or prefixed with a certain string like "@".
 
-_IMG_
+![demo](https://i.imgur.com/h0lhv40.gif)
 
 ## Setting Up Sound Notify
 
