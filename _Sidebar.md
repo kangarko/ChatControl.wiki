@@ -29,7 +29,7 @@
 
 **Tweaking**
 * OK [Newcomer](Newcomer)
-* [Groups](Groups)
+* OK [Groups](Groups)
 * [Sound Notify](Sound-Notify)
 * [Supported Plugins](Hooks)
 * IMG [Alternative Messages](Alternative-Messages).
