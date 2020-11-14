@@ -22,6 +22,7 @@ For operators, the `<>` parameters are must-have whereas the `[]` ones are optio
 
 #### `match <regular expression>`
 This is the core fundamental of every rule. A player’s message will be tested against the given regular expression and, when matched, the rule’s operators will be executed.
+
 You can put plain-English words into it or regular expressions. Use regex101.com to test them first.
 
 Example:
@@ -57,6 +58,20 @@ Example:
 ````
 before replace dot|\[|\]|\{|\}|\(|\) with .
 before replace [\(\[\]\)]|\s*
+````
+
+#### `expires`
+A date after which we stop executing this rule.
+
+````
+expires 30 Dec 2021, 15:00
+````
+
+#### `delay`
+How much time to wait before running this rule again?
+
+````
+delay 6 seconds
 ````
 
 #### `require perm <permission> [message]`
@@ -99,6 +114,49 @@ Example:
 require region warzone
 require region warzone|peacezone
 ````
+
+#### `require channel <channel name>`
+If sender is not within any of the given channel(s), ignore the rule. Use | to separate multiple channels to ignore.
+
+Example:
+
+````
+require channel standard
+require channel admin|global
+````
+
+#### `require key <key name>`
+Require the custom data key to be set using the "save key" operator elsewhere to execute this rule.
+
+Example:
+
+````
+require key player-name
+````
+
+#### `ignore key <key name>`
+Ignore the custom data key if set using the "save key" operator elsewhere from executing this rule.
+
+Example:
+
+````
+ignore key player-name
+````
+
+#### `save key <key> <value>`
+Save a custom key to player's data. This is permanent and will remain even after reload.
+
+WARNING: The key, before saved, is treated as JavaScript. That means, if you simply want to save a string such as "tree", you must put it into brackets: "save key 'tree'". In your save code, you can use "player" variable to get Bukkit Player class, see image below for example usage.
+
+Example:
+
+````
+save key player-name <key>
+````
+
+For example, here's a complete sequence of rules used to create simple chat bot. Player then type @bot <param> and then can save their own name.
+
+![bot](https://i.imgur.com/VGDzBxV.png)
 
 #### `ignore perm <permission>`
 A permission the sender will have to bypass the rule.
@@ -178,8 +236,18 @@ ignore channel admin|anarchy
 #### `then warn <message>`
 Optional message to send to the player. Use | to define multiple messages, one of which will be selected randomly. Use the `{player}` variable to get the player and other variables normally.
 
+To send multiline warn messages, you can use multiple "then warn" operators multiple times on new lines.
+
 #### `then kick <reason>`
 If specified, player will be kicked with the given message. Use the `{player}` variable to get the player and other variables normally.
+
+#### `then toast [material] <reason>`
+Sends a toast notification to the player.
+
+````
+then toast Hello world!
+then toast WITCH_SPAWN_EGG Hello world!
+````
 
 #### `then discord <channel> <message>`
 Requires DiscordSRV. Send a message to the given Discord channel. Use the `{player}` variable to get the player and other variables normally.
@@ -200,21 +268,33 @@ Send action bar message to the player, if possible. Use the `{player}` variable 
 Send boss bar to the player, if possible. For message, use the `{player}` variable to get the player and other variables normally.
 
 Use this link to select a color:
-- https://github.com/kangarko/Foundation/blob/master/src/main/java/org/mineacademy/fo/remain/CompBarColor.java
+
+https://github.com/kangarko/Foundation/blob/master/src/main/java/org/mineacademy/fo/remain/CompBarColor.java
 
 Use this link to select a style:
-- https://github.com/kangarko/Foundation/blob/master/src/main/java/org/mineacademy/fo/remain/CompBarStyle.java
+
+https://github.com/kangarko/Foundation/blob/master/src/main/java/org/mineacademy/fo/remain/CompBarStyle.java
 
 #### `then sound <name> <volume> <pitch>`
 Plays a sound to the player. 
 
-- Select the sound names from the following link:
+Select the sound names from the following link:
+
 https://github.com/kangarko/Foundation/blob/master/src/main/java/org/mineacademy/fo/remain/CompSound.java
 
 Example:
 
 ````
 then sound ENTITY_ARROW_HIT_PLAYER 1.0 0.1
+````
+
+#### `then book <name>`
+Opens a book. The name of the book is the file name of book from books/ folder. You can create these books using "/chc book" command.
+
+Example:
+
+````
+then book test-book
 ````
 
 #### `then notify <permission> <message or format>`
@@ -282,6 +362,15 @@ Commands that will be sent to BungeeCord to be executed. Use | to define multipl
 
 The server variable can either be "bungee" (so we run the command on BungeeCord), or a name of another server where the command should be forwarded.
 
+#### `then log`
+Log a message to the console.
+
+Example:
+
+````
+then log {player} at {world} {x} {y} {z} has triggered this rule!
+````
+
 #### `then abort`
 Stop processing rules that follow after this one. We process rules from top to bottom of your files.
 
@@ -304,6 +393,30 @@ Prevent the message from appearing for others but send it to sender, making him 
 Example:
 ````
 then deny silently
+````
+
+#### `dont log`
+Prevent the rule from being logged into "/chc log".
+
+Example:
+````
+dont log
+````
+
+#### `dont verbose`
+Prevent the rule from printing "MATCHED **" and similar messages to console.
+
+Example:
+````
+dont verbose
+````
+
+#### `disabled`
+Makes this rule load to memory but be disabled. Used in "/chc rule" commands to toggle rules.
+
+Example:
+````
+disabled
 ````
 
 ## Regular expression group captures
