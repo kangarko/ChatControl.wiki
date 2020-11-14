@@ -459,18 +459,20 @@ Here is an example of a rule that catches 'jerk', even in forms like jeeerrk and
 
 The 'match' operator has a regular expression that is evaluated against players' messages. If it matches, the rule applies. The latter operator, 'group', tells the program to do all the instructions stated in the 'swear' group in `groups.rs` file. You can write all the operators manually to the rule itself, if you want, but in case you wish to handle multiple swear words the same way, it becomes more convenient to store the instructions in one place.
 
-## Blocking words like `sh*t` and `shi*t`
-By default, our filters like the one above already do block shi*t, shi_t and other obfuscated alternatives, but they do not catch the word when letters in the center are replaced. See my answer from a private PM below to fix that.
-
-![a](https://i.imgur.com/Gm2Bbg0.png)
-
 ## Whitelisting / allowing links or IPs
-To allow your server's IP address or website, open rules/rules.txt and use the 'ignore string' operator as per lines 71 and 85, explained under the image. 
-![a](https://i.imgur.com/F0423DM.png)
+To allow your server's website, open rules/global.rs, find the following line:
 
-**a)** To whitelist an IP, locate the IP filter above and add the IP address literally as per the image above.
+`ignore string minecraft:|youtube.com|imgur.com`
 
-**b)** To whitelist a dommand, locate the domain filter above and add the domain by adding | and the domain itself at the end of the 'ignore string' operator that is there already. If your domain is "craftblock.com", you would add it as "|craftblock.com"
+And add the desired domain name to it at the end separated with |, such as "|myserver.com". You can add multiple websites separated by |.
+
+To whitelist your server's IP, see the rule above, named "ip" (it says "# IP filter." in comments). We don't have the ignore operator there so you have to write it:
+
+`ignore string 12\.123\.12\.123`
+
+You need to put \ before the dots in your IP address because the ignore string is a regular expression, that means the dot means something else than in plain English. By prefixing it with \ you make the filter ignore this specific IP address and nothing else. You can put the content after "ignore string " to https://regex101.com/ to see what it matches or not.
+
+To whitelist more IP addresses, place them after the first one separated by | as you could see above when whitelisting domains.
 
 ## Whitelisting phrases
 Some rules such as "tits" may catch messages such as "but its" or similar. You can fix this in two ways:
