@@ -17,9 +17,9 @@
 **Learn**
 * IMG [Channels](Channels)
 * IMG [Formats](Formats)
-* OK [Rules](Rules)
-* [Messages](Messages)
-* OK [Variables](Variables)
+* IMG [Rules](Rules)
+* IMG [Messages](Messages)
+* IMG [Variables](Variables)
 * IMG [Logs](Logs)
 * [Spying](Spy)
 * [Books](Books)
