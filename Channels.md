@@ -129,6 +129,10 @@ Staff with `chatcontrol.bypass.range` permission will reach everyone on all worl
 
 Players with `chatcontrol.bypass.range.world` will reach everyone on the same world and linked worlds.
 
+#### "Range_Worlds"
+
+If "Range" is set to "*", which means everyone on world sees the message, this is a list of worlds that are connected where players chat together.
+
 #### "Party"
 This option will make channel messages only go to players in the same party of a third party plugin. You can combine this option with Range.
 
