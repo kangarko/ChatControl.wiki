@@ -41,6 +41,10 @@ For example, give players `chatcontrol.channel.autojoin.standard.write` to autom
 
 TIP: To understand how auto-join works in-game, set Debug key in settings.yml to [channels-join] and restart.
 
+### Removing Messages
+
+If you have ProtocolLib installed, there's a way to remove every chat message, even from Discord and BungeeCord. See formats/chat.yml format for the delete part where we invoke a hidden command to achieve this.
+
 ### Channel commands
 
 #### /ch join
