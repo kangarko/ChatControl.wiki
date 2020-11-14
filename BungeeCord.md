@@ -1,12 +1,27 @@
-In addition to the server.properties file, ChatControl offers two way of changing the name of your server.
+Most features such as channels, nicks, warning points etc. are supported on BungeeCord. That means you can tab-complete player names from the entire network, and manipulate with these player datas with ease.
 
-**a)** To set your server name an alias in general messages, configure **Server_Name** in **settings.yml** on each of your Bukkit servers.
+You can even list BungeeCord players using /list command we have.
 
-**b)** If you would like to change server name in the server switch messages, you'll need change it from **BungeeControl**'s **config.yml**:
+Below is a tutorial on setting up BungeeControl.
 
-> The settings below are not from ChatControl, but from [BungeeControl](https://www.spigotmc.org/resources/13079/) which is an addition to ChatControl!
+### Step 1) Install BungeeControl
 
-    # Server name aliases used when broadcasting server switch from ChatControl
-    server-names: 
-      lobby: "hub"
-      world: "survival"
+BungeeControl synchronizes our BungeeControl communication.
+
+Get BungeeControl from [this](https://www.spigotmc.org/resources/bungeecontrol-bungeecord-only.13079/) link and place it to your BungeeCord server. DO NOT install this on Spigot, it is a bungee-only plugin.
+
+### Step 2) Enable MySQL and BungeeCord
+
+We now require a database connection to synchronize data between your network effectivelly.
+
+Open settings.yml of ChatControl for all servers you want to connect, and enable MySQL in the like-named section. Then navigate to Integrations.BungeeCord and enable it.
+
+### Step 3) Change your server.name
+
+Finally, open server.properties file in your root server folder and ensure the "server-name" key equals the name of the server specified in config.yml of BungeeCord:
+
+![config](https://i.imgur.com/ODRPHjI.png)
+
+### Step 4) Restart!
+
+That's it! After you restart the server, you should now be able to tab-complete player names across BungeeCord, and use them in your /chc and /channel commands. You'll also be able to forward commands to bungee using "then bungeeconsole" in [Rules](Rules) and [Messages](Messages) and "/chc forward" command.
