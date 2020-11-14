@@ -20,7 +20,7 @@
 * VIDEO [Rules](Rules)
 * [Messages](Messages)
 * OK [Variables](Variables)
-* [Logs](Logs)
+* VIDEO, IMG [Logs](Logs)
 * [Spying](Spy)
 * [Books](Books)
 * [BungeeCord](BungeeCord)
