@@ -4,8 +4,11 @@ Minecraft uses JSON when handling chat. In addition to the plain chat message, J
 
 > To create JSON, you can use this [JSON generator](http://minecraftjson.com). It is a very handy tool that will produce interactive chat messages, for example with elements displaying on clicking or hovering on the message.
 
+## JSON in formats
+The best and easiest way to use JSON without those weird symbols is to create a format and then reference to it from elsewhere. See [Formats](Formats) on how formats are created.
+
 ## JSON in .yml Files
-Files such as settings.yml or messages.yml support JSON just where a normal message would be. There are two ways of using it.
+Files such as settings.yml or localization files support JSON just where a normal message would be. There are two ways of using it.
 
 **a)** Prepending the message with `[JSON]` and then write JSON code directly. 
 
@@ -19,22 +22,11 @@ Files such as settings.yml or messages.yml support JSON just where a normal mess
       [JSON]
       {"text": "Hover Me","hoverEvent": {"action": "show_text","value": {"text": "Hey there!"}}}
 
-## JSON in Rules
-For server's limitations, it's not possible to send JSON like you would do elsewhere in packet rules.
-You can use the 'then console' operator and send a 'tellraw' command to the player:
+## JSON in rules
+You can use "then warn <format>" operator and reference to a format without the need for raw JSON.
+
+For raw JSON, due to server's limitations, you can use the 'then console' operator and send a 'tellraw' command to the player:
 
     match ^This area is now protected.
     dont verbose
     then console tellraw {player} {"text": "This area is now protected."}
-
-## JSON in Timed Messages in messages.yml
-The message broadcaster is a special case for users willing to take advantage of the JSON elements. You need to set the prefix merely to **[JSON]**, and place the actual text message in JSON formatting on the lines separately, including the prefix on every line manually.
-
-An example:
-
-    Broadcaster:
-      [..]
-      Prefix: '[JSON]'
-      Messages:
-        global:
-        - '{"text":"This is a test message!"}'
