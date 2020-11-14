@@ -19,7 +19,7 @@
 * VIDEO,IMG [Formats](Formats)
 * VIDEO [Rules](Rules)
 * [Messages](Messages)
-* [Variables](Variables)
+* OK [Variables](Variables)
 * [Logs](Logs)
 * [Spying](Spy)
 * [Books](Books)
