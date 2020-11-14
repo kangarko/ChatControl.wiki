@@ -4,6 +4,8 @@ Spying also works on BungeeCord.
 
 If you miss spying while you're offline, don't worry, you can always view what happened in game using "/chc log", see [Logs](Logs).
 
+![spy](https://i.imgur.com/O605Lfw.gif)
+
 ### Spying Sections
 
 You can control where you want spying enabled by configuring Apply_On in Spy section of settings. We can spy:
@@ -23,8 +25,6 @@ Enabling spying is very difficult. First, you have to have Java installed, then 
 Alrighty, once you're on a server and you got "chatcontrol.command.spy" permission, the glorious command you need to type is "/spy on".
 
 Or, type "/spy menu" to perform the same action using a menu, because why not.
-
-_TODO_ Menu Image
 
 ### Spy Commands
 
