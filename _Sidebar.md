@@ -20,6 +20,7 @@
 * IMG [Rules](Rules)
 * IMG [Messages](Messages)
 * IMG [Variables](Variables)
+* IMG [JavaScript Variables](JavaScript-Variables)
 * IMG [Logs](Logs)
 * [Spying](Spy)
 * [Books](Books)
@@ -33,7 +34,6 @@
 * center and title etc.
 * [Ranged Chat](Ranged-Chat)
 * [Custom Commands](Custom-Commands)
-* IMG [JavaScript Variables](JavaScript-Variables)
 * OK [Listener Priorities](Listener-Priorities)
 * OK [JSON](JSON)
 * OK [API](API)
