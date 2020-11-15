@@ -6,7 +6,7 @@ Here is a collection of useful web resources that will make it easier for you to
 * [JSON Generator](http://minecraftjson.com). Very handy JSON generator for your chat that will produce interactive chat messages, for example with elements displaying on clicking or hovering on the message.
 
 ## Text Editors
-* [Notepad++](https://notepad-plus-plus.org/download/v7.3.3.html). Powerful yet simple and clean text editor. Using it will fix lots of trouble with different encoding.
+* [Notepad++](https://notepad-plus-plus.org/downloads). Powerful yet simple and clean text editor. Using it will fix lots of trouble with different encoding.
 * [Sublime Text](https://www.sublimetext.com/). Another text processor of a high quality grade, fully respecting file encodings.
 * WordPad / Notepad on Windows. NOT RECOMMENDED. You may end up corrupting your configuration, because they do not respect file encodings. Use with caution!
 
