@@ -28,9 +28,10 @@
 * [Discord](Discord)
 
 **Tweaking**
-* [Newcomer](Newcomer)
+* [Chat Bots](Chat-Bots)
 * [Groups](Groups)
 * [Sound Notify](Sound-Notify)
+* [Newcomer](Newcomer)
 * [Supported Plugins](Hooks)
 * [Alternative Messages](Alternative-Messages)
 * [Custom Commands](Custom-Commands)
