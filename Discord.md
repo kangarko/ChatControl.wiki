@@ -12,7 +12,7 @@ Install [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/) to ge
 
 ### 3) Create Bot And Connect DiscordSRV
 
-Configure DiscordSRV as per [this](https://www.spigotmc.org/resources/discordsrv.18494/) guide:
+Configure DiscordSRV as per [this guide](https://www.spigotmc.org/resources/discordsrv.18494/) on its resource page (just scroll below and you will see it).
 
 ![joke](https://i.imgur.com/8eeEtFs.png)
 
