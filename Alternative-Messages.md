@@ -33,6 +33,11 @@ You can also prefix your messages using one of the prefixes above to send it thr
 * Toast (MC 1.12+)
 * Title (MC 1.7.10+) - to send title and subtitle, split the message with "|"
 
+## Image Message
+Currently, if you drop png or jpg images to your images/ folder in ChatControl, you can show them using "/chc announce image" command. Combining this with the | letter to make multiline message, you can end up with excellent messages like these:
+
+![creeper](https://i.imgur.com/PQvSmNj.png)
+
 ## [JSON]
 
 Finally, for the geeks out there, you can start a message with [JSON] to send raw json code to the player. See [JSON](JSON) for how it's done.
