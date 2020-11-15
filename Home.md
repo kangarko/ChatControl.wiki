@@ -1,6 +1,6 @@
 ![a](https://i.imgur.com/8z8Je6t.png)
 
-Welcome to the ChatControl Wiki! This documentation covers everything from first using ChatControl to advanced tactics and configurations. You're at the right place to learn how to use our plugin to its fullest potential, fast.
+Welcome to the ChatControl Wiki! This documentation covers everything from you using ChatControl for the first time, to advanced tactics and configurations. Even if you spent years already using ChatControl, you'll learn a ton here. This is the right place to learn how to use our plugin to its fullest potential, fast.
 
 # Before You Buy
 
