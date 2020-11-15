@@ -12,6 +12,7 @@ Here's all the files that will appear in your ChatControl folder.
 
 * **books/ folder:** ChatControl allows you to create and open books for yourself or players, and these books residue in this folder. See [Books](Books).
 * **formats/ folder:** Your chat can have different outlook for different players or occasions. Each chat's 'style' is called a format and has its own file. Each format contains parts, each of which can be shown or hidden depending on what permission the sender or receiver has, and more. See [Formats](Formats).
+* **images/ folder:** Place png or jpg images here and we'll show them in the game in chat, such as with "/chc announce image".
 * **localization/ folder:** The files inside empower you to change or hide almost all messages we use. See the 'Locale' key in settings.yml for a list of languages we support, or create your own one by editing messages_en.yml directly! See [Localization](Localization).
 * **messages/ folder:** Create messages for when your players join, quit, get kicked or die. Or create automated broadcasts in the 'timed.rs' file there. You'll find tons of examples there! To make them work, remove the # letter before them. You can edit those files completely and remove everything. See [Messages](Messages) for more.
 * **rules/ folder:** Filter any message, command, or even messages from other plugins, edit them or do anything you desire. Create new commands, replace 12 plugins with our powerful rules system. See [Rules](Rules) for documentation.
