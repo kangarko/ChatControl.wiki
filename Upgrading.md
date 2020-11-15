@@ -6,7 +6,7 @@ ChatControl will print messages regarding what we changed in your files. Major f
 ![In version update](https://i.imgur.com/v5uydb8.png)
 
 ## Upgrading From ChatControl Pro (8th Generation)
-We offer partial automatic migration from ChatControl 8, below is what files and folders are migrated for you.
+We offer partial automatic migration from ChatControl 8. Simply keep your old folder in plugins/, install ChatControl Red and follow the "/chc migrate chc8" command. Below is what files and folders are migrated for you.
 
 * **localization/ folder:** _not migrated_, because a lot of messages have changed and serve different purpose.
 * **logs/ folder:** _not migrated_, we now use a single log.csv file or MySQL database to store all logs. You can view new logs with /chc log command.
