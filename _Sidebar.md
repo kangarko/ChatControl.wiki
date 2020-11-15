@@ -33,7 +33,7 @@
 * [Sound Notify](Sound-Notify)
 * [Newcomer](Newcomer)
 * [Supported Plugins](Hooks)
-* [Alternative Messages](Alternative-Messages)
+* [Super Cool Messages](Alternative-Messages)
 * [Custom Commands](Custom-Commands)
 * [Listener Priorities](Listener-Priorities)
 * [JSON](JSON)
