@@ -50,7 +50,7 @@ Please also make sure to surround the message that contains these characters wit
 ### Discord integration does not work / stopped working!
 Set the "Debug" option in settings.yml file to "[discord]", restart your server completely (do not reload and do not use PlugMan) and notice the console message when that happens. It will give you instructions on how to fix that, or you can open a ticket and paste the messages there.
 
-### The `<center>` prefix doesn't exactly / properly centers chat!
+### The `<center>` prefix doesn't exactly centers chat sometimes, especially when colors are used!
 Unfortunately this is the case of the free library extension we are using, anyone is encouraged to make a pull request to fix that: https://github.com/kangarko/Foundation/blob/master/src/main/java/org/mineacademy/fo/ChatUtil.java
 
 # Antispam And Rules
