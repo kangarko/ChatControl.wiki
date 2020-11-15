@@ -10,7 +10,7 @@ By using any of "MineAcademy products" such as ChatControl, Boss, CoreArena, Con
 
 **There's absolutely no warranty on any support or product updates what-so-ever:** Receiving support and product updates is a privilege and done at-will by MineAcademy team in our spare time. We love Minecraft and publish products as our passion, not as business. We are real people with lives outside of Minecraft and our contributions are made in the spare time we have, which, as we grow, is continuously challenged. To accept that, type /chc tour mothman in game. If you're not willing to accept that, please do not use our products. 
 
-**14-day money back guarantee:** If for any reason, you're unhappy with our products, you owe us absolutely nothing. Contact us through https://mineacademy.org/contact within 14 days of your purchase and we'll send you your money back. The only exception is breaching our terms of service, such as illegal redistribution etc., in which instances you are not entitled for a refund.
+**30-day money back guarantee:** If for any reason, you're unhappy with our product, you owe us absolutely nothing. Contact us through https://mineacademy.org/contact within 30 days of your purchase and we'll send you your money back. The only exception is breaching our terms of service, such as illegal redistribution etc., in which instances you are not entitled for a refund.
 
 **Usage on multiple networks/servers:** You may use our products freely on your entire network for commercial, and non-commercial purposes. You may also use our products for testing purposes on your local test server.
 
