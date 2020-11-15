@@ -4,7 +4,7 @@ ChatControl offers great support for popular third party plugins to extend its f
 We support AuthMe by hiding the quit message if player is not logged in.
 
 ### BanManager
-Muted players won't be able to chat in channels. You may need to adjust your [Listener Priority](Listener-Priority) first.
+Muted players won't be able to chat in channels. You may need to adjust your [Listener Priority](Listener-Priorities) first.
 
 ### Boss and MythicMobs
 You can print customized death messages, see [Messages](Messages) at the bottom, if player was killed by a Boss.
@@ -37,7 +37,7 @@ We use world name aliases from Multiverse-Core in the {world} variable.
 Full support for all placeholders, see [Variables](Variables).
 
 ### PlotSquared
-Support for party chat, see [Channels](Channels)
+Support for party chat, see [Channels](Channels).
 
 ### ProtocolLib
 Support for removing chat messages with [X], see [Channels](Channels).
