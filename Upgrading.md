@@ -5,7 +5,7 @@ ChatControl will print messages regarding what we changed in your files. Major f
 
 ![In version update](https://i.imgur.com/v5uydb8.png)
 
-## Upgrading from ChatControl Pro (8th generation)
+## Upgrading From ChatControl Pro (8th Generation)
 We offer partial automatic migration from ChatControl 8, below is what files and folders are migrated for you.
 
 * **localization/ folder:** _not migrated_, because a lot of messages have changed and serve different purpose.
@@ -24,5 +24,16 @@ To view what's new in ChatControl Red, please see [Changelog](Changelog).
 
 To migrate, use "/chc migrate chc8". Take backups. Downgrading is unsupported at the moment.
 
-## Upgrading from ChatControl Free (5th generation)
+### Upgrading Permissions
+We understand how frustrating changing permissions can be, so we try to keep these changes at minimum. Unfortunately sometimes these are unavoidable, especially when systems change.
+
+ChatControl Red has new and edited permissions, see below.
+
+**a)** If you store permissions in a file, such as permissions.yml or similar, you can use a powerful text editor like Notepad++ or Sublime Text (see [Use Right Encoding](Use-Right-Encoding)] to find and replace changed permissions automatically.
+
+**b)** If you store permissions in a remote database, you can use phpMyAdmin portal that most database providers have to open the appropriate table, find the old permissions and simply change them with one click. Example below with LuckPerms:
+
+![changing perms over db luckperms](https://i.imgur.com/5xz8tLN.gif)
+
+## Upgrading From ChatControl Free (5th Generation)
 Unfortunately, due to the amount of changes, you will need to regenerate your folders. If you spent months creating your rules, don't worry. Almost all of the syntax will work the same, but we still encourage a clean install due to minor changes you will face. Please see [Rules](Rules) and check your operators.
