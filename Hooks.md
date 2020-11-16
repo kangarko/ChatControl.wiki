@@ -30,6 +30,8 @@ Support for party chat, see [Channels](Channels).
 ### mcMMO
 Spying for party chat and support for party chat, see [Channels](Channels).
 
+You can use mcMMO or ChatControl for party chat, both are fine. You can use ChatControl's channels system to have a channel for only people in mcMMO parties. If mcMMO party chat is used, we will show its messages to spying ChatControl players
+
 ### Multiverse-Core
 We use world name aliases from Multiverse-Core in the {world} variable.
 
