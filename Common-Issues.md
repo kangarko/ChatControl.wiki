@@ -90,6 +90,9 @@ Remove chc from **Command_Aliases** in settings.yml. You can write your own comm
 Command_Aliases: [chatcontrol, chc, anotheralias]
 ```
 
+### How to only announce subtitle with /chc announce?
+If you only want subtitle, send "/chc announce title |my subtitle message" (see the | before the message).
+
 ### /tell and /reply is causing lag!
 
 If you have Toast notifications enabled (Private_Messages.Toasts in your settings.yml), note that this naturally causes some lag since the advancements must be written on a file and immediately deleted. 
