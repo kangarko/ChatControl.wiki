@@ -78,6 +78,9 @@ There is a default rule for that hidden in rules/chat.txt, remove # from the two
 ### Tab completion does not work correctly!
 Make sure you have tab-complete set to -1 in your spigot.yml file in the root server folder.
 
+### I am getting kicked when removing messages with [X]
+Give yourself "chatcontrol.bypass.spamkick" permission.
+
 # Commands
 
 ### '/chc' is interfering with another plugin! (e.g ChestCommands)!
