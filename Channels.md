@@ -127,6 +127,11 @@ How your message will look on Discord. If not specified, we use default Discord 
 
 To hide from Discord, set it to "none". We only will send it to Discord if you connect your channels to it, see [Discord](Discord) for quick tutorial.
 
+#### "Format_Spy"
+How your message will look to spying players. If not specified, we use default Format_Chat from Spy section of settings.yml.
+
+To hide from Discord, set it to "none". You can use "@noprefix " before the format to not use the Spy prefix from that section, and use {channel} variable to get the channel name player is chatting from, to show for the spying player.
+
 #### "Range"
 How far in blocks around player should others see the message? 
 
