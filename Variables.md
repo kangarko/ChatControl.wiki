@@ -6,6 +6,8 @@ For a tutorial on variables in variables/ folder, see [JavaScript Variables](Jav
 
 > TIP: Use "/chc info variable <message>" to test different variables in a demo message.
 
+**Warning:** We may lowercase placeholders for performance reasons. If your PlaceholderAPI contains a variable with Uppercased Letters that doesn't work, try writing it in all lower space: Such as {VotingPlugin_alltimetotal} to {votingplugin_alltimetotal}
+
 ## Native Variables
 
 By default we support the following variables almost everywhere. If you need more, install PlaceholderAPI or MVdWPlaceholderAPI.
