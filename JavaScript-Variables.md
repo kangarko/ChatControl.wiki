@@ -40,11 +40,11 @@ Value: "player.getItemInHand().getType()"
 Hover_Item: "player.getItemInHand()"
 ```
 
-The first mandatory key is "Type", this is either "FORMAT" or "MESSAGE", see above for how they work.
+The first mandatory key is "**Type**", this is either "FORMAT" or "MESSAGE", see above for how they work.
 
-The second mandatory setting is "Key", that simply means what message you need to put in the chat or a format as the variable. In this case, it is "[item]." Do not put {} or [] around it, these are automatically placed according to variable type!
+The second mandatory setting is "**Key**", that simply means what message you need to put in the chat or a format as the variable. In this case, it is "[item]." Do not put {} or [] around it, these are automatically placed according to variable type!
 
-The third and final mandatory key is "Value", that is simply a JavaScript code that will return the value such as "Hello World" and replace our "[item]".
+The third and final mandatory key is "**Value**", that is simply a JavaScript code that will return the value such as "Hello World" and replace our "[item]".
 
 ## Multiline Variables
 
@@ -89,7 +89,7 @@ Let's analyze this code really quickly:
 
 ## Available Options
 
-Three two mandatory keys, "Type", "Key" and "Value" are discussed above. Besides those, you can write the following options to your yml file:
+Three two mandatory keys, **"Type", "Key" and "Value"** are discussed above. Besides those, you can write the following options to your yml file:
 
 ### Sender_Condition
 ```yaml
