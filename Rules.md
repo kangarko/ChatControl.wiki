@@ -22,6 +22,102 @@ To open RS files, you need to pay $49 to download our premium RulesOpener. Just 
 
 You can remove/edit everything in rules/ as you wish. We apply rules from top to bottom order.
 
+## Groups
+
+You can bulk the operators above together in groups.rs file. 
+
+In this file, simply create rules using the same operators as above but instead of "match" use "group <name>" to create a rule. Then return back to your rules files and reference to this group using "group <name>".
+
+That way, you can deal with of 100s swear words easily without having to copy-paste operators under every rule.
+
+## Imports
+
+Every rule .rs file can import rules from other rs files (except from groups.rs) by using the follow operator below. You can add multiple operators if you wish, but you cannot create your own files.
+
+`@import <rule type>`
+
+## Which placeholders can I use?
+Please see [Variables page](Variables) for a list of placeholders you can use. Please know that not all placeholders are available on all places within the rules files.
+
+## Chinese / Cyrillic / Accented languages and rules
+Rules should work fine for your non-English language and we even make it easier to catch swears by replacing accents so that á ä ô and others get replaced into regular a and o. If you want to disable this feature set **Rules.Strip_Accents** to **false** in **settings.yml**.
+
+## Making Efficient Rules
+Below is an example of a filter which blocks the word "fuck", and is also immune to some bypasses like `f.u.c.k` and even `fuuu-ck`. It is simple to configure it to match other words, too.
+
+[[https://i.imgur.com/98Oew9Z.png]]
+
+---
+
+Here is an example of a rule that catches 'jerk', even in forms like jeeerrk and so on.
+
+    match \b(j+(\W|\d|_)*e+(\W|\d|_)*r+(\W|\d|_)*k+(\W|\d|_)*)
+    group swear
+
+The 'match' operator has a regular expression that is evaluated against players' messages. If it matches, the rule applies. The latter operator, 'group', tells the program to do all the instructions stated in the 'swear' group in `groups.rs` file. You can write all the operators manually to the rule itself, if you want, but in case you wish to handle multiple swear words the same way, it becomes more convenient to store the instructions in one place.
+
+## Whitelisting / allowing links or IPs
+To allow your server's website, open rules/global.rs, find the following line:
+
+`ignore string minecraft:|youtube.com|imgur.com`
+
+And add the desired domain name to it at the end separated with |, such as "|myserver.com". You can add multiple websites separated by |.
+
+To whitelist your server's IP, see the rule above, named "ip" (it says "# IP filter." in comments). We don't have the ignore operator there so you have to write it:
+
+`ignore string 12\.123\.12\.123`
+
+You need to put \ before the dots in your IP address because the ignore string is a regular expression, that means the dot means something else than in plain English. By prefixing it with \ you make the filter ignore this specific IP address and nothing else. You can put the content after "ignore string " to https://regex101.com/ to see what it matches or not.
+
+To whitelist more IP addresses, place them after the first one separated by | as you could see above when whitelisting domains.
+
+## Whitelisting phrases
+Some rules such as "tits" may catch messages such as "but its" or similar. You can fix this in two ways:
+
+**a)** Add the \b characters in the match rule. This makes the rule only match if the message does not have a whitespace either in front (if you put \b in front) or at the end (if you put \b as the last thing in the match):
+
+`match \btits`
+
+This will match "tits" but not "but its". Similarly, you can add also add \b at the end to make it only match when it ends with a whitespace. Be aware that such rules are easier to bypass.
+
+**b)** Use "ignore string" operator. This is the best solution to allow certain words and won't make the rule easier to bypass:
+
+```
+match anal
+ignore string analog|an all
+```
+
+This will prevent the two phrases 'analog' and 'an all' being blocked. To ignore multiple words, use the | letter as a separator (shown above, in that case we will ignore both "analog" and "an all").
+
+## Whitespace
+If you wish to block a message containing spaces inside ("f u c k", or "come to m y s e r v e r . c o m"), use the 'before strip' operator. Insert it under each rule you want to affect and all whitespaces will be removed:
+
+```
+match <your rule>
+before strip \s*
+[...]
+```
+
+## Prevent unicode such as Ⓝ Ⓞ Ⓟ Ⓠ Ⓡ Ⓢ Ⓣ
+Below you will find a rule that denies all special, unicode characters. Those are misused to bypass filters. Please keep in mind that non-english languages might use them as well. You can past it directly to rules/rules.txt.
+```
+match [^\u0000-\u007F]+
+then warn Unicode is prohibited
+then deny
+```
+
+## Regular expression group captures
+
+The plugin supports regex capturing groups and it is possible to refer to them in other operators with `$<number>`. TIP: If the `$1` is not displaying relevant information, use `$0` instead.
+
+Don't forget to define groups by `()` brackets in your matching expressions!
+
+Example:
+````
+match (You are being teleported to) (.*)
+then rewrite You have been moved to . Do /spawn to get back.
+````
+
 ## Operators
 
 Each rule consists of different things, we call them operators. We invented a custom language to write these because there simply was no other way and yaml was ineffective.
@@ -426,100 +522,4 @@ Makes this rule load to memory but be disabled. Used in "/chc rule" commands to 
 Example:
 ````
 disabled
-````
-
-## Groups
-
-You can bulk the operators above together in groups.rs file. 
-
-In this file, simply create rules using the same operators as above but instead of "match" use "group <name>" to create a rule. Then return back to your rules files and reference to this group using "group <name>".
-
-That way, you can deal with of 100s swear words easily without having to copy-paste operators under every rule.
-
-## Imports
-
-Every rule .rs file can import rules from other rs files (except from groups.rs) by using the follow operator below. You can add multiple operators if you wish, but you cannot create your own files.
-
-`@import <rule type>`
-
-## Which placeholders can I use?
-Please see [Variables page](Variables) for a list of placeholders you can use. Please know that not all placeholders are available on all places within the rules files.
-
-## Chinese / Cyrillic / Accented languages and rules
-Rules should work fine for your non-English language and we even make it easier to catch swears by replacing accents so that á ä ô and others get replaced into regular a and o. If you want to disable this feature set **Rules.Strip_Accents** to **false** in **settings.yml**.
-
-## Making Efficient Rules
-Below is an example of a filter which blocks the word "fuck", and is also immune to some bypasses like `f.u.c.k` and even `fuuu-ck`. It is simple to configure it to match other words, too.
-
-[[https://i.imgur.com/98Oew9Z.png]]
-
----
-
-Here is an example of a rule that catches 'jerk', even in forms like jeeerrk and so on.
-
-    match \b(j+(\W|\d|_)*e+(\W|\d|_)*r+(\W|\d|_)*k+(\W|\d|_)*)
-    group swear
-
-The 'match' operator has a regular expression that is evaluated against players' messages. If it matches, the rule applies. The latter operator, 'group', tells the program to do all the instructions stated in the 'swear' group in `groups.rs` file. You can write all the operators manually to the rule itself, if you want, but in case you wish to handle multiple swear words the same way, it becomes more convenient to store the instructions in one place.
-
-## Whitelisting / allowing links or IPs
-To allow your server's website, open rules/global.rs, find the following line:
-
-`ignore string minecraft:|youtube.com|imgur.com`
-
-And add the desired domain name to it at the end separated with |, such as "|myserver.com". You can add multiple websites separated by |.
-
-To whitelist your server's IP, see the rule above, named "ip" (it says "# IP filter." in comments). We don't have the ignore operator there so you have to write it:
-
-`ignore string 12\.123\.12\.123`
-
-You need to put \ before the dots in your IP address because the ignore string is a regular expression, that means the dot means something else than in plain English. By prefixing it with \ you make the filter ignore this specific IP address and nothing else. You can put the content after "ignore string " to https://regex101.com/ to see what it matches or not.
-
-To whitelist more IP addresses, place them after the first one separated by | as you could see above when whitelisting domains.
-
-## Whitelisting phrases
-Some rules such as "tits" may catch messages such as "but its" or similar. You can fix this in two ways:
-
-**a)** Add the \b characters in the match rule. This makes the rule only match if the message does not have a whitespace either in front (if you put \b in front) or at the end (if you put \b as the last thing in the match):
-
-`match \btits`
-
-This will match "tits" but not "but its". Similarly, you can add also add \b at the end to make it only match when it ends with a whitespace. Be aware that such rules are easier to bypass.
-
-**b)** Use "ignore string" operator. This is the best solution to allow certain words and won't make the rule easier to bypass:
-
-```
-match anal
-ignore string analog|an all
-```
-
-This will prevent the two phrases 'analog' and 'an all' being blocked. To ignore multiple words, use the | letter as a separator (shown above, in that case we will ignore both "analog" and "an all").
-
-## Whitespace
-If you wish to block a message containing spaces inside ("f u c k", or "come to m y s e r v e r . c o m"), use the 'before strip' operator. Insert it under each rule you want to affect and all whitespaces will be removed:
-
-```
-match <your rule>
-before strip \s*
-[...]
-```
-
-## Prevent unicode such as Ⓝ Ⓞ Ⓟ Ⓠ Ⓡ Ⓢ Ⓣ
-Below you will find a rule that denies all special, unicode characters. Those are misused to bypass filters. Please keep in mind that non-english languages might use them as well. You can past it directly to rules/rules.txt.
-```
-match [^\u0000-\u007F]+
-then warn Unicode is prohibited
-then deny
-```
-
-## Regular expression group captures
-
-The plugin supports regex capturing groups and it is possible to refer to them in other operators with `$<number>`. TIP: If the `$1` is not displaying relevant information, use `$0` instead.
-
-Don't forget to define groups by `()` brackets in your matching expressions!
-
-Example:
-````
-match (You are being teleported to) (.*)
-then rewrite You have been moved to . Do /spawn to get back.
 ````
