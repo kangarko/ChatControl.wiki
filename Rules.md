@@ -200,6 +200,16 @@ require script {sender_is_player}
 require script player.getHandle().ping > 10
 ````
 
+#### `require gamemode <survival/creative/adventure/spectate>`
+Only apply rule if sender has the given gamemode. You can use | to specify multiple gamemodes to require.
+
+Example: 
+
+````
+require gamemode creative
+require gamemode adventure|spectate
+````
+
 #### `require world <world name>`
 If sender is not within any of the given world(s), ignore the rule. Use | to separate multiple worlds to ignore.
 
