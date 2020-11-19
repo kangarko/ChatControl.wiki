@@ -160,3 +160,6 @@ Available parties are:
 How long should players write between each messages to this channel? This overrides Anti_Spam.Chat.Delay from settings.yml section below Channels. If not set, we use the Anti_Spam option.
 
 This supports [Groups](Groups) so VIP players or staff can type faster. Discord is also supported.
+
+#### "Bungee"
+Shall we send channel data over BungeeCord? This will then broadcast the message on all servers having a channel with the same name. If this is not set, uses the global setting from Integration section of settings.yml
