@@ -91,6 +91,16 @@ require sender script {sender_is_player}
 require receiver script player.getHandle().ping > 10
 ````
 
+#### `require sender gamemode <survival/creative/adventure/spectate>` and `require receiver gamemode <survival/creative/adventure/spectate>`
+If player does not have the given gamemode, the message will not show. You can use | to specify multiple gamemodes.
+
+Example: 
+
+````
+require sender gamemode creative
+require receiver gamemode adventure|spectate
+````
+
 #### `require sender world <world name>` and `require receiver world <world name>`
 If player is not within any of the given world(s), not show this message. Use | to separate multiple worlds to ignore.
 
