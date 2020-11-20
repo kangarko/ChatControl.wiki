@@ -20,16 +20,12 @@ You can control where you want spying enabled by configuring Apply_On in Spy sec
 
 ### Toggle Spying
 
-Enabling spying is very difficult. First, you have to have Java installed, then need Minecraft installed and finally you have to connect to a server.
-
-Alrighty, once you're on a server and you got "chatcontrol.command.spy" permission, the glorious command you need to type is "/spy on".
-
-Or, type "/spy menu" to perform the same action using a menu, because why not.
+Give yourself "chatcontrol.command.spy" permission and type "/spy on" or use "/spy menu" to perform the same action.
 
 ### Spy Commands
 
 #### /spy on
-Very difficult command, do not use. I am f kidding, this will enable all spying.
+Enable all spying.
 
 #### /spy off
 Disable spying everything.
