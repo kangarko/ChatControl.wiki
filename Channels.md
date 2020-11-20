@@ -120,7 +120,7 @@ You can use all variables here, see [Variables](Variables).
 #### "Format_Console"
 Represents how the channel message will look in the console. If you don't specify this, we use the default console formatting from Channels section of settings.yml above.
 
-To hide from console, set it to "none".
+To hide from console, set it to "none". **Warning**: The only way to hide console log is to cancel the event, which may conflict with DynMap or other plugins. Be careful hiding this!
 
 #### "Format_Discord"
 How your message will look on Discord. If not specified, we use default Discord formatting from Channels section of settings.yml above.
