@@ -93,6 +93,42 @@ Other than that, I'd like to invite you to use this release and hope it will con
 
 And of course tons of bug fixes and under-the-hood improvements! 
 
+## Edited Permissionss
+
+New/Edited/Removed Permissions (New/edited are in + and removed are in -)
+
+````
++ ANNOUNCE = "chatcontrol.command.announce.{type}";
++ BOOK = "chatcontrol.command.book";
++ BUNGEE = "chatcontrol.command.bungee";
++ CAPTCHA = "chatcontrol.command.captcha";
++ DEBUG = "chatcontrol.command.debug";
++ INSPECT = "chatcontrol.command.inspect";
++ LOG = "chatcontrol.command.log";
++ MAIL = "chatcontrol.command.mail";
++ TOGGLE = "chatcontrol.command.toggle.{type}"
++ CAPS = "chatcontrol.bypass.caps";
++ CLEAR = "chatcontrol.bypass.clear";
++ DELAY = "chatcontrol.bypass.delay";
++ GRAMMAR = "chatcontrol.bypass.grammar";
++ LOG = "chatcontrol.bypass.log";
++ LOGIN_DELAY = "chatcontrol.bypass.logindelay";
++ LOGIN_USERNAMES = "chatcontrol.bypass.loginusernames";
+
+- CLEAR_SILENT = "chatcontrol.command.clear.silent";
+- CLEAR_ANONYMOUS = "chatcontrol.command.clear.anonymous";
+- FAKE = "chatcontrol.command.fake";
+- IMPORT = "chatcontrol.command.import";
+- ADMIN_CHAT = "chatcontrol.command.adminchat";
+- ADMIN_CHAT_READ = "chatcontrol.command.adminchat.read";
+- DELAY_COMMANDS = "chatcontrol.bypass.time.commands";
+- SIMILAR_COMMANDS = "chatcontrol.bypass.dupe.commands";
+- DELAY_CHAT = "chatcontrol.bypass.time.chat";
+- SIMILAR_CHAT = "chatcontrol.bypass.dupe.chat";
+- LIMIT_CHAT = "chatcontrol.bypass.limit.chat";
+- LIMIT_PARROT = "chatcontrol.bypass.limit.parrot";
+````
+
 ## Upgrading
 
 If you're coming from ChatControl Free, unfortunately you'd have to reset your configuration. If you're coming from ChatControl 8, we offer almost automatic easy migration. See [Upgrading](Upgrading) for more information.
