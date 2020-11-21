@@ -333,6 +333,15 @@ Example:
 then log {player} at {world} {x} {y} {z} has joined!
 ````
 
+#### `then write`
+Write a message to the file.
+
+Example:
+
+````
+then write logs/swear.log {player} at {world} {x} {y} {z} has triggered this rule with: {original_message}
+````
+
 #### `then abort`
 Stop processing messages that follow after this one. We process messages from top to bottom of your files.
 
