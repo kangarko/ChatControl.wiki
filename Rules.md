@@ -420,7 +420,7 @@ You can also specify a format name there to be used.
 Example:
 
 ````
-then notify chatcontrol.rules.swear &8[&4{rule_name} violation&8] &c{player} wrote: {message}
+then notify chatcontrol.rules.swear &8[&4{rule_name} violation&8] &c{player} wrote: {original_message}
 then notify chatcontrol.rules.ad Ad_Info
 ````
 
@@ -484,6 +484,15 @@ Example:
 
 ````
 then log {player} at {world} {x} {y} {z} has triggered this rule!
+````
+
+#### `then write`
+Write a message to the file.
+
+Example:
+
+````
+then write logs/swear.log {player} at {world} {x} {y} {z} has triggered this rule with: {original_message}
 ````
 
 #### `then abort`
