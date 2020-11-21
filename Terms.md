@@ -2,7 +2,7 @@ By using any of "MineAcademy products" such as ChatControl, Boss, CoreArena, Con
 
 ### PLEASE READ THIS PAGE IN FULL. IT WILL ONLY TAKE A FEW MINUTES.
 
-**Distribution of paid products is not allowed**: You are not allowed to distribute the products. This applies both to the binaries or any sources. Illegal distribution can lead to legal action.
+**Distribution of paid products is not allowed**: You are not allowed to distribute the products. This applies both to the binaries or any sources. Illegal distribution can lead to legal action. You can decompile our plugins to learn but you cannot copy paste code into plugins you publish online.
 
 **Support is only given on GitHub:** Support is only given through the respective GitHub Issues page with each product. For paid products, you must be a buyer and able to produce evidence upon request to receive support. For pre-sale questions visit https://mineacademy.org/contact.
 
