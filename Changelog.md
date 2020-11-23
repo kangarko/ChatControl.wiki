@@ -27,6 +27,9 @@ Thanks to people below, which spent hundreds of hours hanging in the Issues sect
 * [malonnnn](https://github.com/malonnnn)
 * [Mc_Coco](https://github.com/coco0325)
 * [KasearMC](https://github.com/KasearMC)
+* Bananaa#1471
+* Jesse.#3057
+* _OfTeN_#1337
 * and many many more...!
 
 If I forgot someone please contact me at matej(at)mineacademy.org!
