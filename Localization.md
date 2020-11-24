@@ -2,7 +2,7 @@ Want to change messages like "Wait (x) seconds before chatting again" in antispa
 
 ChatControl speaks your language! We offer plenty of world's languages that will translate the vast majority of plugin's messages to your language, or to what you choose yourself.
 
-[![Video tutorial](https://i.imgur.com/xYo3RNm.png)](https://www.youtube.com/watch?v=uD4VZ36WG5g "Click to Watch!")
+[![Video tutorial](https://i.imgur.com/xYo3RNm.png)](https://www.youtube.com/watch?v=19B1C2UxDfY "Click to Watch!")
 
 ## Available Localizations
 For up-to-date information about what languages we support, please see the Locale key in `settings.yml`.
