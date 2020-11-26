@@ -18,3 +18,8 @@ By default, the localization is set to English (_en_). To change this, edit the 
 Customizing any message is as simple as opening the localization/ folder and then editing the messages_X.yml file, where X represents the Locale key from `settings.yml`, such as messages_en.yml. Simply make direct changes to that file and you're good!
 
 > Before you edit your localization, check the [Encoding](https://github.com/kangarko/ChatControl-Red/wiki/Use-Right-Encoding) article to prevent losing your messages.
+
+## Customizing /channel or /chc
+To customize /channel, edit the Channels section in your locale file. You can also set Use_Alternative_Header to true in the same section and then edit the "Header_Alternative" and "Header_Alternative_Channel" keys.
+
+To customize /chc, edit Commands section in your locale file. You can also set Use_Alternative_Header to true in the same section at the bottom and then edit the "Alternative_Header" key to completely change your /chc command output.
