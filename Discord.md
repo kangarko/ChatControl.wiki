@@ -20,23 +20,30 @@ Configure DiscordSRV as per [this guide](https://www.spigotmc.org/resources/disc
 
 ![joke](https://i.imgur.com/8eeEtFs.png)
 
-The image above may get outdated really fast, please check [this](https://www.spigotmc.org/resources/discordsrv.18494/) link for up to date info on connecting discord.
+**NOTICE:** The image above may get outdated really fast, please check [this](https://www.spigotmc.org/resources/discordsrv.18494/) link for up to date info on connecting discord.
 
 ### 4) Add Channels To DiscordSRV
 
-Copy the channel ID of your channels you want connected. Open up Discord client, right click your channel and select _Copy ID_.
+Copy the channel ID of your channels you want connected. Open up Discord client, right click your channel and select _Copy ID_. 
 
 ![Copy ID](https://i.imgur.com/uZvFFYT.png)
 
-Now open up config.yml in plugins/DiscordSRV. Insert `, "channel-name": "channel-id"` at the end of Channels or without the initial ',' in case your Channels are empty. This is how multiple connected channels look like:
+Now open up config.yml in plugins/DiscordSRV. Insert `, "channel-name": "channel-id"` at the end of Channels or without the initial ',' in case your Channels are empty. **Use the exact channel names as you have on Discord.** This is how multiple connected channels look like:
 
 ![discord channels json](https://i.imgur.com/JDCIaZY.png)
 
 ### 5) Add Channels To ChatControl
 
-Finally, open settings.yml in ChatControl/ folder, find Integration.Discord.Connected_Channels section and paste the channel ID's there with ChatControl channel names you want connected.
+Finally, open settings.yml in ChatControl/ folder, find Integration.Discord.Connected_Channels section and paste the channel ID's there with ChatControl channel names you want connected. **Use the channel names you have installed on ChatControl, which may be different than those on Discord.**
 
 ![Link ChatControl](https://i.imgur.com/HXF9SfD.png)
 
-That's it! If you use "then discord" operator in rules, you will need to specify these channel names. They can be different that what you have on Discord.
+### 6) Enable Discord for channels or rules
+
+Now simply locate channels where you want Discord connected, place the Discord key there and set it to true:
+
+![a](https://i.imgur.com/w3hUo15.png)
+
+
+You can also use the "then discord" operator in [Rules](Rules), such as "then discord admin Hello world!". Specify the channel name that equals to the one from settings.yml from step 5. This can be different that what you have on Discord.
 
