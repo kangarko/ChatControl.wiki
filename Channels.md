@@ -43,6 +43,13 @@ For example, give players `chatcontrol.channel.autojoin.standard.write` to autom
 
 TIP: To understand how auto-join works in-game, set Debug key in settings.yml to [channels-join] and restart.
 
+### Important: Do this if players are getting kicked out of channels:
+We periodically check players if they can stay in channels and remove those who no longer have channel join permission or have channels over limit.
+
+Ensure to give them `chatcontrol.channel.join.{channel}.{mode}` permission. Replace {channel} with the channel name, and {mode} with either "read", or "write". 
+
+Also, leave `Show_Tips` options on true in settings.yml. When we remove a player, we then print an informative console message so that you understand why that happened.
+
 ### Removing Messages
 
 If you have ProtocolLib installed, there's a way to remove every chat message, even from Discord and BungeeCord. See formats/chat.yml format for the delete part where we invoke a hidden command to achieve this.
