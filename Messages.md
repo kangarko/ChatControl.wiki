@@ -350,6 +350,14 @@ Example:
 then abort
 ````
 
+#### `bungee`
+Makes this messages broadcast over BungeeCord network.
+
+Example:
+````
+bungee
+````
+
 #### `disabled`
 Makes this messages load to memory but be disabled. Used in "/chc toggle" commands to toggle messages.
 
@@ -357,6 +365,7 @@ Example:
 ````
 disabled
 ````
+
 
 # Join, Quit And Kick Conditions
 
