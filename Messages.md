@@ -351,7 +351,7 @@ then abort
 ````
 
 #### `bungee`
-Makes this messages broadcast over BungeeCord network.
+Makes this messages broadcast over BungeeCord network. See this example: https://i.imgur.com/vUVNjws.png
 
 Example:
 ````
