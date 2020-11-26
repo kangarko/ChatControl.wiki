@@ -1,5 +1,7 @@
 With ChatControl, you can connect your channels to Discord. You can even send any message such as alert staff about ads or misbehavior, or broadcast death messages to any Discord channel!
 
+**Video tutorial below, click the image to watch:**
+
 [![Video tutorial](https://i.imgur.com/rHqj6IZ.png)](https://www.youtube.com/watch?v=8i3vaE6byxY "Click to Watch!")
 
 ***
