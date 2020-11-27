@@ -192,14 +192,17 @@ public final class Permissions extends FoPermissions {
 	@PermissionGroup("Use certain colors in chat via & or via command.")
 	public static final class Color {
 
-		@Permission("Enable to use certain colors or decoration via /{label} color.")
-		public static final String GUI = "chatcontrol.guicolor.{color}";
+		@Permission("Enable to use & color codes for colors and decoration.")
+		public static final String LETTER = "chatcontrol.color.{color}";
 
 		@Permission("Enable to use hex colors or decoration, also via /{label} color. Replace color with the code without #.")
 		public static final String HEX = "chatcontrol.hexcolor.{color}";
 
-		@Permission("Enable to use & color codes for colors and decoration.")
-		public static final String LETTER = "chatcontrol.color.{color}";
+		@Permission("Enable to use certain colors or decoration via /{label} color.")
+		public static final String GUI = "chatcontrol.guicolor.{color}";
+
+		@Permission(value = "Allow players use & and hex colors. Replace apply_on with Colors.Apply_On sections from settings.yml (by default players can use colors everywhere)", def = true)
+		public static final String USE = "chatcontrol.use.color.{apply_on}";
 	}
 
 	@PermissionGroup("Prevent applying certain parts of the plugin.")
