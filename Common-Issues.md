@@ -53,6 +53,9 @@ Set the "Debug" option in settings.yml file to "[discord]", restart your server 
 ### The `<center>` prefix doesn't exactly centers chat when colors/Russian/Greek etc. special characters are used!
 Unfortunately this is the case of the free library extension we are using, anyone is encouraged to make a pull request to fix that: https://github.com/kangarko/Foundation/blob/master/src/main/java/org/mineacademy/fo/ChatUtil.java
 
+### My format does not display hover/click/suggest command and other interactive elements!
+If you format is over 32,000 letters we need to remove those to avoid player from being kicked out. Set "Debug" key in settings.yml to "[component]" to see if there is a console message "Message to X was too large, removing interactive elements to avoid kick." when that happens. Try making your format smaller/less text. Unfortunately this is a hard limit of Spigot.
+
 # Antispam And Rules
 
 ### How to edit messages 'You have to wait X seconds before another message' or 'Please do not post the same or similar messages' or announcement format:
