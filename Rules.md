@@ -4,6 +4,9 @@ Rules are used to match [advertisements](https://mineacademy.org) in messages, s
 
 ![filter](https://i.imgur.com/2GeqdSJ.gif)
 
+### Important Packet Rules Information
+If you use ViaVersion, ProtocolSupport or any weird Spigot fork, packet rules may not function and there's unfortunately nothing we can do about it.
+
 ***
 
 How they work is that they are simple regular expressions that we test against every message. When matched, they can execute numerous operators you define. The rules/ folder contains files for all aspects of the game:
