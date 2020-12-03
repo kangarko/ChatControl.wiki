@@ -14,7 +14,7 @@ By default we support the following variables almost everywhere. If you need mor
 
 Sometimes we provide more variables than the ones above, such as {message} when there's a message to replace. We can't enumerate them all here because they are different for channels etc., but please see the config files and you'll see them easily.
 
-| SimpleClan Variables 1 | SimpleClan Variables 2 |
+| Variable Name | Description |
 |---|---|
 | {player} or {player_name} | Dude's name. |
 | {tab_name} | Player's list name. |
@@ -55,6 +55,33 @@ Sometimes we provide more variables than the ones above, such as {message} when 
 | {error_prefix} or {prefix_error} | Return the error prefix from your localization. |
 | {question_prefix} or {prefix_question} | Return the question prefix from your localization. |
 | {announce_prefix} or {prefix_announce} | Return the announce prefix from your localization. |
+
+## PlaceholderAPI-Compatible Variables
+
+The variables below can be used with the PlaceholderAPI plugin anywhere, or, remove "chatcontrolred" from them to use them in our plugin.
+
+| Variable Name | Description |
+|---|---|
+| {chatcontrolred_label_channel} | The first command alias that triggers channel command, such as "/channel". This is set in settings.yml.  |
+| {chatcontrolred_label_ignore} | The first command alias that triggers ignore command. |
+| {chatcontrolred_label_mail} | The first command alias that triggers mail command. |
+| {chatcontrolred_label_me} | The first command alias that triggers me command. |
+| {chatcontrolred_label_mute} | The first command alias that triggers mute command. |
+| {chatcontrolred_label_motd} | The first command alias that triggers motd command. |
+| {chatcontrolred_label_tag} | The first command alias that triggers tag command. |
+| {chatcontrolred_label_reply} | The first command alias that triggers reply command. |
+| {chatcontrolred_label_spy} | The first command alias that triggers spy command. |
+| {chatcontrolred_label_tell} | The first command alias that triggers tell command. |
+| {chatcontrolred_label_toggle} | The first command alias that triggers toggle command. |
+| {chatcontrolred_receiver_is_spying_<channel>} | Returns "true" or "false" if the player is spying the given channel. |
+| {chatcontrolred_receiver_in_channel_<channel>} | Returns "true" or "false" if the player is in the given channel. |
+| {chatcontrolred_channel} | Returns the player's current channel he's writing into. |
+| {chatcontrolred_nick} | Return player's nick, or player's name if not set. |
+| {chatcontrolred_prefix_tag} | Return player's prefix set with /tag, or "" if not set. | 
+| {chatcontrolred_suffix_tag} | Return player's suffix set with /tag, or "" if not set. |
+| {chatcontrolred_player_newcomer} | Returns "true" or "false" whether or not the player is newcomer. Newcomer limits are set in settings.yml |
+| {chatcontrolred_data_<key>} | Returns any data at the given key. This is set in rules with data-related operators, see [Rules](Rules). |
+
 
 ## The Plus Letter And Trailing Space Removal
 
