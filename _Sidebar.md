@@ -8,7 +8,7 @@
 **Basics**
 * [Compatibility](Compatibility)
 * [Installation](Installation)
-* [Upgrading](Upgrading)
+* [Upgrading / Migration](Upgrading)
 * [Commands](Commands)
 * [Configuration](Configuration)
 * [Localization](Localization)
