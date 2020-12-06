@@ -73,15 +73,15 @@ The variables below can be used with the PlaceholderAPI plugin anywhere, or, rem
 | {chatcontrolred_label_spy} | The first command alias that triggers spy command. |
 | {chatcontrolred_label_tell} | The first command alias that triggers tell command. |
 | {chatcontrolred_label_toggle} | The first command alias that triggers toggle command. |
-| {chatcontrolred_receiver_is_spying_<channel>} | Returns "true" or "false" if the player is spying the given channel. |
-| {chatcontrolred_receiver_in_channel_<channel>} | Returns "true" or "false" if the player is in the given channel. |
+| `{chatcontrolred_receiver_is_spying_<channel>}` | Returns "true" or "false" if the player is spying the given channel. |
+| `{chatcontrolred_receiver_in_channel_<channel>}` | Returns "true" or "false" if the player is in the given channel. |
 | {chatcontrolred_channel} | Returns the player's current channel he's writing into. |
-| {chatcontrolred_receiver_channel_mode_<channel>} | Returns the channel mode ("read" or "write") or "none" if player has no such channel. |
+| `{chatcontrolred_receiver_channel_mode_<channel>}` | Returns the channel mode ("read" or "write") or "none" if player has no such channel. |
 | {chatcontrolred_nick} | Return player's nick, or player's name if not set. |
 | {chatcontrolred_prefix_tag} | Return player's prefix set with /tag, or "" if not set. | 
 | {chatcontrolred_suffix_tag} | Return player's suffix set with /tag, or "" if not set. |
 | {chatcontrolred_player_newcomer} | Returns "true" or "false" whether or not the player is newcomer. Newcomer limits are set in settings.yml |
-| {chatcontrolred_data_<key>} | Returns any data at the given key. This is set in rules with data-related operators, see [Rules](Rules). |
+| `{chatcontrolred_data_<key>}` | Returns any data at the given key. This is set in rules with data-related operators, see [Rules](Rules). |
 
 
 ## The Plus Letter And Trailing Space Removal
