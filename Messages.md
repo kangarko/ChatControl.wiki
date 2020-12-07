@@ -16,7 +16,7 @@ Our system is very simple. You create a message "group", that will print one mes
 
 ![group](https://i.imgur.com/dMI10DG.png)
 
-We read the file from top to bottom. Each group can have certain conditions when to show a certain message. Such as different messages for VIP players, etc. (but so much more!) The program reads all groups from top to bottom and if the first group's conditions don't allow it to show, it moves down to the next one, and so on, until it finds the first group where it can show, and then it stops.
+**We read the file from top to bottom.** Each group can have certain conditions when to show a certain message. Such as different messages for VIP players, etc. (but so much more!) The program reads all groups from top to bottom and if the first group's conditions don't allow it to show, it moves down to the next one, and so on, until it finds the first group where it can show, and then it stops.
 
 There are only two mandatory things you need to write, when creating a message.
 
