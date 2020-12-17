@@ -233,8 +233,8 @@ require region warzone
 require region warzone|peacezone
 ````
 
-#### `require channel <channel name>`
-If sender is not within any of the given channel(s), ignore the rule. Use | to separate multiple channels to ignore.
+#### `require channel <channel name> [channel mode]`
+If sender is not within any of the given channel(s), ignore the rule. Use | to separate multiple channels to ignore. You can also specify the mode the sender must be in to require.
 
 Example:
 
@@ -341,8 +341,8 @@ ignore region warzone
 ignore region warzone|peacezone
 ````
 
-#### `ignore channel <channel names>`
-Only applied from chatting – when sender sent the message from a certain chat channel, ignore the rule. Use | to separate multiple channels.
+#### `ignore channel <channel names> [channel mode]`
+Only applied from chatting – when sender sent the message from a certain chat channel, ignore the rule. Use | to separate multiple channels. You can also specify the mode the sender must be in to ignore.
 
 Example:
 
