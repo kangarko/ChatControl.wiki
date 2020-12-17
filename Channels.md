@@ -4,7 +4,7 @@ In other words, channels are chatting rooms where players can talk about differe
 
 ![channels](https://i.imgur.com/Erxwd5D.png)
 
-Important: 
+**Important**: You can "disable" channels and only have one chat everywhere. See the section below for a tutorial on doing this.
 
 ***
 
