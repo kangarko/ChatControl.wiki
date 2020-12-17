@@ -61,6 +61,25 @@ Previously, in ChatControl Pro, you could turn channels off and only have one ch
 
 [![Video tutorial](https://i.imgur.com/MtMpN15.png)](https://www.youtube.com/watch?v=EKziLXSjwhY "Click to Watch!")
 
+### Creating Channel Toggle
+If you'd like to let players toggle between a channel, for example by doing "/admin toggle" they will join/leave the admin channel, you can simply achieve this using our [Rules](Rules) system and the ignore/require channel operators. Here are the two rules from rules/commands.rs file.
+
+````
+# This rule only executes when player is not in the admin channel for reading.
+match ^(\/admin toggle)
+dont verbose
+ignore channel admin write
+then command channel join admin write
+then deny
+
+# This rule only executes when player is in the admin channel for writing.
+match ^(\/admin toggle)
+dont verbose
+require channel admin write
+then command channel join standard write
+then deny
+````
+
 ### Channel Commands
 
 #### /ch or /channel
