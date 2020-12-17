@@ -4,6 +4,8 @@ In other words, channels are chatting rooms where players can talk about differe
 
 ![channels](https://i.imgur.com/Erxwd5D.png)
 
+Important: 
+
 ***
 
 ## How Channels Work?
@@ -54,7 +56,12 @@ Also, leave `Show_Tips` options on true in settings.yml. When we remove a player
 
 If you have ProtocolLib installed, there's a way to remove every chat message, even from Discord and BungeeCord. See formats/chat.yml format for the delete part where we invoke a hidden command to achieve this.
 
-### Channel commands
+### Not Having Channels And Only Having 1 Chat (Classic System)
+Previously, in ChatControl Pro, you could turn channels off and only have one chat everywhere. On top of that, you could have your admin and bungee chats. Check out the video below to learn how to achieve the same using our new channels system:
+
+[![Video tutorial](https://i.imgur.com/MtMpN15.png)](https://www.youtube.com/watch?v=EKziLXSjwhY "Click to Watch!")
+
+### Channel Commands
 
 #### /ch or /channel
 List your channels.
