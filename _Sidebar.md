@@ -15,6 +15,8 @@
 * [Permissions](Permissions)
 
 **Learn**
+* **[BungeeCord](BungeeCord)**
+* **[Discord](Discord)**
 * [Channels](Channels)
 * [Formats](Formats)
 * [Rules](Rules)
@@ -24,8 +26,6 @@
 * [Logs](Logs)
 * [Spying](Spy)
 * [Books](Books)
-* [BungeeCord](BungeeCord)
-* [Discord](Discord)
 
 **Tweaking**
 * [Chat Bots](Chat-Bots)
