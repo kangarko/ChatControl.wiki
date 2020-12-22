@@ -47,14 +47,22 @@ You must save the file in the right encoding, see [Use-Right-Encoding]Use-Right-
 
 Please also make sure to surround the message that contains these characters with quotes ("").
 
-### Discord integration does not work / stopped working!
-Set the "Debug" option in settings.yml file to "[discord]", restart your server completely (do not reload and do not use PlugMan) and notice the console message when that happens. It will give you instructions on how to fix that, or you can open a ticket and paste the messages there.
-
 ### The `<center>` prefix doesn't exactly centers chat when colors/Russian/Greek etc. special characters are used!
 Unfortunately this is the case of the free library extension we are using, anyone is encouraged to make a pull request to fix that: https://github.com/kangarko/Foundation/blob/master/src/main/java/org/mineacademy/fo/ChatUtil.java
 
 ### My format does not display hover/click/suggest command and other interactive elements!
 If you format is over 32,000 letters we need to remove those to avoid player from being kicked out. Set "Debug" key in settings.yml to "[component]" to see if there is a console message "Message to X was too large, removing interactive elements to avoid kick." when that happens. Try making your format smaller/less text. Unfortunately this is a hard limit of Spigot.
+
+# Discord 
+
+### Discord integration does not work / stopped working!
+Set the "Debug" option in settings.yml file to "[discord]", restart your server completely (do not reload and do not use PlugMan) and notice the console message when that happens. It will give you instructions on how to fix that, or you can open a ticket and paste the messages there.
+
+### I cannot use @ mentions or my discord plugin broke when ChatControl Red is installed!
+
+When you send a message, by default we have to unsend it and send it again through our own system. This makes filtering functional but poses some limitations. You can turn this off in Integration section of settings.yml, see:
+
+![a](https://i.imgur.com/TKaANEK.png)
 
 # Antispam And Rules
 
