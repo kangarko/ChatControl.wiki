@@ -4,6 +4,12 @@ With ChatControl, you can connect your channels to Discord. You can even send an
 
 [![Video tutorial](https://i.imgur.com/rHqj6IZ.png)](https://www.youtube.com/watch?v=8i3vaE6byxY "Click to Watch!")
 
+### Important: If you want rules and filtering for your Discord, the @ mentions or your other Discord plugin may not work.
+
+When you send a message to Discord, by default we have to unsend it and send it again through our own system. This makes filtering functional but poses some limitations. You can turn this off in Integration section of settings.yml, see:
+
+![a](https://i.imgur.com/TKaANEK.png)
+
 ***
 
 ### 1) Enable debug
