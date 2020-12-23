@@ -43,9 +43,13 @@ Please see [this](Listener-Priorities) article on how to fix it.
 
 ### My emoticons :) are just showing as ? / Unicodes / Special characters not working
 ### I want » in the formatting but it shows as ?
-You must save the file in the right encoding, see [Use-Right-Encoding]Use-Right-Encoding(). You may need to regenerate your file in case the unicode letters have been corrupted by wrong encoding earlier. For unicode, you can also use the escape characters `\u2642`.
+![a](https://i.imgur.com/DIZsbfN.png)
+
+Ensure you open and save all files using the right encoding and the right program, see [Use-Right-Encoding]Use-Right-Encoding(). You may need to regenerate your file in case the unicode letters have been corrupted by wrong encoding earlier. For unicode, you can also use the escape characters `\u2642`.
 
 Please also make sure to surround the message that contains these characters with quotes ("").
+
+**Important** — some systems will simply not work with unicode, such as Windows is known to be problematic with some configuration that is unknown to us. Best case you can speak to your hosting provider or try googling. Windows 10 should work for most of you, anything below may not. Also, if your system's language is using a different char set such as Chinese, Russian, Greek, Turkish, etc., then it may not work, you can try googling on how to enable unicode on your operating system. We unfortunately can't help since we have no idea.
 
 ### The `<center>` prefix doesn't exactly centers chat when colors/Russian/Greek etc. special characters are used!
 Unfortunately this is the case of the free library extension we are using, anyone is encouraged to make a pull request to fix that: https://github.com/kangarko/Foundation/blob/master/src/main/java/org/mineacademy/fo/ChatUtil.java
