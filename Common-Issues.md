@@ -33,6 +33,9 @@ The Toast always starts with "Goal Reached". This is due to the nature of Minecr
 ### Toast Private Messages notifications spam the chat!
 Disable the broadcasting of advancements via the command: `/gamerule announceAdvancements false`.
 
+### My chat is being duplicated!
+This is a known issue if you have CMI, EssentialsChat, DeluxeChat, mcMMO party or anything else that sends chat. You need to tweak the other plugin to remove this issue. Before opening an issue with us, run a local test server on your computer with only ChatControl Red and your production settings installed (and DiscordSRV, if you use that) and only open a ticket if the problem remains.
+
 ### How can I turn off automatic channel join/spy for ops?
 To disable automatically joining a channel, give yourself or your group negative `chatcontrol.autojoin.{channel}.{mode}` permission. Replace {channel} with your channel name. Replace {mode} with the mode you wish to disable (write, read), or use `chatcontrol.autojoin.*` to completely disable auto-joining.
 
