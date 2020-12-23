@@ -117,6 +117,12 @@ If you have Toast notifications enabled (Private_Messages.Toasts in your setting
 
 You can also disable the Spy and the Log features being applied to private messages by removing "private_message" from Apply_On sections in settings.yml for these features.
 
+### ChatControl breaks Towny command /t!
+1. Remove the "t" alias from Private_Messages.Tell_Aliases in settings.yml
+2. Place the following command alias in commands.yml in your root server folder:
+
+![a](https://i.imgur.com/PuNbrBh.png)
+
 ### ChatControl won't override /w or other aliases for private messages!
 Add
 ```
