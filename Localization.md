@@ -6,6 +6,8 @@ ChatControl speaks your language! We offer plenty of world's languages that will
 
 [![Video tutorial](https://i.imgur.com/yi8jNco.png)](https://www.youtube.com/watch?v=19B1C2UxDfY "Click to Watch!")
 
+**Important: Some messages cannot be reloaded, you have to do a clean restart.**
+
 ## Available Localizations
 For up-to-date information about what languages we support, please see the Locale key in `settings.yml`.
 
