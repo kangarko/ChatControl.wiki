@@ -30,6 +30,9 @@ Simply use the following syntax: `#123456` anywhere as you would with `&c` color
 
 The Toast always starts with "Goal Reached". This is due to the nature of Minecraft. Toast notifications are not intended to be used for custom messages; they are there to show advancements and rewards. All you can customize is the text that comes afterwards and the icon (on some places only).
 
+### Localization messages don't work after /chc reload?
+Restart the server, some messages cannot be changed unless you do a clean start.
+
 ### Toast Private Messages notifications spam the chat!
 Disable the broadcasting of advancements via the command: `/gamerule announceAdvancements false`.
 
