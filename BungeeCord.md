@@ -8,26 +8,26 @@ Requirements:
 * MySQL database.
 * BungeeCord or Waterfall.
 
-Below is a tutorial on setting up BungeeControl.
+Below is a tutorial on setting up BungeeControl Red.
 
-### Step 1) Install BungeeControl
+### Step 1) Install BungeeControl Red
 
-BungeeControl synchronizes our BungeeControl communication.
+BungeeControl-Red synchronizes our BungeeControl communication.
 
-Get BungeeControl from [this](https://www.spigotmc.org/resources/bungeecontrol-bungeecord-only.13079/) link and place it to your BungeeCord server. DO NOT install this on Spigot, it is a bungee-only plugin.
+Get BungeeControl-Red from [this](https://www.mc-market.org/resources/18217/) link _(The plugin is included inside the zip file)_ and drop it inside your BungeeCord plugin folder. DO NOT install this on Spigot, it is a bungee-only plugin.
 
 ### Step 2) Enable MySQL and BungeeCord
 
-We now require a database connection to synchronize data between your network effectivelly.
+We now require a database connection to synchronize data between your network effectively.
 
-Open settings.yml of ChatControl for all servers you want to connect, and enable MySQL in the like-named section. Then navigate to Integrations.BungeeCord and enable it.
+Open the ChatControl-Red settings.yml file for all the servers you want to connect, and enable MySQL in the like-named section. Then navigate to Integration.BungeeCord and enable it.
 
 ### Step 3) Change your server.name
 
-Finally, open server.properties file in your root server folder and ensure the "server-name" key equals the name of the server specified in config.yml of BungeeCord:
+Finally, open server.properties file in your root server folder and ensure the "server-name" key equals the name of the server specified in your BungeeControl config.yml:
 
 ![config](https://i.imgur.com/ODRPHjI.png)
 
 ### Step 4) Restart!
 
-That's it! After you restart the server, you should now be able to tab-complete player names across BungeeCord, and use them in your /chc and /channel commands. You'll also be able to forward commands to bungee using "then bungeeconsole" in [Rules](Rules) and [Messages](Messages) and "/chc forward" command.
+That's it! Once you've restarted the servers, you should now be able to tab-complete player names across BungeeCord, and use them in your /chc commands and /channel commands. You'll also be able to forward commands to bungee using "then bungeeconsole" in [Rules](Rules) and [Messages](Messages) and "/chc forward" command.
