@@ -16,7 +16,7 @@ What's new between ChatControl 8 and ChatControl 10 and how to upgrade. We skipp
 Installation is pretty straightforward, but there are some small things you should keep in mind. 
 
 ### [Configuration](Configuration)
-ChatControl-Red uses YAML and RS (our own) file syntax for to keep settings clean and easy for the human eye to review. Click the section to learn how to manage your files.
+ChatControl-Red uses YAML and RS (our own) file syntax to keep settings clean and easy for the human eye to review. Click the section to learn how to manage your files.
 
 ### [Localization](Localization)
 Wonder how to change "Please wait 2 seconds before your next (...)" or "(...) joined this channel" messages, and much more? See this section. 
