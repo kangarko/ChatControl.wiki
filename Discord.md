@@ -47,6 +47,7 @@ Finally, open settings.yml in ChatControl/ folder, find Integration.Discord.Conn
 ### 6) Enable Discord for channels or rules
 
 Now simply locate channels where you want Discord connected, place the Discord key there and set it to true:
+
 _NOTE: The Discord key is case sensitive. It means you need to use a capital 'D'._
 
 ![a](https://i.imgur.com/w3hUo15.png)
