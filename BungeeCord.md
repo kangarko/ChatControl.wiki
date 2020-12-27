@@ -8,23 +8,23 @@ Requirements:
 * MySQL database.
 * BungeeCord or Waterfall.
 
-Below is a tutorial on setting up BungeeControl Red.
+Below is a tutorial on setting up BungeeControl.
 
-### Step 1) Install BungeeControl Red
+### Step 1) Install BungeeControl
 
-BungeeControl-Red synchronizes our BungeeControl communication.
+BungeeControl synchronizes our BungeeControl communication.
 
-Get BungeeControl-Red from [this](https://www.mc-market.org/resources/18217/) link _(The plugin is included inside the zip file)_ and drop it inside your BungeeCord plugin folder. DO NOT install this on Spigot, it is a bungee-only plugin.
+Get BungeeControl from the ChatControl ZIP file and place it to your BungeeCord plugins/ folder. DO NOT install this on Spigot, it is a BungeeCord-only plugin.
 
 ### Step 2) Enable MySQL and BungeeCord
 
 We now require a database connection to synchronize data between your network effectively.
 
-Open the ChatControl-Red settings.yml file for all the servers you want to connect, and enable MySQL in the like-named section. Then navigate to Integration.BungeeCord and enable it.
+Open the ChatControl settings.yml file for all the servers you want to connect, and enable MySQL in the like-named section. Then navigate to Integration.BungeeCord and enable it.
 
 ### Step 3) Change your server.name
 
-Finally, open server.properties file in your root server folder and ensure the "server-name" key equals the name of the server specified in your BungeeControl config.yml:
+Finally, open server.properties file in your root server folder and ensure the "server-name" key equals the name of the server specified in your BungeeControl's settings:
 
 ![config](https://i.imgur.com/ODRPHjI.png)
 
