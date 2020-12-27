@@ -154,6 +154,9 @@ public final class Permissions extends FoPermissions {
 		@Permission("Remove past player's messages.")
 		public static final String PURGE = "chatcontrol.command.purge";
 
+		@Permission("Look up player's real name and nick.")
+		public static final String REAL_NAME = "chatcontrol.command.realname";
+
 		@Permission("Manage map regions used in rules.")
 		public static final String REGION = "chatcontrol.command.region";
 
@@ -172,8 +175,8 @@ public final class Permissions extends FoPermissions {
 		@Permission("Toggle spying player commands and messages.")
 		public static final String SPY = "chatcontrol.command.spy";
 
-		@Permission("Set yourself a tag such as prefix, suffix or nick.")
-		public static final String TAG = "chatcontrol.command.tag";
+		@Permission("Set yourself a tag such as prefix, suffix or nick. Type is either prefix, suffix or nick.")
+		public static final String TAG = "chatcontrol.command.tag.{type}";
 
 		@Permission("Control tags for players.")
 		public static final String TAG_ADMIN = "chatcontrol.command.tag.admin";
@@ -187,6 +190,8 @@ public final class Permissions extends FoPermissions {
 		@Permission("Toggle seeing parts of the plugin. Replace type with: mail, announcement, me, pm, death, join, kick, quit, list, me, pm, quit ")
 		public static final String TOGGLE = "chatcontrol.command.toggle.{type}";
 
+		@Permission("Reload player's tab list name.")
+		public static final String UPDATE = "chatcontrol.command.update";
 	}
 
 	@PermissionGroup("Use certain colors in chat via & or via command.")
@@ -250,10 +255,10 @@ public final class Permissions extends FoPermissions {
 		@Permission("Bypass period antispam check.")
 		public static final String PERIOD = "chatcontrol.bypass.period";
 
-		@Permission("Bypass channel range and reach everyone on all worlds.")
+		@Permission("Bypass channel range and reach everyone on all worlds. False even to OPs by default.")
 		public static final String RANGE = "chatcontrol.bypass.range";
 
-		@Permission("Bypass channel range and reach everyone on the same world only. Defaults to false for even OPs.")
+		@Permission("Bypass channel range and reach everyone on the same world only. False even to OPs by default.")
 		public static final String RANGE_WORLD = "chatcontrol.bypass.range.world";
 
 		@Permission("Send messages and private messages to players who ignore you, or have PMs disabled.")
