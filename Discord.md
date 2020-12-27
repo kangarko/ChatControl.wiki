@@ -48,8 +48,6 @@ Finally, open settings.yml in ChatControl/ folder, find Integration.Discord.Conn
 
 Now simply locate channels where you want Discord connected, place the Discord key there and set it to true:
 
-_NOTE: The Discord key is case sensitive, as same as the other channel options. Make sure to use a capital 'D'._
-
 ![a](https://i.imgur.com/w3hUo15.png)
 
 
