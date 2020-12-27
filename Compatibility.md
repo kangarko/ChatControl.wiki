@@ -5,7 +5,7 @@ ChatControl is developed with stability and performance in mind. It has been opt
 
 ## Optional Plugin Dependencies
 
-* **BungeeControl-Red** _(Included inside ChatControl-Red zip file)_. Install this on your BungeeCord if you want to enable BungeeCord features.
+* **BungeeControl** _(Included inside ChatControl zip file)_. Install this on your BungeeCord if you want to enable BungeeCord features.
 * **MySQL Database**. If you use BungeeCord features, you need to have a MySQL database where we synchronize your network's data.
 * **[ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/)** for packet rules (see rules/packet.txt) and preventing tab complete on older MC versions.
 * **[PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)** for third party placeholders.There is no warranty on their functionality. Please use {variable} syntax, and not %variable% syntax!
@@ -46,7 +46,7 @@ You can run ChatControl Pro on the following Minecraft versions below. Please no
 | 1.10.x | Native. |
 | 1.9.x | Native. Rules for books don't work here and below due to missing API. |
 | 1.8.x | Native. |
-| 1.7.10 | [BungeeChatAPI](https://www.spigotmc.org/resources/38379/) required. |
+| 1.7.10 | [BungeeChatAPI](https://mineacademy.org/plugins/#misc) required. |
 | 1.6.4 | BungeeChatAPI required. |
 | 1.5.2 | BungeeChatAPI required. |
 | 1.4.7 | BungeeChatAPI required. |
