@@ -10,7 +10,16 @@ One of the best parts about ChatControl is that, you can view the required permi
 ### TIP: Channel Permissions
 You can read more about channel permissions here: https://github.com/kangarko/ChatControl-Red/wiki/Channels#auto-join.
 
-## Permissions list
+### TIP: Color Permissions
+If you see the dumb of the permissions file below, please note that chatcontrol.color.{color} can also have the color replaced to decorations, not only colors. So you can use:
+
+* chatcontrol.color.bold
+* chatcontrol.color.obfuscated
+* chatcontrol.color.strikethrough
+* chatcontrol.color.underline
+* chatcontrol.color.italic
+
+## Permissions List
 
 To list all permissions ChatControl has to offer, type "/chc perms". We moved our permissions list to the game because it was harder to maintain it here, and we can also show what permissions you have when you run this command in game.
 
