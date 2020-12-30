@@ -44,7 +44,7 @@ You can run ChatControl Pro on the following Minecraft versions below. Please no
 | 1.10.x | Native. |
 | 1.9.x | Native. Rules for books don't work here and below due to missing API. |
 | 1.8.x | Native. |
-| 1.7.10 | [BungeeChatAPI](https://mineacademy.org/plugins/#misc) required. |
+| 1.7.10 | [BungeeChatAPI](https://mineacademy.org/plugins/#misc) required. BungeeCord may or may not work starting this version. |
 | 1.6.4 | BungeeChatAPI required. |
 | 1.5.2 | BungeeChatAPI required. |
 | 1.4.7 | BungeeChatAPI required. |
