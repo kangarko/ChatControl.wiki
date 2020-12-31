@@ -59,6 +59,17 @@ Here is an example of a rule that catches 'jerk', even in forms like jeeerrk and
 
 The 'match' operator has a regular expression that is evaluated against players' messages. If it matches, the rule applies. The latter operator, 'group', tells the program to do all the instructions stated in the 'swear' group in `groups.rs` file. You can write all the operators manually to the rule itself, if you want, but in case you wish to handle multiple swear words the same way, it becomes more convenient to store the instructions in one place.
 
+## Making super-efficient rules
+You can use the "before replace" operator to remove anything matching the given regex BEFORE the message is matched, thus making it harder for players to bypass the filter by inserting special characters or anything else into it.
+
+````
+# Matches "hajzl" but removes any unicode such as ® or ™ before matching and replacing it
+match (h+(\W|\d|_)*a+(\W|\d|_)*j+(\W|\d|_)*z+(\W|\d|_)*l+(\W|\d|_)*)
+group swear
+before replace [^\u0000-\u007F]+
+then replace záchod
+````
+
 ## Whitelisting / allowing links or IPs
 To allow your server's website, open rules/global.rs, find the following line:
 
