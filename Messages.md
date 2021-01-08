@@ -397,6 +397,7 @@ We don't explain how everything works because most are explained above if you se
 In addition, you can use the following conditions. Use | to split multiple.
 
 * `require cause <damage cause>` - Only show the message if the last damage cause to the dead player matched one of the following values: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html
+* `require killer item` and `ignore killer item` - Only show if the killer had/not had the given material, such as DIAMOND_SWORD. You can also use * in front or at the end such as *_SWORD to require/ignore all swords.
 * `require projectile <entity type>` - Only show the message if the dead player was hit by a projectile matching one of these entities: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html
 * `require block <material>` - Only show the message if the player died by a block damage cause (such as suffocating in a block) and the block matches one of these materials: https://github.com/kangarko/Foundation/blob/master/src/main/java/org/mineacademy/fo/remain/CompMaterial.java
 * `require killer <entity type>` - Only show the message if the dead player's last damage cause was caused by an entity matching one of these: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html
