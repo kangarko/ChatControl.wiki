@@ -198,3 +198,6 @@ This supports [Groups](Groups) so VIP players or staff can type faster. Discord 
 
 #### "Bungee"
 A true/false value goes here. Shall we send channel data over BungeeCord? This will then broadcast the message on all servers having a channel with the same name. If this is not set, uses the global setting from Integration section of settings.yml
+
+#### "Discord"
+A true/false value goes here. Shall we send channel messages to/from Discord? If this is not set, uses the global setting from Integration section of settings.yml
