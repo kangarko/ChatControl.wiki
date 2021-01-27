@@ -203,4 +203,4 @@ A true/false value goes here. Shall we send channel data over BungeeCord? This w
 A true/false value goes here. Shall we send channel messages to/from Discord? If this is not set, uses the global setting from Integration section of settings.yml
 
 #### "Cancel_Event"
-A true/false option. Set to true if you want this channel to be hidden from DynMap or other plugins.
+A true/false option. Set to true if you want this channel to be hidden from DynMap or other plugins. You may need adjusting https://github.com/kangarko/ChatControl-Red/wiki/Listener-Priorities
