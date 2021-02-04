@@ -44,6 +44,7 @@ Sometimes we provide more variables than the ones above, such as {message} when 
 | {timestamp} | A time formatted according to your Timestamp_Format key in settings.yml |
 | {timestamp_short} | A time formatted in dd.MM.yyy HH:mm format. |
 | {last_active} | Return the last active player date using Timestamp_Format from settings.yml. |
+| {last_active_elapsed} | Return the time in Xd Xm Xs since player's last join. |
 | {last_active_elapsed_seconds} | Return the time in seconds since player's last join. |
 | {chat_line} | A simple chat line. |
 | {chat_line_smooth} | A smooth chat line. |
