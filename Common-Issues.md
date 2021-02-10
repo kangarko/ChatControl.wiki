@@ -123,6 +123,9 @@ If you have Toast notifications enabled (Private_Messages.Toasts in your setting
 
 You can also disable the Spy and the Log features being applied to private messages by removing "private_message" from Apply_On sections in settings.yml for these features.
 
+### How to private message vanished players or players who ignored you or toggled off PMs?
+Give yourself chatcontrol.bypass.reach permission to bypass these limits.
+
 ### ChatControl breaks Towny command /t!
 1. Remove the "t" alias from Private_Messages.Tell_Aliases in settings.yml
 2. Place the following command alias in commands.yml in your root server folder:
