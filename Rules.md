@@ -79,9 +79,9 @@ And add the desired domain name to it at the end separated with |, such as "|mys
 
 To whitelist your server's IP, see the rule above, named "ip" (it says "# IP filter." in comments). We don't have the ignore operator there so you have to write it:
 
-`ignore string 12\.123\.12\.123`
+`ignore string 12.123.12.123`
 
-You need to put \ before the dots in your IP address because the ignore string is a regular expression, that means the dot means something else than in plain English. By prefixing it with \ you make the filter ignore this specific IP address and nothing else. You can put the content after "ignore string " to https://regex101.com/ to see what it matches or not.
+By prefixing it with \ you make the filter ignore this specific IP address and nothing else. You can put the content after "ignore string " to https://regex101.com/ to see what it matches or not.
 
 To whitelist more IP addresses, place them after the first one separated by | as you could see above when whitelisting domains.
 
