@@ -64,6 +64,9 @@ View all permissions the plugin has, what permissions you have and what are give
 ### /chc points
 Manipulate player warning points. Players can receive punishment points for doing certain things such as spamming or cursing (configurable). We execute certain actions such as mute/kick when they exceed a certain amount of points. Points can be grouped into sets such as "light-swears", "hard-swears", "spam" etc.
 
+### /chc purge
+Remove all messages from a player, even if he disconnected after writing them. BungeeCord is supported.
+
 ### /chc region
 Place 3D regions in the world you can then use in rules using the "require region" or "ignore region" operators, see [Rules](Rules). For example, you can make stricter antispam in your spawn area. Or you can write a rule that completely prevents writing something in your PvP arenas.
 
