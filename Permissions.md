@@ -339,4 +339,5 @@ public final class Permissions extends FoPermissions {
 	public static final String SOUND_NOTIFY = "chatcontrol.soundnotify";
 
 }
+
 ````
