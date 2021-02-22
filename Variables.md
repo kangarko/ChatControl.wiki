@@ -24,6 +24,7 @@ Sometimes we provide more variables than the ones above, such as {message} when 
 | {player_suffix} | Vault plugin: Player's suffix. |
 | {player_group} | Vault plugin: Player's group name from your permissions plugin. |
 | {player_primary_group} | Vault plugin: Player's primary permission group. |
+| {receiver_prefix} | Shows the prefix of the receiver in private messages. Feature is limited on bungee due to the nature of parsing variables cross network. |
 | {town} | Towny plugin: Player's town, if any. |
 | {nation} | Towny plugin: Player's native, if any. |
 | {faction} | Factions, FactionsUUID or FactionsX: Player's faction, if any. |
