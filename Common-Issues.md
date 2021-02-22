@@ -28,6 +28,8 @@ If you're getting "Specified key was too long; max key length is 767 bytes" or a
 ### How to use HEX colors (Minecraft 1.16+)?
 Simply use the following syntax: `#123456` anywhere as you would with `&c` color codes. Click [here](https://htmlcolorcodes.com/) for a cool RGB color generator.
 
+**You don't need to use & in your prefixes in order to use HEX colors.**
+
 ### How to edit "Goal Reached" for Toast notifications?
 ![a](https://i.imgur.com/EHORs3y.png)
 
