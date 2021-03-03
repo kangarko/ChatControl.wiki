@@ -14,6 +14,8 @@ By default we support the following variables almost everywhere. If you need mor
 
 Sometimes we provide more variables than the ones above, such as {message} when there's a message to replace. We can't enumerate them all here because they are different for channels etc., but please see the config files and you'll see them easily.
 
+> TIP: You can use some of those with PlaceholderAPI by prefixing them with {chatcontrolred_VARIABLENAME}
+
 | Variable Name | Description |
 |---|---|
 | {player} or {player_name} | Dude's name. |
