@@ -14,8 +14,6 @@ By default we support the following variables almost everywhere. If you need mor
 
 Sometimes we provide more variables than the ones above, such as {message} when there's a message to replace. We can't enumerate them all here because they are different for channels etc., but please see the config files and you'll see them easily.
 
-> TIP: You can use some of those with PlaceholderAPI by prefixing them with {chatcontrolred_VARIABLENAME}
-
 | Variable Name | Description |
 |---|---|
 | {player} or {player_name} | Dude's name. |
@@ -86,6 +84,7 @@ The variables below can be used with the PlaceholderAPI plugin anywhere, or, rem
 | {chatcontrolred_nick} | Return player's nick, or player's name if not set. |
 | {chatcontrolred_prefix_tag} | Return player's prefix set with /tag, or "" if not set. | 
 | {chatcontrolred_suffix_tag} | Return player's suffix set with /tag, or "" if not set. |
+| {chatcontrolred_reply_target} | Returns "none" or the /reply player if any. |
 | {chatcontrolred_player_newcomer} | Returns "true" or "false" whether or not the player is newcomer. Newcomer limits are set in settings.yml |
 | `{chatcontrolred_data_<key>}` | Returns any data at the given key. This is set in rules with data-related operators, see [Rules](Rules). |
 
