@@ -130,6 +130,16 @@ Example:
 require self
 ````
 
+#### `ignore self`
+If set, the message will not show to the involving player, such as the player who died. It will show to everyone else.
+
+Example:
+
+````
+ignore self
+````
+
+
 #### `require sender channel <channel name>` and `require receiver channel <channel name>`
 If sender is not within any of the given channel(s), not show the message. Use | to separate multiple channels to ignore.
 
