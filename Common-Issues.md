@@ -142,3 +142,11 @@ aliases:
   - []
 ```
 to commands.yml in server directory to fix this.
+
+# Placeholders
+
+### The {server_name} is wrong!
+If you use PlaceholderAPI with the server expansion, it will override ChatControl's placeholder since it uses the same placeholder. Change the server name in the PlaceholderAPI's config file instead.
+
+
+
