@@ -49,7 +49,7 @@ Sometimes we provide more variables than the ones above, such as {message} when 
 | {last_active_elapsed_seconds} | Return the time in seconds since player's last join. |
 | {chat_line} | A simple chat line. |
 | {chat_line_smooth} | A smooth chat line. |
-| {server_name} | The "server-name" key from server.properties |
+| {server_name} | The "server-name" key from server.properties, or if you use PlaceholderAPI with the server extension, from its file. |
 | {nms_version} | (Advanced) The NMS package number such as 1_16R1 |
 | {label} | Return our main command label. |
 | {plugin_prefix} | Return the Prefix key from your settings.yml |
