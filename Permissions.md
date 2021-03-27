@@ -196,8 +196,14 @@ public final class Permissions extends FoPermissions {
 		@Permission("Discover what ChatControl is and how it can help your server.")
 		public static final String TOUR = "chatcontrol.command.tour";
 
-		@Permission("Toggle seeing parts of the plugin. Replace type with: mail, announcement, me, pm, death, join, kick, quit, list, me, pm, quit ")
+		@Permission("Toggle seeing parts of the plugin. Replace type with: mail, announcement, me, pm, death, join, kick, quit, list, me, pm, quit")
 		public static final String TOGGLE = "chatcontrol.command.toggle.{type}";
+
+		@Permission("Toggle a given plugin part on, see the main toggle permission.")
+		public static final String TOGGLE_STATE_ON = "chatcontrol.command.toggle.on";
+
+		@Permission("Toggle a given plugin part off, see the main toggle permission.")
+		public static final String TOGGLE_STATE_OFF = "chatcontrol.command.toggle.off";
 
 		@Permission("Reload player's tab list name.")
 		public static final String UPDATE = "chatcontrol.command.update";
