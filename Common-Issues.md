@@ -20,8 +20,8 @@ Open a ticket and include a FULL STARTUP LOG from your server till it says 'Done
 ### I purchased the plugin but don't have download access!
 We are not responsible for the paygate between Spigot and PayPal. Sometimes things can take up to 24 hours. However, if you still can't access your plugin, contact us through https://mineacademy.org/contact with your transaction ID and we will fix that quickly.
 
-### MySQL database failure
-If you're getting "Specified key was too long; max key length is 767 bytes" or any other error make sure your database supports the "utf8mb4" charset otherwise it won't work. Also see this [StackOverflow](https://stackoverflow.com/questions/1814532/1071-specified-key-was-too-long-max-key-length-is-767-bytes) issue for solutions to upgrading your db driver.
+### MySQL database failure / key longer than X character or bytes
+If you're getting "Specified key was too long; max key length is 767 bytes" or any other error make sure your database supports the "utf8mb4" charset (use utf8mb4_unicode_520_ci) otherwise it won't work. Also see this [StackOverflow](https://stackoverflow.com/questions/1814532/1071-specified-key-was-too-long-max-key-length-is-767-bytes) issue for solutions to upgrading your db driver.
 
 # Chat
 
