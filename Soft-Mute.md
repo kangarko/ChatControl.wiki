@@ -15,7 +15,7 @@ For Pex
 
 ------------------------
 
-### Step #1 - Creating the base rule, to prevent other users from seeing the soft muted users message in chat
+### Step #1 - The base rule to prevent other users from seeing the soft-muted users' messages in chat
 In your ``chat.rs`` file in the ``rules`` folder you will want to add one of the following...
 
 *Option 1 (works the same as GriefPrevention's softmute)*
