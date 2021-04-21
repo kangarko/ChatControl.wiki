@@ -31,3 +31,7 @@ Here's quick tips to toggle in your settings.yml to improve ChatControl's perfor
 The larger your regular expression, the more cycles your computer need to evaluate it. You can use regex101.com website to test how many cycles and time approximately each expression takes.
 
 When testing a rule on regex101.com make sure you toggle "insensitive" and "unicode" flags when testing expressions to get accurate (including performance) results: https://i.imgur.com/QEDZx5N.png
+
+## Spark Profiler
+
+If you're still experiencing performance degradation, please install the [spart profiler](https://github.com/lucko/spark) and open a new issue ticket with a full report from a running production server (ensure to keep profiling for a significant enough time such as 30 minutes or even 2 hours on smaller servers).
