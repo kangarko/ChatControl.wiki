@@ -28,6 +28,7 @@
 * [Books](Books)
 
 **Tweaking**
+* [Performance](Performance)
 * [Chat Bots](Chat-Bots)
 * [Groups](Groups)
 * [Sound Notify](Sound-Notify)
