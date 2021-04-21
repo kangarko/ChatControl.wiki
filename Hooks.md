@@ -15,6 +15,9 @@ Support for afk, vanish status, and a few other features.
 ### DiscordSRV
 Connect your channels with [Discord](Discord) and send any message to any Discord channel.
 
+### ItemsAdder
+Use the `:name:` font images in chat or formats.
+
 ### Vault
 Essential plugin to get players' data such as ranks, groups, prefixes, suffixes and permissions.
 
