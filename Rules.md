@@ -371,6 +371,16 @@ Example:
 ignore discord
 ````
 
+#### `require discord`
+Only apply the rule if the sender of the message is coming from Discord.
+
+Example:
+
+````
+require discord
+````
+
+
 #### `then warn <message>`
 Optional message to send to the player. Use | to define multiple messages, one of which will be selected randomly. Use the `{player}` variable to get the player and other variables normally.
 
