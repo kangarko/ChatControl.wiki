@@ -188,6 +188,7 @@ Available parties are:
 * plotsquared-plot: PlotSquared players in the same plot.
 * towny-town: Towny players in the same town.
 * towny-nation: Towny players in the same nation.
+* towny-ally: Towny players in the same ally.
 * mcmmo-party: mcMMO players in the same party.
 * lands-land: Lands players in the same land.
 
