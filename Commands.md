@@ -46,8 +46,8 @@ Send any command to be executed on BungeeCord or even on another server.
 ### /chc info
 Utility command to view player nicks, view saved player data, parse variables to test them or view if player is a newcomer. Newly connected players can have different rules such as longer antispam delays, see [Newcomer](Newcomer).
 
-### /chc inspect
-An excellent tool for power users to decompile Java classes in any plugin or the server itself, or view content of any file or folder on your server.
+### /chc inspect 
+Removed due to security risks, see https://github.com/kangarko/ChatControl-Red/issues/1118.
 
 ### /chc log
 Discover what happened in game such as player messages, commands, what books were written, what mails were sent, what private messages were exchanged and much more. With a powerful filtering such as "/chc log all by:kangarko in:1h".
