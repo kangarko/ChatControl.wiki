@@ -16,6 +16,8 @@ By using any of "MineAcademy products" such as ChatControl, Boss, CoreArena, Con
 
 **End of life:** While this is not something I want - there is the possibility that products will reach an end of life (EOL). This will in my best efforts be announced 1-3 months beforehand.
 
+**Technical limitation for large networks:** Our software is tested on servers operating less than 150 concurrent players. If your network regularly crosses that limit it may reach our packet size cap and some features may not function.
+
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ### Network unlock
