@@ -26,7 +26,7 @@ For specific Minecraft versions please see below.
 | Other derivatives | (on a compatible Minecraft version). ChatControl accesses minimum server's internals and has several safety mechanisms to prevent data loss. It should work, but we recommend you watch your server logs thoroughly for a few days, just to make ensure no issues are raised.|
 
 ## Java Version
-**Java 8-14** or newer is required. We're planning to include Java 15 support later.
+**Java 8-14** works out of the box. **Java 15 and greater** requires [NashornPlus](https://mineacademy.org/nashorn) plugin to run.
 
 ## Minecraft Version
 You can run ChatControl Pro on the following Minecraft versions below. Please note that the `x` stands for any sub-version, for example, 1.16.0 or 1.16.4.
@@ -35,6 +35,7 @@ You can run ChatControl Pro on the following Minecraft versions below. Please no
 
 | Minecraft Version | Compatibility |
 |:-:|---|
+| 1.17.x | Requires [NashornPlus](https://mineacademy.org/nashorn) |
 | 1.16.x | Native. |
 | 1.15.x | Native. |
 | 1.14.x | Native. |
