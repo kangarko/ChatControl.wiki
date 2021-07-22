@@ -35,7 +35,7 @@ You can run ChatControl Pro on the following Minecraft versions below. Please no
 
 | Minecraft Version | Compatibility |
 |:-:|---|
-| 1.17.x | Requires [NashornPlus](https://mineacademy.org/nashorn) |
+| 1.17.x | [NashornPlus](https://mineacademy.org/nashorn) required. |
 | 1.16.x | Native. |
 | 1.15.x | Native. |
 | 1.14.x | Native. |
