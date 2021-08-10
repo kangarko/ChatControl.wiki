@@ -1,11 +1,25 @@
 Commands like '/tag nick' are long and can be annoying. In the following example, I illustrate how you can allow the players to just type '/nick' instead.
 
-You can put this code into rules/command.rs and learn more about how it works at [Rules](Rules).
+You can find and uncomment this code like the example below in rules/command.rs and learn more about how it works at [Rules](Rules).
 
 ````
-match ^/(nick) (.*)
+# -----------------------------------------------------------------------------------------------
+# Create a /nick command that executes a longer /tag nick command.
+# -----------------------------------------------------------------------------------------------
+
+# Create a simple alias for /tag nick to just type /nick instead, using two rules.
+# This rule only sends the usage message, and the rule below actually forwards the command.
+match ^\/nick$
 require perm nick.set.own &cInsufficient permission ({permission}).
-then command tag nick $2
+then warn &cDescription: Sets your own nickname.
+then warn &cUsage: /nick <nick>
+then deny
+
+# An example used for /nick command alias with the help of group matching (see the $2), it will
+# replace what players type in /nick - that is pulled from the (.*) part
+match ^\/nick (.*)
+require perm nick.set.own &cInsufficient permission ({permission}).
+then command tag nick $1
 then deny
 ````
 
