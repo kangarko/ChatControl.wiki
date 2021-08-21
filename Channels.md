@@ -200,8 +200,8 @@ This supports [Groups](Groups) so VIP players or staff can type faster. Discord 
 #### "Bungee"
 A true/false value goes here. Shall we send channel data over BungeeCord? This will then broadcast the message on all servers having a channel with the same name. If this is not set, uses the global setting from Integration section of settings.yml
 
-#### "Discord"
-A true/false value goes here. Shall we send channel messages to/from Discord? If this is not set, uses the global setting from Integration section of settings.yml
+#### "Discord_Channel_Id"
+The ID of your [Discord](Discord) channel you want this channel to be linked with.
 
 #### "Cancel_Event"
 A true/false option. Set to true if you want this channel to be hidden from DynMap or other plugins. You may need adjusting https://github.com/kangarko/ChatControl-Red/wiki/Listener-Priorities
