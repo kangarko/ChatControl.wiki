@@ -36,6 +36,8 @@ Now open up config.yml in plugins/DiscordSRV. Insert `, "channel-name": "channel
 
 Finally, open ChatControl's settings.yml, go to Channels.List section and paste the channel's ID to the Discord_Channel_Id key for channels you want connected.
 
+**Do this for ALL your servers that you want to link to the Discord channel.**
+
 ![Link ChatControl](https://i.imgur.com/h6hAXxk.png)
 
 ## 6) (Optional) Send Discord messages from rules
