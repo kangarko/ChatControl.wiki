@@ -10,6 +10,8 @@ The best and easiest way to use JSON without those weird symbols is to create a 
 ## JSON in .yml Files
 Files such as settings.yml or localization files support JSON just where a normal message would be. There are two ways of using it.
 
+> If you need to use legacy colors, use the § character because the & will not work anymore.
+
 **a)** Prepending the message with `[JSON]` and then write JSON code directly. 
 
 > Pay attention to brackets! If you use double brackets " " inside the JSON, use single brackets ' ' in the entire expression (see the example below).
