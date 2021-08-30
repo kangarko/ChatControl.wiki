@@ -37,6 +37,8 @@ To send a multiline message, you can either use \n or the following system:
 
 # Universal Conditions
 
+> PLEASE NOTE NOT ALL OPERATORS WORK ON BUNGEECORD SINCE THE "PLAYER" IS NOT PRESENT ON BUNGEECORD AND WE CANNOT GET ALL OF HIS DATA.
+
 When creating join, kick, quit, death or timed message, you can apply the following conditions, they work in all files.
 
 Please read everything above because you create any message here the same way - by specifying the group name and the message(s). Then you can use the operators below to spice things up, and add your own conditions.
@@ -369,19 +371,38 @@ bungee
 ````
 
 #### `disabled`
-Makes this messages load to memory but be disabled. Used in "/chc toggle" commands to toggle messages.
+Makes this message load to memory but be disabled. Used in "/chc toggle" commands to toggle messages.
 
 Example:
 ````
 disabled
 ````
 
-
-# Join, Quit And Kick Conditions
+# Join, Quit And Kick Conditions on Spigot
 
 The files for these messages are: join.rs, quit.rs, kick.rs.
 
 We don't have any special conditions for these messages. Simply set their group name, the message(s) and select options from above.
+
+# Join, Quit And Kick Conditions on BungeeCord
+
+The files for these messages are: join.rs, quit.rs, kick.rs.
+
+#### `require playedbefore`
+Makes a message only show if the player who triggered it joined for the first time. We mark the player as "played before" to your data.db after he disconnects so you can keep using this operator during his entire first time stay on the server.
+
+Example:
+````
+require playedbefore
+````
+
+#### `ignore playedbefore`
+Makes a message not show if the player who triggered it joined for the first time. We mark the player as "played before" to your data.db after he disconnects so you can keep using this operator during his entire first time stay on the server.
+
+Example:
+````
+ignore playedbefore
+````
 
 # Timed Messages Conditions
 
