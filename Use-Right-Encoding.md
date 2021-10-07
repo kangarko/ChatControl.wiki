@@ -12,9 +12,15 @@ On Windows, using [Notepad++](https://notepad-plus-plus.org/downloads/) for edit
 
 It's extremely lightweight, tiny and loads up lightning fast.
 
-Most Windows systems like Windows 7 (Windows 10 is horrible but unfortunately it does support it, too) accept the `UTF-8 (without BOM)` encoding (see the green circle at the image for your current encoding). ANSI does not support unicode and may break files. You may need to play around to find what encoding works. Yes I am still using Windows 7 in 2021, don't lament about it.
+Most Windows systems accept the `UTF-8 (without BOM)` encoding (see the green circle at the image for your current encoding). ANSI does not support unicode and may break files. You may need to play around to find what encoding works. Yes I am still using Windows 7 in 2025, don't lament about it.
 
 ![Windows 7](https://i.imgur.com/Ewk6oZr.png)
+
+### Special note on startup flags
+
+If you're still experiencing unicode letters turned into garbage, even when regenerating files clean, try using the following flag in your server starting parameters:
+
+![a](https://i.imgur.com/a2kc6YP.png)
 
 ## macOS and Linux
 
