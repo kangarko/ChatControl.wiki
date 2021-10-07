@@ -6,6 +6,12 @@ Our plugin saves files like `settings.yml` in a format called UTF-8. You must us
 
 ## Windows
 
+### Special note on startup flags
+
+If you're experiencing unicode letters turned into garbage, even when regenerating files clean, try using the following flag in your server starting parameters:
+
+![a](https://i.imgur.com/a2kc6YP.png)
+
 **Important:** On some machines, smileys and icons won't work and turn into garbage. Unfortunately this is an operating system problem.
 
 On Windows, using [Notepad++](https://notepad-plus-plus.org/downloads/) for editing your configuration is strong recommended. 
@@ -16,11 +22,6 @@ Most Windows systems accept the `UTF-8 (without BOM)` encoding (see the green ci
 
 ![Windows 7](https://i.imgur.com/Ewk6oZr.png)
 
-### Special note on startup flags
-
-If you're still experiencing unicode letters turned into garbage, even when regenerating files clean, try using the following flag in your server starting parameters:
-
-![a](https://i.imgur.com/a2kc6YP.png)
 
 ## macOS and Linux
 
