@@ -12,13 +12,11 @@ If you're experiencing unicode letters turned into garbage, even when regenerati
 
 ![a](https://i.imgur.com/a2kc6YP.png)
 
-**Important:** On some machines, smileys and icons won't work and turn into garbage. Unfortunately this is an operating system problem.
-
-On Windows, using [Notepad++](https://notepad-plus-plus.org/downloads/) for editing your configuration is strong recommended. 
-
-It's extremely lightweight, tiny and loads up lightning fast.
+On Windows, using [Notepad++](https://notepad-plus-plus.org/downloads/) for editing your configuration is strongly recommended.  It's extremely lightweight, tiny and loads up lightning fast.
 
 Most Windows systems accept the `UTF-8 (without BOM)` encoding (see the green circle at the image for your current encoding). ANSI does not support unicode and may break files. You may need to play around to find what encoding works. Yes I am still using Windows 7 in 2025, don't lament about it.
+
+**Important:** On some machines, unicode (smileys, icons, special letters) simply won't work and turn into garbage regardless your efforts. Unfortunately this is an operating system problem.
 
 ![Windows 7](https://i.imgur.com/Ewk6oZr.png)
 
