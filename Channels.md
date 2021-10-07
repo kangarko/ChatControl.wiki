@@ -41,7 +41,7 @@ For example, give players `chatcontrol.channel.autojoin.standard.write` to autom
 
 **IMPORTANT**: If players decide to leave the channel you joined them into, we save their preference and won't automatically join them next time their login. To prevent this, take away the `chatcontrol.channel.leave.{channel}` permission for the said channel, so they won't be able to leave it.
 
-**ALSO IMPORTANT** Ensure players have permission to join channels you either join them into via /channel join or via autojoin permission, otherwise they will lose them on reload or relogin! The permission for this is: `chatcontrol.channel.join.{channel}.{mode}` (replace channel and mode with the proper channel and mode with "read" or "write).
+**ALSO IMPORTANT** Ensure players have permission to join channels. You either join them into via /channel join or via autojoin permission, otherwise they will lose them on reload or relogin! The permissions for this is `chatcontrol.channel.join.{channel}.{mode}` (replace channel and mode with the proper channel and mode with "read" or "write).
 
 TIP: To understand how auto-join works in-game, set Debug key in settings.yml to [channels-join] and restart.
 
