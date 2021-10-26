@@ -42,7 +42,7 @@
 
 **Tutorials**
 * [Soft Mute](Soft-Mute)
-* [Tab completing custom commands](Tab-completing-custom-commands)
+* [Tab completing custom cmds](Tab-completing-custom-commands)
 
 **Help**
 * [Getting Help The Right Way](Getting-Help-The-Right-Way)
