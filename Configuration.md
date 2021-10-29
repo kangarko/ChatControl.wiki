@@ -25,6 +25,6 @@ Here's all the files that will appear in your ChatControl folder.
 * **log.csv file:** Stores everything that happened in game, you can view this using '/chc log' command. See [Logs](Logs).
 * **mysql.yml file:** Not created unless you use MySQL and instructed settings.yml to use this file for logins.
 * **settings.yml file:** Our main configuration file. Do not edit! Just kidding, you can edit it as you like :) However, any comments will reset back to defaults on restart.
-* **usermap.csv file:** Used to stored player names, unique IDs and nicknames. Internal file, do not edit.
+* **usermap.csv file:** Has been removed, used to stored player names, unique IDs and nicknames.
 
 To view how these files looked like on a fresh installation, open ChatControl .jar file using WinRar or any unzipping program. You will see these files in their default states in there. Keep in mind you can't edit them because they will be reset.
