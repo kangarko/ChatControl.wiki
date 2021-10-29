@@ -140,3 +140,8 @@ Send a private message to a player.
 
 ### /toggle
 Disable receiving a certain player message: join, quit, kick or death. You can enable players to disable seeing death messages, or timed messages announcements for example...
+
+# BungeeControl Commands
+
+### /bcreload
+Reloads BungeeControl settings.yml and player messages.
