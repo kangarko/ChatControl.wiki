@@ -103,4 +103,4 @@ You can just hook into PlaceholderAPI and use their API to add placeholders, inc
 
 We will support them automatically in the plugin, such as in formats/:
 
-https://i.imgur.com/uzxRf0A.png
+![a](https://i.imgur.com/uzxRf0A.png)
