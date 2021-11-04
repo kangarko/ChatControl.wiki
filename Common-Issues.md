@@ -143,6 +143,13 @@ aliases:
 ```
 to commands.yml in server directory to fix this.
 
+# Join, Quit, Death and Timed Messages
+
+### Join messages are not shown!
+Ensure you are not vanished, we ignore vanished players by default. 
+
+> If you have SpectatorOnLogin in your CMI plugin, set this to false, since CMI will tell us the player is vanished and we won't show the message otherwise.
+
 # Placeholders
 
 ### The {server_name} is wrong!
