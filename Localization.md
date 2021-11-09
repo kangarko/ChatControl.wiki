@@ -25,3 +25,7 @@ Customizing any message is as simple as opening the localization/ folder and the
 To customize /channel, edit the Channels section in your locale file. You can also set Use_Alternative_Header to true in the same section and then edit the "Header_Alternative" and "Header_Alternative_Channel" keys.
 
 To customize /chc, edit Commands section in your locale file. You can also set Use_Alternative_Header to true in the same section at the bottom and then edit the "Alternative_Header" key to completely change your /chc command output.
+
+## Removing prefixes such as [X] or [!]
+
+You can either remove them completely in the Prefix section of your localization file, or prepend messages that should not have them added with "@noprefix" such as [this example](https://i.imgur.com/3xkIOfS.png).
