@@ -11,7 +11,7 @@ One of the best parts about ChatControl is that, you can view the required permi
 You can read more about channel permissions here: https://github.com/kangarko/ChatControl-Red/wiki/Channels#auto-join.
 
 ### TIP: Color Permissions
-If you see the dumb of the permissions file below, please note that chatcontrol.color.{color} can also have the color replaced to decorations, not only colors. So you can use:
+If you see the dumb of the permissions file below, please note that chatcontrol.color.{color} can also have the color replaced to decorations, not only colors and hex. So you can use:
 
 * chatcontrol.color.bold
 * chatcontrol.color.obfuscated
@@ -67,7 +67,6 @@ package org.mineacademy.chatcontrol.model;
 
 import org.mineacademy.fo.command.annotation.Permission;
 import org.mineacademy.fo.command.annotation.PermissionGroup;
-import org.mineacademy.fo.constants.FoPermissions;
 
 /**
  * Holds all permissions we can use in the plugin that
@@ -77,7 +76,7 @@ import org.mineacademy.fo.constants.FoPermissions;
  * to give permissions after the public static final String XX = ""
  * such as chatcontrol.command.book is the right permission etc.
  */
-public final class Permissions extends FoPermissions {
+public final class Permissions {
 
 	@PermissionGroup("Execute main plugin command.")
 	public static final class Command {
@@ -124,9 +123,6 @@ public final class Permissions extends FoPermissions {
 		@Permission("Print various debug information.")
 		public static final String INFO = "chatcontrol.command.info";
 
-		@Permission("Inspect classes, fields and methods in Java.")
-		public static final String INSPECT = "chatcontrol.command.inspect";
-
 		@Permission("Browse players on your server or BungeeCord.")
 		public static final String LIST = "chatcontrol.command.list";
 
@@ -135,6 +131,12 @@ public final class Permissions extends FoPermissions {
 
 		@Permission("Manage your game mail.")
 		public static final String MAIL = "chatcontrol.command.mail";
+
+		@Permission("Send mail to all players who ever joined the server.")
+		public static final String MAIL_SEND_ALL = "chatcontrol.command.mail.send.all";
+
+		@Permission("Send mail to all online players.")
+		public static final String MAIL_SEND_ONLINE = "chatcontrol.command.mail.send.online";
 
 		@Permission("Send a formatted message.")
 		public static final String ME = "chatcontrol.command.me";
@@ -212,14 +214,11 @@ public final class Permissions extends FoPermissions {
 	@PermissionGroup("Use certain colors in chat via & or via command.")
 	public static final class Color {
 
-		@Permission("Enable to use & color codes for colors and decoration.")
-		public static final String LETTER = "chatcontrol.color.{color}";
+		@Permission("Allow players use & and hex colors in chat. Replace color with color name such as red, or hex code (MC 1.16+) such as ccffdd (without #).")
+		public static final String CHAT_COLOR = "chatcontrol.color.{color}";
 
-		@Permission("Enable to use hex colors or decoration, also via /{label} color. Replace color with the code without #.")
-		public static final String HEX = "chatcontrol.hexcolor.{color}";
-
-		@Permission("Enable to use certain colors or decoration via /{label} color.")
-		public static final String GUI = "chatcontrol.guicolor.{color}";
+		@Permission("Allow players select colors in /{label} color command and menu. Replace color with color name such as red, or hex code (MC 1.16+) such as ccffdd (without #).")
+		public static final String GUI_COLOR = "chatcontrol.guicolor.{color}";
 
 		@Permission(value = "Allow players use & and hex colors. Replace apply_on with Colors.Apply_On sections from settings.yml (by default players can use colors everywhere)", def = true)
 		public static final String USE = "chatcontrol.use.color.{apply_on}";
@@ -276,7 +275,7 @@ public final class Permissions extends FoPermissions {
 		@Permission("Bypass channel range and reach everyone on the same world only. False even to OPs by default.")
 		public static final String RANGE_WORLD = "chatcontrol.bypass.range.world";
 
-		@Permission("Send messages and private messages to players who ignore you, or have PMs disabled.")
+		@Permission("See vanished players, send messages and private messages to players who ignore you, or have PMs disabled.")
 		public static final String REACH = "chatcontrol.bypass.reach";
 
 		@Permission("Bypass similarity antispam check.")
@@ -345,5 +344,4 @@ public final class Permissions extends FoPermissions {
 	public static final String SOUND_NOTIFY = "chatcontrol.soundnotify";
 
 }
-
 ````
