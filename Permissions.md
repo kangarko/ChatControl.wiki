@@ -35,13 +35,26 @@ Some permissions are given to everyone by default, even non-OPs and basic player
 * **chatcontrol.soundnotify** Tag players such as "Hey @kangarko" that uses the Sound Notify feature that will make the tag colorful and send a sound to the tagged player.
 * **chatcontrol.chat.read** See chat messages.
 * **chatcontrol.chat.write** Write chat messages.
+* **chatcontrol.chat.write** Write chat messages.
+
+* **chatcontrol.receive.announcer**: See messages you announce via /chc announce command. 
+* **chatcontrol.soundnotify**: Tag players such as "Hey @kangarko" that uses the Sound Notify feature that will make the tag colorful and send a sound to the tagged player.
+* **chatcontrol.chat.read**: See chat messages.
+* **chatcontrol.chat.write**: Write chat messages.
+* **chatcontrol.use.color.chat**: Use chat colors the player has permissions for (see the class dumb below) in chat.
+* **chatcontrol.use.color.me**: Use chat colors the player has permissions for (see the class dumb below) in /me.
+* **chatcontrol.use.color.prefix**: Use chat colors the player has permissions for (see the class dumb below) in /tag prefix.
+* **chatcontrol.use.color.nick**: Use chat colors the player has permissions for (see the class dumb below) in /tag nick.
+* **chatcontrol.use.color.suffix**: Use chat colors the player has permissions for (see the class dumb below) in /tag suffix.
+* **chatcontrol.use.color.private_message**: Use chat colors the player has permissions for (see the class dumb below) in /tell.
+* **chatcontrol.bypass.spamkick**: Do not get kicked by Bukkit for spamming repeatedly (we have a better antispam filter than Bukkit has).
 
 ## Permissions False By Default
 
 Some permissions are taken away by default, even that OPs won't have them (you have to see how that performs with your permission plugin).
 
-* **chatcontrol.spy.autoenable** We disable players starting to spy everything when they join, by default.
-* **chatcontrol.bypass.range.world** Even if you have "chatcontrol.bypass.range" we still prevent you from chatting across the entire world, if your channel has a Range option. That means you need to give yourself this permission explicitly to chat over your entire world and other connected worlds.
+* **chatcontrol.spy.autoenable**: We disable players starting to spy everything when they join, by default.
+* **chatcontrol.bypass.range.world**: Even if you have "chatcontrol.bypass.range" we still prevent you from chatting across the entire world, if your channel has a Range option. That means you need to give yourself this permission explicitly to chat over your entire world and other connected worlds.
 
 ## BungeeControl Permissions
 
