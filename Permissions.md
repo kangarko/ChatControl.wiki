@@ -31,12 +31,6 @@ You can also view the required permission directly in the error message when you
 
 Some permissions are given to everyone by default, even non-OPs and basic players. These are:
 
-* **chatcontrol.receive.announcer** See messages you announce via /chc announce command.
-* **chatcontrol.soundnotify** Tag players such as "Hey @kangarko" that uses the Sound Notify feature that will make the tag colorful and send a sound to the tagged player.
-* **chatcontrol.chat.read** See chat messages.
-* **chatcontrol.chat.write** Write chat messages.
-* **chatcontrol.chat.write** Write chat messages.
-
 * **chatcontrol.receive.announcer**: See messages you announce via /chc announce command. 
 * **chatcontrol.soundnotify**: Tag players such as "Hey @kangarko" that uses the Sound Notify feature that will make the tag colorful and send a sound to the tagged player.
 * **chatcontrol.chat.read**: See chat messages.
