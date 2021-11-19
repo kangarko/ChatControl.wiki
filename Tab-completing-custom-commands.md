@@ -21,7 +21,7 @@ command-block-overrides: []
 ignore-vanilla-permissions: false
 aliases:
   ach:
-  - channel send admin $1
+  - channel send admin $1-
 ```
 
 **NOTE: Using commands.yml to make this alias, will mean the command isn't togglable, instead it will work as follows
