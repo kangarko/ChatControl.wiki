@@ -1,9 +1,9 @@
-Thanks to @gone-incognito here's a quick tutorial showing an example of implementing a soft-mute command, whereby the player's messages (including death, join/leave) are only visible to staff members (e.g. via permission node). This allows staff to mitigate situations without the need to hardmute players (e.g. softmuting conflicting parties and evaluate a situation).
+Thanks to @TheIntolerant, here's a quick tutorial showing an example of implementing a soft-mute command, whereby the player's messages (including death, join/leave) are only visible to staff members (e.g. via permission node). This allows staff to mitigate situations without the need to hardmute players (e.g. softmuting conflicting parties and evaluate a situation).
  
 
 **How does the example below works?**
 
-Basically, you want to give everyone perms for ``chatcontrol.chatsoftmute.bypass``, now when you wish to softmute someone, you just need to negate that permission node for that specific user. You can do this by either making a ``/softmute`` command or simply using the commands of your permissions manager, if you are using LuckPerms than that command would look something like:
+Basically, you want to give everyone perms for ``chatcontrol.chatsoftmute.bypass`` in this example, now when you wish to softmute someone, you just need to negate that permission node for that specific user. You can do this by either making a ``/softmute`` command or simply using the commands of your permissions manager, if you are using LuckPerms than that command would look something like:
 
 ``/lp user <user> permission set chatcontrol.chatsoftmute.bypass false``
 
