@@ -70,7 +70,7 @@ dont verbose
 
 ------------------------
 
-### Step #3 - Hiding death, join/leave messages from everyone but staff
+### Step #3 - Hiding death, join/leave messages from everyone but staff *(optional)*
 
 If you add ``require sender perm chatcontrol.chatsoftmute.bypass`` for all messages you wish to show as normal then have a special message for soft muted users that have the following:
 
