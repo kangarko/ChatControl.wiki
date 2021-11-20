@@ -37,7 +37,7 @@ For your convenience, we can automatically join players to channels for writing 
 
 `chatcontrol.channel.autojoin.{channel}.{mode}`
 
-For example, give players `chatcontrol.channel.autojoin.standard.write` to automatically join them to write to standard channel on join.
+For example, give players `chatcontrol.channel.autojoin.standard.write` to automatically join them to write to standard channel on join. You should note that they will still require the permission `chatcontrol.channel.join.standard.write` as well. 
 
 **IMPORTANT**: If players decide to leave the channel you joined them into, we save their preference and won't automatically join them next time their login. To prevent this, take away the `chatcontrol.channel.leave.{channel}` permission for the said channel, so they won't be able to leave it.
 
