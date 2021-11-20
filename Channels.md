@@ -33,11 +33,10 @@ Channels can be either:
 
 ### Auto Join
 
-For your convenience, we can automatically join players to channels for writing or reading when they join. The permissions needed to achieve this is as follows:
+For your convenience, we can automatically join players to channels for writing or reading when they join. The permission to achieve this is as follows:
 
 ``chatcontrol.channel.autojoin.{channel}.{mode}`` 
 
-``chatcontrol.channel.join.{channel}.{mode}``
 
 For example, you need to give players `chatcontrol.channel.autojoin.standard.write` and `chatcontrol.channel.join.standard.write` to automatically join them to write to standard channel on join. 
 
