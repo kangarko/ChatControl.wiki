@@ -27,8 +27,8 @@ For specific Minecraft versions please see below.
 ## Java Version
 **Java 8-16**
 
-## MySQL driver
-Your database need to support the "utf8mb4" charset (use utf8mb4_unicode_520_ci) otherwise it can not work with non-English letters such as emoji.
+## MySQL driver (optional)
+If you decide to use MySQL or MariaDB - Your database need to support the "utf8mb4" charset (use utf8mb4_unicode_520_ci) otherwise it can not work with non-English letters such as emoji.
 
 ## Minecraft Version
 You can run ChatControl Pro on the following Minecraft versions below. Please note that the `x` stands for any sub-version, for example, 1.16.0 or 1.16.4.
