@@ -8,6 +8,21 @@ For a tutorial on variables in variables/ folder, see [JavaScript Variables](Jav
 
 **Warning:** We may lowercase placeholders for performance reasons. If your PlaceholderAPI contains a variable with Uppercased Letters that doesn't work, try writing it in all lower space: Such as {VotingPlugin_alltimetotal} to {votingplugin_alltimetotal}
 
+## BungeeControl Red Variables
+
+**Notice**: These variables are taking from player's Bukkit server.
+
+| Variable Name | Description |
+|---|---|
+| {player_name} | Dude's name. |
+| {nick} or {player_nick} | Player's nick (or name if not set). |
+| {player_group} | Player's group from permission plugin installed on his server. |
+| {player_prefix} | Player's prefix from the server he is on. |
+| {player_server} | Player's server he is on. |
+| {player_afk} | Returns true or false if player is AFK. |
+| {player_ignoring_pms} | Returns true or false if player is ignoring private messages. |
+| {player_vanished} | Returns true or false if player is vanished. |
+
 ## Native Variables
 
 By default we support the following variables almost everywhere. If you need more, install PlaceholderAPI or MVdWPlaceholderAPI.
