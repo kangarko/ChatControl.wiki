@@ -8,7 +8,7 @@ ChatControl is developed with stability and performance in mind. It has been opt
 
 **Supported plugins:**
 
-See [this](Hooks) page please.
+* See [this](Hooks) page please.
 
 ## BungeeCord
 
