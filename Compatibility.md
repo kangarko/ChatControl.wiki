@@ -1,14 +1,20 @@
 ChatControl is developed with stability and performance in mind. It has been optimized since 2013 to run as efficiently and flawlessly as possible. Compatibility has always been a challenge, but we aim to support as many systems as it is feasible for us at the time.
 
 ## Plugin Dependencies
+
+**Required plugins:**
+
 * **[Vault](https://www.spigotmc.org/resources/vault.34315/)** we use this a lot for prefixes, groups and suffixes in chat formatter, and taking money with "then fine" operator in rules.
 
-## Optional Plugin Dependencies
+**Supported plugins:**
 
-* **BungeeControl** _(Included inside ChatControl zip file)_. Install this on your BungeeCord if you want to enable BungeeCord features.
-* **MySQL database**. If you use BungeeCord features, you need to have a MySQL database where we synchronize your network's data.
-* **[ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/)** for packet rules (see rules/packet.txt) and preventing tab complete on older MC versions. Also for the [X] chat message removal feature.
-* **[PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)** for third party placeholders.There is no warranty on their functionality. Please use {variable} syntax, and not %variable% syntax!
+See [this](Hooks) page please.
+
+## BungeeCord
+
+**Support for BungeeCord requires the BungeeControl Red plugin.** _(Included inside ChatControl zip file)_. Install this on your BungeeCord if you want to enable BungeeCord features.
+
+**BungeeCord requires MySQL database**. If you use BungeeCord features, you need to have a MySQL database where we synchronize your network's data.
 
 ## Minecraft Server
 
