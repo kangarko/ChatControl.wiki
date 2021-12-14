@@ -38,6 +38,9 @@ You can use mcMMO or ChatControl for party chat, both are fine. You can use Chat
 ### Multiverse-Core
 We use world name aliases from Multiverse-Core in the {world} variable.
 
+### [Parties and friends](https://www.spigotmc.org/resources/9531) (for BungeeCord)
+Use nicks or any other supported [variable](Variables) in party chat.
+
 ### PlaceholderAPI
 Full support for all placeholders, see [Variables](Variables).
 
