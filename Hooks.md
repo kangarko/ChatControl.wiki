@@ -1,5 +1,16 @@
 ChatControl offers great support for popular third party plugins to extend its features.
 
+# BungeeCord supported plugins
+
+### [Parties](https://www.spigotmc.org/resources/3709/)
+Support ChatControl nicks in party chat.
+
+### [Parties and friends](https://www.spigotmc.org/resources/9531) (for BungeeCord)
+Support ChatControl nicks or any other supported [variable](Variables) in party chat.
+
+
+# Bukkit/Spigot supported plugins
+
 ### AuthMe
 We support AuthMe by hiding the quit message if player is not logged in.
 
@@ -37,9 +48,6 @@ You can use mcMMO or ChatControl for party chat, both are fine. You can use Chat
 
 ### Multiverse-Core
 We use world name aliases from Multiverse-Core in the {world} variable.
-
-### [Parties and friends](https://www.spigotmc.org/resources/9531) (for BungeeCord)
-Use nicks or any other supported [variable](Variables) in party chat.
 
 ### PlaceholderAPI
 Full support for all placeholders, see [Variables](Variables).
