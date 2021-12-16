@@ -5,7 +5,7 @@ ChatControl offers great support for popular third party plugins to extend its f
 ### [Parties](https://www.spigotmc.org/resources/3709/)
 Support ChatControl nicks in party chat.
 
-### [Parties and friends](https://www.spigotmc.org/resources/9531) (for BungeeCord)
+### [Parties and friends](https://www.spigotmc.org/resources/9531)
 Support ChatControl nicks or any other supported [variable](Variables) in party chat.
 
 
