@@ -5,6 +5,7 @@ ChatControl is developed with stability and performance in mind. It has been opt
 **Required plugins:**
 
 * **[Vault](https://www.spigotmc.org/resources/vault.34315/)** we use this a lot for prefixes, groups and suffixes in chat formatter, and taking money with "then fine" operator in rules.
+* Any permissions plugin otherwise chat formatting won't work. 
 
 **Supported plugins:**
 
