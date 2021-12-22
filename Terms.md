@@ -24,3 +24,5 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 If you have a large network, here's how to complete the tour in the plugin as fast as possible.
 
 Boot one Spigot server and complete the tour. It will write a flag to data.db. Then type /stop and copy and paste this file over your entire network.
+
+**YOU WILL FIND THE UNLOCK COMMAND ABOVE BY READING THE ARTICLE IN FULL.**
