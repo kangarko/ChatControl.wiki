@@ -378,13 +378,13 @@ Example:
 disabled
 ````
 
-# Join, Quit And Kick Conditions on Spigot
+# Spigot Join, Quit And Kick Conditions
 
 The files for these messages are: join.rs, quit.rs, kick.rs.
 
 We don't have any special conditions for these messages. Simply set their group name, the message(s) and select options from above.
 
-# Join, Quit And Kick Conditions on BungeeCord
+# BungeeCord Join, Quit And Kick Conditions
 
 The files for these messages are: join.rs, quit.rs, kick.rs.
 
@@ -402,6 +402,17 @@ Makes a message not show if the player who triggered it joined for the first tim
 Example:
 ````
 ignore playedbefore
+````
+
+#### `ignore sender server`, `require sender server`, `ignore receiver server`, `require receiver server`
+Makes a message not show if the player who triggered it or the receiver is on the ignored server or is not on the required one.
+
+Example:
+````
+ignore sender server Green
+ignore receiver server Green
+require sender server Green
+require receiver server Green
 ````
 
 # Timed Messages Conditions
