@@ -44,8 +44,8 @@ If your permissions plugin supports regex, you can use a regex matcher for hex p
 Give players `chatcontrol.color.*` and then negative 
 
 ```
-chatcontrol.color.(black|dark_blue|dark_green|dark_aqua|dark_red|dark_purple|gold|gray|dark_gray|blue|green|aqua|red|light_purple|yellow|white)
-chatcontrol.color.(magic|bold|strikethrough|underline|italic|reset)
+chatcontrol.color.{black,dark_blue,dark_green,dark_aqua,dark_red,dark_purple,gold|gray,dark_gray,blue,green,aqua,red,light_purple,yellow,white}
+chatcontrol.color.{magic,bold,strikethrough,underline,italic,reset}
 ```
 
 **B) Allow access to all Letter Colors and disallow hex:**
