@@ -92,6 +92,9 @@ A quick tour on getting started with ChatControl, or migrating from a previous v
 ### /ch join
 Join a player a chat channel in a certain mode, either to write or to read it. BungeeCord is supported.
 
+### /ch set
+Forcefully set or remove players from channels. Supports bulk execution. Ideal for scripting.
+
 ### /ch leave
 Leave a player (even on BungeeCord) from a chat channel.
 
