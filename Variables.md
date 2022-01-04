@@ -57,6 +57,7 @@ Sometimes we provide more variables than the ones above, such as {message} when 
 | {sender_is_player} | Return true/false depending if player is not console and not discord. |
 | {sender_is_console} | Return true/false depending if player is console. |
 | {sender_is_discord} | Return true/false depending if player is from Discord. |
+| {player_has_nick} | Return true/false if the player has a custom nick. |
 | {timestamp} | A time formatted according to your Timestamp_Format key in settings.yml |
 | {timestamp_short} | A time formatted in dd.MM.yyy HH:mm format. |
 | {last_active} | Return the last active player date using Timestamp_Format from settings.yml. |
