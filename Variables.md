@@ -39,6 +39,10 @@ Sometimes we provide more variables than the ones above, such as {message} when 
 | {player_suffix} | Vault plugin: Player's suffix. |
 | {player_group} | Vault plugin: Player's group name from your permissions plugin. |
 | {player_primary_group} | Vault plugin: Player's primary permission group. |
+| {chat_color} | Get player's chat color, if set, or empty. This formats the message. |
+| {chat_color_name} | Get player's color name, such as 'red', if set, or return 'none'. |
+| {chat_decoration} | Get player's decoration, if set, or empty. This formats the message. |
+| {chat_decoration_name} | Get player's decoration name, such as 'bold', if set, or return 'none'. |
 | {receiver_prefix} | Shows the prefix of the receiver in private messages. Feature is limited on bungee due to the nature of parsing variables cross network. |
 | {town} | Towny plugin: Player's town, if any. |
 | {nation} | Towny plugin: Player's native, if any. |
