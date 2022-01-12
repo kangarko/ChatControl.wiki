@@ -223,11 +223,17 @@ public final class Permissions {
 	@PermissionGroup("Use certain colors in chat via & or via command.")
 	public static final class Color {
 
-		@Permission("Allow players use & and hex colors in chat. Replace color with color name such as red, or hex code (MC 1.16+) such as ccffdd (without #).")
-		public static final String CHAT_COLOR = "chatcontrol.color.{color}";
+		@Permission("Allow players use & colors in chat. Replace color with name such as red.")
+		public static final String CHAT_LETTER = "chatcontrol.color.{color}";
 
-		@Permission("Allow players select colors in /{label} color command and menu. Replace color with color name such as red, or hex code (MC 1.16+) such as ccffdd (without #).")
-		public static final String GUI_COLOR = "chatcontrol.guicolor.{color}";
+		@Permission("Allow players use hex colors in chat. Replace color with code such as ccffdd without #.")
+		public static final String CHAT_HEX = "chatcontrol.hexcolor.{color}";
+
+		@Permission("Allow players use color names in /{label} color command and menu. Replace color with name such as red.")
+		public static final String GUI_LETTER = "chatcontrol.guicolor.{color}";
+
+		@Permission("Allow players use hex colors in /{label} color command and menu. Replace color with code such as ccffdd without #.")
+		public static final String GUI_HEX = "chatcontrol.hexguicolor.{color}";
 
 		@Permission(value = "Allow players use & and hex colors. Replace apply_on with Colors.Apply_On sections from settings.yml (by default players can use colors everywhere)", def = true)
 		public static final String USE = "chatcontrol.use.color.{apply_on}";
@@ -353,4 +359,5 @@ public final class Permissions {
 	public static final String SOUND_NOTIFY = "chatcontrol.soundnotify";
 
 }
+
 ````
