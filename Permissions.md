@@ -19,8 +19,6 @@ If you see the dumb of the permissions file below, please note that chatcontrol.
 * chatcontrol.color.underline
 * chatcontrol.color.italic
 
-If you wish to disable HEX completely and only enable color permissions (or vice versa), see https://github.com/kangarko/ChatControl-Red/wiki/Common-Issues#color-permissions-how-to-disallow-hex-but-allow-letter-colors-or-vice-versa
-
 ## Permissions List
 
 To list all permissions ChatControl has to offer, type "/chc perms". We moved our permissions list to the game because it was harder to maintain it here, and we can also show what permissions you have when you run this command in game.
