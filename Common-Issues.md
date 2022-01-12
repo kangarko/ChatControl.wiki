@@ -32,26 +32,6 @@ If you're getting "Specified key was too long; max key length is 767 bytes" or a
 ### How to use HEX colors (Minecraft 1.16+)?
 Simply use the following syntax: `#123456` anywhere as you would with `&c` color codes. Click [here](https://htmlcolorcodes.com/) for a cool RGB color generator.
 
-**You don't need to use & in your prefixes in order to use HEX colors.**
-
-### Color permissions: How to disallow HEX but allow letter colors or vice versa?
-
-Best thing is that you use your permissions plugin in an elegant way, using its inheritance system. So you can create a permission group "hexcolors" and "lettercolors" for example and make other groups inherit them as needed.
-
-If your permissions plugin supports regex, you can use a regex matcher for hex permissions. If it does not, follow the advice below:
-
-**A) Allow access to all Hex Colors without giving players access to the basic 16 colors:**
-Give players `chatcontrol.color.*` and then negative 
-
-```
-chatcontrol.color.{black,dark_blue,dark_green,dark_aqua,dark_red,dark_purple,gold|gray,dark_gray,blue,green,aqua,red,light_purple,yellow,white}
-chatcontrol.color.{magic,bold,strikethrough,underline,italic,reset}
-```
-
-**B) Allow access to all Letter Colors and disallow hex:**
-Simply give players negative "-chatcontrol.color.*" permission and then give them the permissions for colors and decoration they can use from above.
-
-
 ### How to edit "Goal Reached" for Toast notifications?
 ![a](https://i.imgur.com/EHORs3y.png)
 
