@@ -17,7 +17,7 @@ Here's a list of all of the most "popular" problems and solutions that people ha
 ### Plugin won't start or shows up red in /plugins!
 Open a ticket and include a FULL STARTUP LOG from your server till it says 'Done!'. Upload it to pastebin.com and send it to us. Also include your PayPal transaction ID and SpigotMC username to check your identity. **Only buyers receive support.**
 
-### I purchased the plugin but don't have download access!
+### Lost license / I purchased the plugin but don't have download access!
 We are not responsible for the paygate between the marketplace and PayPal. Sometimes things can take up to 24 hours. However, if you still can't access your plugin, contact us through https://mineacademy.org/contact with your transaction ID, the plugin name and where you purchased it, and we will fix that quickly.
 
 ### MySQL database failure
@@ -69,6 +69,32 @@ Unfortunately this is the case of the free library extension we are using, anyon
 
 ### My format does not display hover/click/suggest command and other interactive elements!
 If you format is over 32,000 letters we need to remove those to avoid player from being kicked out. Set "Debug" key in settings.yml to "[component]" to see if there is a console message "Message to X was too large, removing interactive elements to avoid kick." when that happens. Try making your format smaller/less text. Unfortunately this is a hard limit of Spigot.
+
+### How to put brackets around the [item] variable so it shows "I hold [Stone]"?
+You need to adjust your Javascript in variables/item.yml slightly, here is an example:
+
+````yaml
+Value: |-
+    displayName();
+    
+    function displayName() {
+      var item = player.getItemInHand();
+      var itemMaterial = item.getType().toString();
+      
+      if (item == null || itemMaterial.equals("AIR") || itemMaterial.contains("_AIR")) 
+        throw "event handled: You must be holding an item to use [item]!";
+    
+      var metadata = item.getItemMeta();
+      
+      if (metadata != null && metadata.hasDisplayName())
+        return "\&8[&d" + metadata.getDisplayName() + "\&8]";
+      
+      var wordUtils = Java.type("org.apache.commons.lang.WordUtils");
+      var name = item.getType().name().toLowerCase().replace('_', ' ').replace('_', ' ');
+    
+      return "\&8[&d" + wordUtils.capitalize(name) + "\&8]";
+    }
+````
 
 # Discord 
 
