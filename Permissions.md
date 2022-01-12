@@ -19,6 +19,8 @@ If you see the dumb of the permissions file below, please note that chatcontrol.
 * chatcontrol.color.underline
 * chatcontrol.color.italic
 
+**For the most up-to-date color permission information, see the header comments in the "Colors" section of settings.yml.**
+
 ## Permissions List
 
 To list all permissions ChatControl has to offer, type "/chc perms". We moved our permissions list to the game because it was harder to maintain it here, and we can also show what permissions you have when you run this command in game.
