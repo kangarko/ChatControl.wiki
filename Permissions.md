@@ -210,10 +210,10 @@ public final class Permissions {
 		@Permission("Toggle seeing parts of the plugin. Replace type with: mail, announcement, me, pm, death, join, kick, quit, list, me, pm, quit")
 		public static final String TOGGLE = "chatcontrol.command.toggle.{type}";
 
-		@Permission("Toggle a given plugin part on, see the main toggle permission.")
+		@Permission(value = "Toggle a given plugin part on, see the main toggle permission.", def = true)
 		public static final String TOGGLE_STATE_ON = "chatcontrol.command.toggle.on";
 
-		@Permission("Toggle a given plugin part off, see the main toggle permission.")
+		@Permission(value = "Toggle a given plugin part off, see the main toggle permission.", def = true)
 		public static final String TOGGLE_STATE_OFF = "chatcontrol.command.toggle.off";
 
 		@Permission("Reload player's tab list name.")
@@ -306,25 +306,25 @@ public final class Permissions {
 	@PermissionGroup("Permissions for chat channels.")
 	public static final class Channel {
 
-		@Permission(value = "Automatically join the given channel to the given mode on join")
+		@Permission("Automatically join the given channel to the given mode on join")
 		public static final String AUTO_JOIN = "chatcontrol.channel.autojoin.{channel}.{mode}";
 
-		@Permission(value = "Join channel in mode with '/{label_channel} join'")
+		@Permission("Join channel in mode with '/{label_channel} join'")
 		public static final String JOIN = "chatcontrol.channel.join.{channel}.{mode}";
 
-		@Permission(value = "Join others to channels with '/{label_channel} join'")
+		@Permission("Join others to channels with '/{label_channel} join'")
 		public static final String JOIN_OTHERS = "chatcontrol.channel.join.others";
 
-		@Permission(value = "Leave channel with '/{label_channel} leave'")
+		@Permission("Leave channel with '/{label_channel} leave'")
 		public static final String LEAVE = "chatcontrol.channel.leave.{channel}";
 
-		@Permission(value = "Leave others from channels with '/{label_channel} leave'")
+		@Permission("Leave others from channels with '/{label_channel} leave'")
 		public static final String LEAVE_OTHERS = "chatcontrol.channel.leave.others";
 
-		@Permission(value = "Mute or kick players from channels in '/{label_channel} list'")
+		@Permission("Mute or kick players from channels in '/{label_channel} list'")
 		public static final String LIST_OPTIONS = "chatcontrol.channel.list.options";
 
-		@Permission(value = "Send messages to channel with '/{label_channel} send'")
+		@Permission("Send messages to channel with '/{label_channel} send'")
 		public static final String SEND = "chatcontrol.channel.send.{channel}";
 	}
 
@@ -359,5 +359,4 @@ public final class Permissions {
 	public static final String SOUND_NOTIFY = "chatcontrol.soundnotify";
 
 }
-
 ````
