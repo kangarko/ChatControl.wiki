@@ -67,6 +67,9 @@ Please also make sure to surround the message that contains these characters wit
 ### The `<center>` prefix doesn't exactly centers chat when colors/Russian/Greek etc. special characters are used!
 Unfortunately this is the case of the free library extension we are using, anyone is encouraged to make a pull request to fix that: https://github.com/kangarko/Foundation/blob/master/src/main/java/org/mineacademy/fo/ChatUtil.java
 
+### Magic color permission does not prevent players from typing and applying &k!
+The magic &k color has "obfuscated" permission name, give a negative "chatcontrol.color.obfuscated" permission instead.
+
 ### My format does not display hover/click/suggest command and other interactive elements!
 If you format is over 32,000 letters we need to remove those to avoid player from being kicked out. Set "Debug" key in settings.yml to "[component]" to see if there is a console message "Message to X was too large, removing interactive elements to avoid kick." when that happens. Try making your format smaller/less text. Unfortunately this is a hard limit of Spigot.
 
