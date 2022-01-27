@@ -45,14 +45,14 @@ Note: "/say fake alias" will get overwritten by chatcontrol!
 > **Step 2) ChatControl rules - commanads.rs setup**
 ```
 # This rule only executes when player is not in the admin channel for reading.
-match ^(\/ach)\b
+match ^(\/ach)$
 dont verbose
 ignore channel admin write
 then command channel join admin write
 then deny
 
 # This rule only executes when player is in the admin channel for writing.
-match ^(\/ach)\b
+match ^(\/ach)$
 before replace [^\u0000-\u007F]+
 dont verbose
 require channel admin write
@@ -83,14 +83,14 @@ Once you restart the server, the command will then work in a tab and you can use
 
 ```
 # This rule only executes when player is not in the admin channel for reading.
-match ^(\/ach)\b
+match ^(\/ach)$
 dont verbose
 ignore channel admin write
 then command channel join admin write
 then deny
 
 # This rule only executes when player is in the admin channel for writing.
-match ^(\/ach)\b
+match ^(\/ach)$
 before replace [^\u0000-\u007F]+
 dont verbose
 require channel admin write
