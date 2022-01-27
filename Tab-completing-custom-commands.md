@@ -70,7 +70,7 @@ ________________________________________
 
 ## Option 3) Find the two options above too confusing???
 
-> You will need to use a command to register the command. For example, you could use this plugin [Register Commands](https://github.com/RLNT/spigot-registercommands/releases), which all you need to put in the config for this plugin is as follows
+> You will need to use a third-party plugin to register the command. For example, you could use this plugin [Register Commands](https://github.com/RLNT/spigot-registercommands/releases), which all you need to put in the config for this plugin is as follows
 
 ```
 commands:
@@ -79,7 +79,7 @@ commands:
     usageMessage: /ach
 ```
 
-Once you restart the server, the command will then work in a tab and you can use ChatControl to adjust how the command functions. So inside your command.rs file you may want to add something like:
+Once you restart the server, the command will then work in a tab and you can use ChatControl to adjust how the command functions. So inside your command.rs file, you may want to add something like:
 
 ```
 # This rule only executes when player is not in the admin channel for reading.
