@@ -23,6 +23,22 @@ For a tutorial on variables in variables/ folder, see [JavaScript Variables](Jav
 | {player_ignoring_pms} | Returns true or false if player is ignoring private messages. |
 | {player_vanished} | Returns true or false if player is vanished. |
 
+## DiscordSRV variables
+
+Discord variables are limited because we can't get the player instance, but you can use many PlaceholderAPI variables that support it, including:
+
+| Variable Name | Description |
+|---|---|
+| {username} | Player's name, called from DiscordSRV plugin. |
+| {name} | Player's "effective" name, calling DiscordSRV plugin. |
+| {player_nick} | Player's nick (or name if not set). |
+| {channel} | Channel's name. |
+| {top_role} | Player's highest role. |
+| {top_role_initial} | The initial of player's top role. |
+| {top_role_alias} | The alias of player's top role. |
+| {all_roles} | All roles of the player. |
+| {reply} | The reply player if player is replying to a message, or empty. |
+
 ## Native Variables
 
 By default we support the following variables almost everywhere. If you need more, install PlaceholderAPI or MVdWPlaceholderAPI.
