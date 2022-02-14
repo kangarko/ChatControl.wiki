@@ -1,1 +1,1 @@
-**© MineAcademy.org** | [Learn To Code Your Own Minecraft Plugins.](https://mineacademy.org)
+© MineAcademy | [Code Unique Minecraft Plugins & Servers In 20 Days](https://mineacademy.org/project-orion?st=github&sc=wiki_chatcontrol_red&utm_source=github&utm_medium=wiki&utm_campaign=chatcontrol_red)
