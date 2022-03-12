@@ -18,11 +18,6 @@ That's just an illustration for what happens with each chat message. Below you'l
 * Messages (messages/ folder) - their amount and conditions
 * Variables (variables/ folder) - their amount and conditions
 
-## Non-MySQL users: High CPU drain when on player quit
-This is caused by data.db being saved when players disconnect, resulting in lag if you have a large data.db (you can just open it with Notepad++ to inspect).
-
-You could in worst case just remove data.db or decrease Clear_Data_If_Inactive. Removing data.db would reset player channel options, their nicks, chat colors etc. **I highly recommend enabling MySQL**, as we handle data loading/saving asynchronously when using it.
-
 ## Optimizing Performance
 
 Here's quick tips to toggle in your settings.yml to improve ChatControl's performance:
@@ -30,6 +25,11 @@ Here's quick tips to toggle in your settings.yml to improve ChatControl's perfor
 * **Rules.Case_Insensitive** set to false: Disables the "match" operator evaluating messages case insensitively. 
 * **Private_Messages.Toasts** set to false: Disable write/read disk operations from showing Advancements (as popups). Notable performance boost.
 * **Messages.Async** set to "[join, death, timed]": Moves showing messages off of the main thread. Please see the command above that key for known issues and wontfixes with this!
+
+### Non-MySQL users: High CPU drain when on player quit
+This is caused by data.db being saved when players disconnect, resulting in lag if you have a large data.db (you can just open it with Notepad++ to inspect).
+
+You could in worst case just remove data.db or decrease Clear_Data_If_Inactive. Removing data.db would reset player channel options, their nicks, chat colors etc. **I highly recommend enabling MySQL**, as we handle data loading/saving asynchronously when using it.
 
 ### Rules
 
