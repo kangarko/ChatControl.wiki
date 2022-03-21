@@ -26,19 +26,19 @@ For specific Minecraft versions please see below.
 | Server Distribution | Compatibility |
 |:-:|---|
 | Paper | Supported, tested, recommended. |
-| Spigot | Supported, tested, recommended. |
+| Spigot | Supported, tested. |
 | Craftbukkit | Missing libraries, unsupported. |
 | Thermos/Cauldron 1.7.10 | Partial support without guaranties. |
 | Other derivatives | (on a compatible Minecraft version). ChatControl accesses minimum server's internals and has several safety mechanisms to prevent data loss. It should work, but we recommend you watch your server logs thoroughly for a few days, just to make ensure no issues are raised.|
 
 ## Java Version
-**Java 8-16**
+**Java 8 or greater.**
 
 ## MySQL driver (optional)
 If you decide to use MySQL or MariaDB - Your database need to support the "utf8mb4" charset (use utf8mb4_unicode_520_ci) otherwise it can not work with non-English letters such as emoji.
 
 ## Minecraft Version
-You can run ChatControl Pro on the following Minecraft versions below. Please note that the `x` stands for any sub-version, for example, 1.16.0 or 1.16.4.
+You can run ChatControl Pro on the following Minecraft versions below. Please note that the `x` stands for any sub-version, for example, 1.18.0 or 1.18.2.
 
 > Many issues are often caused not by Minecraft version, but by incompatible ProtocolLib or other plugins we hook into. Make sure all dependencies are running correctly and are up-to-date.
 
