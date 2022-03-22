@@ -183,6 +183,12 @@ Ensure you are not vanished, we ignore vanished players by default.
 
 > If you have SpectatorOnLogin in your CMI plugin, set this to false, since CMI will tell us the player is vanished and we won't show the message otherwise.
 
+
+### The URL in my messages are not clickable!
+In most cases this can be fixed by adding " &r" after the URL.
+
+So it ends up looking like this: ``https://mineacademy.org/ &r``
+
 # Placeholders
 
 ### The {server_name} is wrong!
