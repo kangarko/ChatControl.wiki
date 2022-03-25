@@ -76,7 +76,10 @@ What command to put into player's command window when clicking on this part?
 What command to run when clicking on this part? It will run for the receiving player with his permissions. Only 1 command is supported in Minecraft
 
 #### "Insertion"
-The text to insert into the chat when this component (and child components) are clicked while pressing the shift key
+The text to insert into the chat when this component (and child components) are clicked while pressing the shift key.
+
+#### "Copy_To_Clipboard"
+The text to copy to clipboard when the user clicks this chat part.
 
 #### "Inherit"
 (Limited) A name of another format from another file to import and use.
