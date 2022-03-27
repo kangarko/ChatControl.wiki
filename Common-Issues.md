@@ -32,6 +32,9 @@ If you're getting "Specified key was too long; max key length is 767 bytes" or a
 ### How to use HEX colors (Minecraft 1.16+)?
 Simply use the following syntax: `#123456` anywhere as you would with `&c` color codes. Click [here](https://htmlcolorcodes.com/) for a cool RGB color generator.
 
+### I am unable to remove individual chat messages with latest ProtocolLib dev builds
+Since [build #548](https://ci.dmulloy2.net/job/ProtocolLib/548/) ProtocolLib seems to have done major changes to the way they handle packets, which tends to break other plugins' features that are based on ProtocolLib. We advise you to stay with the latest stable version available on spigot to avoid such issues.
+
 ### How to edit "Goal Reached" for Toast notifications?
 ![a](https://i.imgur.com/EHORs3y.png)
 
