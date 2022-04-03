@@ -186,14 +186,18 @@ expires 30 Dec 2021, 15:00
 ````
 
 #### `delay`
-How much time to wait before running this rule again? NOTE: This delay is applied globally to all users.
+How much time to wait before running this rule again? 
+
+This delay is applied globally to all users.
 
 ````
 delay 6 seconds
 ````
 
 #### `player delay`
-How much time to wait before running this rule again for this player?
+How much time to wait before running this rule again for this player? 
+
+Works similar to the above operator, however, the "player delay" operator only affects a single user. 
 
 ````
 player delay 6 seconds
