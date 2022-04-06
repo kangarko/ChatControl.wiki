@@ -79,7 +79,7 @@ What command to run when clicking on this part? It will run for the receiving pl
 The text to insert into the chat when this component (and child components) are clicked while pressing the shift key.
 
 #### "Copy_To_Clipboard"
-The text to copy to clipboard when the user clicks this chat part (requires Minecraft 1.16+).
+The text to copy to clipboard when the user clicks this chat part. (Requires Minecraft 1.16+)
 
 #### "Inherit"
 (Limited) A name of another format from another file to import and use.
@@ -88,7 +88,7 @@ The text to copy to clipboard when the user clicks this chat part (requires Mine
 (Limited) A name of another part from the same file to import and use.
 
 #### "Gradient"
-Make the entire part in gradient colors. Requires MC 1.16+.
+Make the entire part in gradient colors. (Requires Minecraft 1.16+)
 
 Syntax: <from> - <to>
 
