@@ -79,7 +79,7 @@ What command to run when clicking on this part? It will run for the receiving pl
 The text to insert into the chat when this component (and child components) are clicked while pressing the shift key.
 
 #### "Copy_To_Clipboard"
-The text to copy to clipboard when the user clicks this chat part.
+The text to copy to clipboard when the user clicks this chat part (requires Minecraft 1.16+).
 
 #### "Inherit"
 (Limited) A name of another format from another file to import and use.
