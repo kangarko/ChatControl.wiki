@@ -87,6 +87,23 @@ Let's analyze this code really quickly:
 1. The script begins with the declaration of the Value itself. It can have unlimited size thanks to the |- functionality.
 2. The code itself - contains predefined "player" variable you can use (if present) to get the player instance. This instance represents CraftPlayer in Bukkit in Java, so you can easily access NMS internals without even specifying those pesky 1_16_R1 numbers every time!
 
+## Troubleshooting
+
+If you use boolean conditions (is true/false) then be careful, you have to use the fully explicit '== "false"' operator. 
+
+This is caused due to JavaScript returning an empty string when the sender is null (such as Discord/console/offline player) because the variable cannot be parsed at all, whereas if the sender is player, then we properly parse the variable and return false.
+
+Consider this example:
+
+````
+Sender_Condition: '{sender_is_player} && {luckperms_has_groups_on_track_staff}'
+Sender_Condition: '{sender_is_player} && "{luckperms_has_groups_on_track_staff}" == "true"'
+````
+
+The first line will throw an exception if luckperms variable cannot be parsed (such as when you are writing to Minecraft chat from Discord) because there is no Player object. If there is a Player, it will get parsed and either return "true" or "false".
+
+The other line will work fine, in this case it will assume empty strings are false and only return true if the returning variable is indeed "true".
+
 ## Available Options
 
 Three two mandatory keys, **"Type", "Key" and "Value"** are discussed above. Besides those, you can write the following options to your yml file:
