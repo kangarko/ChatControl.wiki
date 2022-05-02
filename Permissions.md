@@ -212,7 +212,7 @@ public final class Permissions {
 		@Permission("Discover what ChatControl is and how it can help your server.")
 		public static final String TOUR = "chatcontrol.command.tour";
 
-		@Permission("Toggle seeing parts of the plugin. Replace type with: mail, announcement, me, pm, death, join, kick, quit, list, me, pm, quit")
+		@Permission("Toggle seeing parts of the plugin. Replace type with: mail, announcement, me, pm, death, join, kick, quit, list, soundnotify")
 		public static final String TOGGLE = "chatcontrol.command.toggle.{type}";
 
 		@Permission(value = "Toggle a given plugin part on, see the main toggle permission.", def = true)
