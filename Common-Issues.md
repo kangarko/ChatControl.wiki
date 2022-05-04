@@ -29,7 +29,7 @@ If you're getting "Specified key was too long; max key length is 767 bytes" or a
 
 # Chat
 
-### Why are my Chat Colours not being applied to Chat?
+### Why are my chat colours not getting applied to chat?
 You must use {chat_color} and {chat_decoration} in your format file to apply chat colour to chat messages, for example:
 ```yml
   message: 
