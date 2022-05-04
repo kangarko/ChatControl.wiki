@@ -29,6 +29,13 @@ If you're getting "Specified key was too long; max key length is 767 bytes" or a
 
 # Chat
 
+### Why are my Chat Colours not being applied to Chat?
+You must use {chat_color} and {chat_decoration} in your format file to apply chat colour to chat messages, for example:
+```yml
+  message: 
+    Message: "&7:&r{chat_color}{chat_decoration}{message}"
+```
+
 ### How to use HEX colors (Minecraft 1.16+)?
 Simply use the following syntax: `#123456` anywhere as you would with `&c` color codes. Click [here](https://htmlcolorcodes.com/) for a cool RGB color generator.
 
