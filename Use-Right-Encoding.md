@@ -8,7 +8,12 @@ Our plugin saves files like `settings.yml` in a format called UTF-8. You must us
 
 ### Special note on startup flags
 
-If you're experiencing unicode letters turned into garbage, even when regenerating files clean, try using the following flag in your server starting parameters:
+If you're experiencing unicode letters turned into garbage, even when regenerating files clean, try using the following flag in your server starting parameters: 
+
+``-Dfile.encoding=UTF-8``
+
+**Example:**
+
 
 ![a](https://i.imgur.com/a2kc6YP.png)
 
