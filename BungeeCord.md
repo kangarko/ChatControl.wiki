@@ -10,11 +10,11 @@ Requirements:
 
 Below is a tutorial on setting up BungeeControl.
 
-### Step 1) Install BungeeControl
+### Step 1) Install BungeeControl Red
 
 BungeeControl synchronizes our BungeeControl communication.
 
-Get BungeeControl from the ChatControl ZIP file and place it to your BungeeCord plugins/ folder. DO NOT install this on Spigot, it is a BungeeCord-only plugin.
+Get BungeeControl from [this link](https://www.mc-market.org/resources/24248/) and place it to your BungeeCord plugins/ folder. DO NOT install this on Spigot, it is a BungeeCord-only plugin.
 
 ### Step 2) Enable MySQL and BungeeCord
 
