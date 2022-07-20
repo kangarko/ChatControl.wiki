@@ -2,6 +2,8 @@ With ChatControl, you can connect your channels to Discord. You can even send an
 
 > There are some IMPORTANT notes at the bottom of this page, make sure to check them out.
 
+> **IMPORTANT:** Ensure to give your bot the ability (permission) to delete/manage messages.
+
 # Installation
 
 ## 1) Enable debug
@@ -17,6 +19,8 @@ Install [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/) to ge
 ## 3) Create bot and connect DiscordSRV
 
 Configure DiscordSRV as per [this guide](https://www.spigotmc.org/resources/discordsrv.18494/) on its resource page (just scroll below and you will see it).
+
+**IMPORTANT:** Ensure to give your bot the ability (permission) to delete/manage messages.
 
 **NOTICE:** The image below may get outdated really fast, please check [this](https://www.spigotmc.org/resources/discordsrv.18494/) link for up to date info on connecting discord.
 
@@ -45,6 +49,9 @@ Finally, open ChatControl's settings.yml, go to Channels.List section and paste 
 You can use the `then discord` operator in [Rules](Rules), such as `then discord 753251852451053598 Hello world!`. Specify the Discord channel ID and the message you want to send there.
 
 # Notes
+
+## Permissions
+Ensure to give your bot the ability (permission) to delete/manage messages.
 
 ## BungeeCord
 
