@@ -13,9 +13,20 @@ ChatControl is developed with stability and performance in mind. It has been opt
 
 ## BungeeCord
 
-**Support for BungeeCord requires the BungeeControl Red plugin.** _(Included inside ChatControl zip file)_. Install this on your BungeeCord if you want to enable BungeeCord features.
+**Support for BungeeCord requires the BungeeControl Red plugin, [Download Here](https://www.mc-market.org/resources/24248/)**. 
+Install this on your BungeeCord server if you want to enable BungeeCord features.
+
 
 **BungeeCord requires MySQL database**. If you use BungeeCord features, you need to have a MySQL database where we synchronize your network's data.
+
+## Velocity
+**Support for Velocity requires the VelocityControl plugin, [Download Here](https://github.com/kangarko/VelocityControl/releases)**. 
+Install this on your Velocity server if you want to enable BungeeCord/Velocity features.
+
+**Velocity requires MySQL database**. If you use BungeeCord/Velocity features, you need to have a MySQL database where we synchronize your network's data.
+
+**IMPORTANT NOTE FOR VELOCITY USERS:**
+There is also no warranty on this product and it is provided as-is. It is not production friendly.
 
 ## Minecraft Server
 
