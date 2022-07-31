@@ -13,8 +13,7 @@ ChatControl is developed with stability and performance in mind. It has been opt
 
 ## BungeeCord
 
-**Support for BungeeCord requires the BungeeControl Red plugin, [Download Here](https://www.mc-market.org/resources/24248/)**. 
-Install this on your BungeeCord server if you want to enable BungeeCord features.
+**Support for BungeeCord requires the [BungeeControl Red](https://www.mc-market.org/resources/24248/)** plugin. Download and install it on your BungeeCord server if you want to enable BungeeCord features.
 
 
 **BungeeCord requires MySQL database**. If you use BungeeCord features, you need to have a MySQL database where we synchronize your network's data.
