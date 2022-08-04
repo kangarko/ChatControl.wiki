@@ -29,7 +29,7 @@ If you're getting "Specified key was too long; max key length is 767 bytes" or a
 
 # Chat
 
-### 1.19: Is chat reporting enabled? I am worried about my private chat leaking to Micro$oft!
+### 1.19: Chat reporting / "This message is not secure"
 Nope, Spigot and we send all messages as "system chat" so they cannot be reported. If, in the future this feature starts to work, we'll disable it with a config option to protect you privacy, sanity and freedom.
 
 ### Why are my chat colours not getting applied to chat?
