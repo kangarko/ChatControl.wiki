@@ -132,6 +132,20 @@ match (You are being teleported to) (.*)
 then rewrite You have been moved to . Do /spawn to get back.
 ````
 
+## Colorizing parts of message using our hidden feature
+If you add this to your chat.rs file:
+
+````
+match !(.+)!
+then replace [#flpc-i]&e[#flpc-1]
+````
+
+Then if someone were to say this in chat `This part is normal !this part is highlighted! but this part is normal again` it will make the message look like this:
+
+![a](https://user-images.githubusercontent.com/48093184/183109462-69a71a9f-6880-49c2-9c4f-1fa796d59dc3.png)
+
+Meaning any part of a users text which is surrounded by ! as shown here !this part is highlighted! will have the color changed.
+
 ## Operators
 
 Each rule consists of different things, we call them operators. We invented a custom language to write these because there simply was no other way and yaml was ineffective.
