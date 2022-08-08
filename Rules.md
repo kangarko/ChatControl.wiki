@@ -144,7 +144,7 @@ Then if someone were to say this in chat `This part is normal !this part is high
 
 ![a](https://user-images.githubusercontent.com/48093184/183109462-69a71a9f-6880-49c2-9c4f-1fa796d59dc3.png)
 
-Meaning any part of a users text which is surrounded by ! as shown here !this part is highlighted! will have the color changed.
+Meaning any part of a users text which is surrounded by ! as shown here !this part is highlighted! will have the color changed. Thanks to @TheIntolerant for the tip!
 
 ## Operators
 
