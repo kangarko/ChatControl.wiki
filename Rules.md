@@ -418,12 +418,14 @@ To send multiline warn messages, you can use multiple "then warn" operators mult
 #### `then kick <reason>`
 If specified, player will be kicked with the given message. Use the `{player}` variable to get the player and other variables normally.
 
-#### `then toast [material] <reason>`
+#### `then toast [material] [style] <message>`
 Sends a toast notification to the player.
+Styles available are `CHALLENGE`, `GOAL` and `TASK`
 
 ````
 then toast Hello world!
 then toast WITCH_SPAWN_EGG Hello world!
+then toast WITCH_SPAWN_EGG CHALLENGE Hello world!
 ````
 
 #### `then discord <channel> <message>`
