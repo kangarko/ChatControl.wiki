@@ -54,6 +54,7 @@ You can run ChatControl Pro on the following Minecraft versions below. Please no
 
 | Minecraft Version | Compatibility |
 |:-:|---|
+| 1.19.x | Native. |
 | 1.18.x | Native. |
 | 1.17.x | Native. |
 | 1.16.x | Native. |
