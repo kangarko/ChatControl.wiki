@@ -1,6 +1,7 @@
 **About**
 * **[Home](https://github.com/kangarko/ChatControl-Red/wiki)**
 * **[Issues & Questions](Common-Issues)**
+* **[Supported Plugins](Hooks)**
 * [Changelog](Changelog)
 * [Terms of Service](Terms)
 * [Red vs. Pro/Free Comparison](Comparison)
@@ -33,7 +34,6 @@
 * [Groups](Groups)
 * [Sound Notify](Sound-Notify)
 * [Newcomer](Newcomer)
-* [Supported Plugins](Hooks)
 * [Super Cool Messages](Alternative-Messages)
 * [Custom Commands](Custom-Commands)
 * [Listener Priorities](Listener-Priorities)
