@@ -17,6 +17,9 @@ We support AuthMe by hiding the quit message if player is not logged in.
 ### BanManager
 Muted players won't be able to chat in channels. You may need to adjust your [Listener Priority](Listener-Priorities) first.
 
+### BentoBox
+Supports Party chat, see "Party" option in [Channels](Channels).
+
 ### Boss and MythicMobs
 You can print customized death messages, see [Messages](Messages) at the bottom, if player was killed by a Boss.
 
