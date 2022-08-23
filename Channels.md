@@ -193,6 +193,17 @@ Available parties are:
 * mcmmo-party: mcMMO players in the same party.
 * lands-land: Lands players in the same land.
 
+We also support BentoBox and all SkyBlock/SkyGrid/etc. plugins which use it. The way those variables work is very simple: we will show the chat message to all recipients who are on the same island as the sender, and **have the same, or higher, rank as the sender**. Ranks are listed from the lowest one to highest one.
+
+* bentobox-island-visitor: Sender and recipient at least have Visitor rank on the same island.
+* bentobox-island-coop: Sender and recipient at least have Coop rank on the same island.
+* bentobox-island-trusted: Sender and recipient at least have Trusted rank on the same island.
+* bentobox-island-member: Sender and recipient at least have Member rank on the same island.
+* bentobox-island-subowner: Sender and recipient at least have Subowner rank on the same island.
+* bentobox-island-owner: Sender and recipient at least have Owner rank on the same island.
+* bentobox-island-mod: Sender and recipient at least have Mod rank on the same island.
+* bentobox-island-admin: Sender and recipient at least have Admin rank on the same island.
+
 #### "Message_Delay"
 How long should players write between each messages to this channel? E.g. "2 seconds". This overrides Anti_Spam.Chat.Delay from settings.yml section below Channels. If not set, we use the Anti_Spam option.
 
