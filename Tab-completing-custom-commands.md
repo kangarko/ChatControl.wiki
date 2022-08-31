@@ -2,7 +2,7 @@ Thanks to @TheIntolerant, for this tutorial!
 
 Making your custom commands show via tab-completion is complex to do and would require ChatControl to register the commands, which it does not, in order for it to work with tab-completion.
 
-There are three ways to make custom commands work in tab-completion, using the file ``commands.yml`` or using a plugin such as [Register Commands](https://github.com/RLNT/spigot-registercommands/releases)
+There are three ways to make custom commands work in tab-completion, using the file ``commands.yml`` or using a plugin such as [CustomCommands](https://www.spigotmc.org/resources/customcommands-new-1-19-tab-completion-in-game-configs-edition.14363/)
 
 ________________________________________
 
