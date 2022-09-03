@@ -165,7 +165,9 @@ To hide from Discord, set it to "none". We only will send it to Discord if you c
 
 #### "Format_Discord_Webhook_Name"
 
-If Integration.Discord.Webhook is enabled, this option overrides the name shown on the message, if you want to show a player's prefix here simply set it to "[{player_prefix}] {player_name}" for example.
+If Integration.Discord.Webhook key in settings.yml is enabled, this option overrides the name shown on the message, if you want to show a player's prefix here simply set it to "[{player_prefix}] {player_name}" for example.
+
+Example of how this looks like: https://i.imgur.com/JzX2xIx.png
 
 #### "Format_Spy"
 How your message will look to spying players. If not specified, we use default Format_Chat from Spy section of settings.yml.
