@@ -27,7 +27,7 @@ Thanks to people below, which spent hundreds of hours hanging in the Issues sect
 * [malonnnn](https://github.com/malonnnn)
 * [Mc_Coco](https://github.com/coco0325)
 * [KasearMC](https://github.com/KasearMC)
-* [KasearMC](https://github.com/ElBananaa)
+* [Bananaa](https://github.com/ElBananaa)
 * Jesse.#3057
 * _OfTeN_#1337
 * and many many more...!
