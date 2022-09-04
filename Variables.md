@@ -1,4 +1,4 @@
-A variable (placeholder) is a message in brackets `{}`, which is replaced by the actual data. Example: {player} is replaced with the player name. ChatControl supports thousands of placeholders and you can even create your own ones!
+A variable (placeholder) is a message in brackets `{}` (this now also supports percents `%%`), which is replaced by the actual data. Example: {player} is replaced with the player name. ChatControl supports thousands of placeholders and you can even create your own ones!
 
 **Note**: When using LuckPerms, to avoid double prefixes, we suggest you use {luckperms_prefix} from PlaceholderAPI plugin instead of {pl_prefix} from Vault.
 
