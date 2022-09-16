@@ -59,6 +59,7 @@ Sometimes we provide more variables than the ones above, such as {message} when 
 | {chat_color_name} | Get player's color name, such as 'red', if set, or return 'none'. |
 | {chat_decoration} | Get player's decoration, if set, or empty. This formats the message. |
 | {chat_decoration_name} | Get player's decoration name, such as 'bold', if set, or return 'none'. |
+| {channel_range} | Returns the current player channel's chat range (if defined - non-decimal) or `none` if the channel has no defined range. |
 | {receiver_prefix} | Shows the prefix of the receiver in private messages. Feature is limited on bungee due to the nature of parsing variables cross network. |
 | {town} | Towny plugin: Player's town, if any. |
 | {nation} | Towny plugin: Player's native, if any. |
