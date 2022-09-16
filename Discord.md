@@ -4,6 +4,8 @@ With ChatControl, you can connect your channels to Discord. You can even send an
 
 > **IMPORTANT:** Ensure to give your bot the ability (permission) to delete/manage messages.
 
+> **DUPLICATE MESSAGES**: To avoid duplicated messages, set DiscordChatChannelMinecraftToDiscord to false in DiscordSRV/config.yml.
+
 # Installation
 
 ## 1) Enable debug
