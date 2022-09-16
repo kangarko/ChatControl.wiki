@@ -114,6 +114,7 @@ The variables below can be used with the PlaceholderAPI plugin anywhere, or, rem
 | {chatcontrolred_label_tell} | The first command alias that triggers tell command. |
 | {chatcontrolred_label_toggle} | The first command alias that triggers toggle command. |
 | `{chatcontrolred_player_is_spying_<channel>}` | Returns "true" or "false" if the player is spying the given channel. |
+| `{chatcontrolred_player_is_spying_<mode>}` | Returns "true" or "false" if the player is spying the given mode. Modes available: `chat`, `command`, `private_message`, `mail`, `sign`, `book` and `anvil`. |
 | `{chatcontrolred_player_in_channel_<channel>}` | Returns "true" or "false" if the player is in the given channel. |
 | {chatcontrolred_channel} | Returns the player's current channel he's writing into. |
 | `{chatcontrolred_player_channel_mode_<channel>}` | Returns the channel mode ("read" or "write") or "none" if player has no such channel. |
