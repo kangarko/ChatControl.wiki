@@ -583,6 +583,15 @@ Example:
 then deny silently
 ````
 
+#### `spy command`
+This will simulate player typing the command in the chat and performs spy and log features. Useful if you are creating custom command through command.rs rules file.
+
+Example:
+````
+spy command
+````
+
+
 #### `dont log`
 Prevent the rule from being logged into "/chc log".
 
