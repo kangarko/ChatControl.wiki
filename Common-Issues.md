@@ -155,6 +155,10 @@ Make sure you have tab-complete set to -1 in your spigot.yml file in the root se
 ### I am getting kicked when removing messages with [X]
 Give yourself "chatcontrol.bypass.spamkick" permission.
 
+### I am getting kicked when I chat!
+Set Channels.Prevent_Spying to false, unfortunately some setups and plugins cause issues here. If you have ViaVersion or other protocol-hack plugins, set Integration.ProtocolLib.Listen_For_Packets to false. Also try disabling console filter by setting Console_Filter.Enabled to false.
+
+
 # Commands
 
 ### '/chc' is interfering with another plugin! (e.g ChestCommands)!
