@@ -203,7 +203,7 @@ Ensure you are not vanished, we ignore vanished players by default.
 > If you have SpectatorOnLogin in your CMI plugin, set this to false, since CMI will tell us the player is vanished and we won't show the message otherwise.
 
 
-### Users who are vanished, sometimes don't have their join/switch/quit messages shown from BungeeControlRed?
+### Join/switch/quit messages from BungeeControl don't always show if in vanish?
 If you are using a plugin such as PremiumVanish, you can force vanished users to have their messages shown if they have the permission ``chatcontrol.bypass.reach`` 
 
 **IMPORTANT NOTE**
