@@ -211,7 +211,7 @@ If you are using a plugin such as PremiumVanish, you can force vanished users to
 The permission ``chatcontrol.bypass.reach`` also gives people the ability to talk to people who ignored them etc if this permission node is also assigned to the Spigot server. Permission checks to bypass players' ignored list, are done on the spigot server, and the permission check to make sure these messages (join/switch/quit) is sent, are done on the BungeeCord server, so to ensure you do not give regular players the permission to bypass such features, you need to make sure to only assign it to the BungeeCord server.
 
 
-To assign a permission node just on BungeeCord when using a permissions plugin like, LuckPerms (installed all Spigot servers and BungeeCord server with a MySQL database linking all the servers together), this is the command you need to use.
+To assign a permission node just on BungeeCord when using a permissions plugin like LuckPerms, this is the command you need to use (assuming you have LuckPerms on all of your servers linked to a database like MySQL or a similar setup).
 
 ``/luckpermsbungee group <group_name> permission set chatcontrol.bypass.range true server:<server_name>``
 
@@ -223,9 +223,9 @@ To then check the permissions, you can run these commands if using LuckPerms.
 
 Remembering, you want the permission to be "true" on BungeeCord, but "false" OR "undefined" on your spigot servers, unless you are happy for that specific group to be able to talk to people who have them ignored, etc.
 
-**Checking BungeeCord** ``/luckpermsbungee group <group_name> permission check chatcontrol.bypass.range``
+**For BungeeCord** ``/luckpermsbungee group <group_name> permission check chatcontrol.bypass.range``
 
-**Checking Spigot** ``/luckperms group <group_name> permission check chatcontrol.bypass.range``
+**For Spigot** ``/luckperms group <group_name> permission check chatcontrol.bypass.range``
 
 
 
