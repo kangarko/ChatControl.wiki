@@ -219,7 +219,7 @@ To assign a permission node just on BungeeCord when using a permissions plugin l
 
 ``<server_name>`` = Server name as stated in your LuckPerms config on Bungeecord.
 
-To then check the permissions, you can run these commands if using LuckPerms.
+If you want to check the permissions, you can run these commands if using LuckPerms.
 
 Remembering, you want the permission to be "true" on BungeeCord, but "false" OR "undefined" on your spigot servers, unless you are happy for that specific group to be able to talk to people who have them ignored, etc.
 
