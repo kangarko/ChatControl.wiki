@@ -203,6 +203,34 @@ Ensure you are not vanished, we ignore vanished players by default.
 > If you have SpectatorOnLogin in your CMI plugin, set this to false, since CMI will tell us the player is vanished and we won't show the message otherwise.
 
 
+### Users who are vanished, sometimes don't have their join/switch/quit messages shown from BungeeControlRed?
+If you are using a plugin such as PremiumVanish, you can force vanished users to have their messages shown if they have the permission ``chatcontrol.bypass.reach`` 
+
+**IMPORTANT NOTE**
+
+The permission ``chatcontrol.bypass.reach`` also gives people the ability to talk to people who ignored them etc if this permission node is also assigned to the Spigot server. Permission checks to bypass players' ignored list, are done on the spigot server, and the permission check to make sure these messages (join/switch/quit) is sent, are done on the BungeeCord server, so to ensure you do not give regular players the permission to bypass such features, you need to make sure to only assign it to the BungeeCord server.
+
+
+To assign a permission node just on BungeeCord when using a permissions plugin like, LuckPerms (installed all Spigot servers and BungeeCord server with a MySQL database linking all the servers together), this is the command you need to use.
+
+``/luckpermsbungee group <group_name> permission set chatcontrol.bypass.range true server:<server_name>``
+
+``<group_name>`` = group/rank name
+
+``<server_name>`` = Server name as stated in your LuckPerms config on Bungeecord.
+
+To then check the permissions, you can run these commands if using LuckPerms.
+
+Remembering, you want the permission to be "true" on BungeeCord, but "false" OR "undefined" on your spigot servers, unless you are happy for that specific group to be able to talk to people who have them ignored, etc.
+
+**Checking BungeeCord** ``/luckpermsbungee group <group_name> permission check chatcontrol.bypass.range``
+
+**Checking Spigot** ``/luckperms group <group_name> permission check chatcontrol.bypass.range``
+
+
+
+
+
 ### The URL in my messages are not clickable!
 In most cases this can be fixed by adding " &r" after the URL.
 
