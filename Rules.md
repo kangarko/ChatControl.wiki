@@ -431,13 +431,15 @@ then toast WITCH_SPAWN_EGG CHALLENGE Hello world!
 #### `then discord <channel> <message>`
 Requires DiscordSRV. Send a message to the given Discord channel. Use the `{player}` variable to get the player and other variables normally.
 
-#### `then title <title|subtitle>`
+#### `then title <title|subtitle|fadeIn|stay|fadeOut>`
 Send a title with subtitle to the player, if possible. Use the `{player}` variable to get the player and other variables normally. Split the message with | to send the other part as subtitle.
+The `fadein`, `stay` and `fadeout` values are in ticks (20 = 1s), and they __are not__ necessary.
 
 Example:
 
 ````
 then title &6Hi {player}|&cThis is a subtitle
+then title &6Hi {player}|&cThis is a subtitle|10|60|10
 ````
 
 #### `then actionbar <message>`
