@@ -10,7 +10,7 @@ For a tutorial on variables in variables/ folder, see [JavaScript Variables](Jav
 
 ## BungeeControl Red Variables
 
-**Notice**: These variables are taking from player's Bukkit server.
+**Notice**: These variables are taken from player's Bukkit server.
 
 | Variable Name | Description |
 |---|---|
