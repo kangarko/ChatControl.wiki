@@ -70,6 +70,6 @@ ________________________________________
 
 ## Option 3) Use a third-party plugin, which can "register commands" or create "custom commands".
 
-In most cases this plugins should register the commands making them work with tab completion.
+In most cases, these plugins should register the commands making them work with tab completion! However, it will be up to you to work out if a plugin does this or not by testing it yourself.
 
 For example, [CustomCommands](https://www.spigotmc.org/resources/customcommands-new-1-19-tab-completion-in-game-configs-edition.14363/). Please note, this is developed by someone else! If you need help you will need to contact them!
