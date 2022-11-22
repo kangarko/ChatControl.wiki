@@ -66,7 +66,7 @@ then deny
 
 Due to the ``then deny`` operator, the alias in commands.yml won't ever execute the "/say" command you put in there. Since ChatControl will deny it if you add ``then deny`` inside the ChatControl rule.
 
-NOTE: To make commands work with tab-completion using commands.yml the alias NEEDS to be created for a command that already works with tab-completion. That is why /say, as that is a vanilla command in Minecraft itself.
+NOTE: To make commands work with tab-completion using commands.yml the alias NEEDS to be created for a command that already works with tab-completion. That is why /say is used in this example as that is a vanilla command in Minecraft itself.
 
 ________________________________________
 
