@@ -8,11 +8,11 @@ ________________________________________
 
 Example: To make a short admin chat command "/ach" that can be tabbed, you can do this three ways,
 
-*For commands to start working in tab-completion, a full server restart is required.*
+*For commands to start working via tab completion, a full server restart is required after making these changes.
 
 ________________________________________
 
-## Option 1) Skip ChatControl rules entirely and just make an alias in "commands.yml"
+## Option 1) Only use "commands.yml" to make a command alias.
 
 ##### ``commands.yml`` setup shown here.
 
@@ -30,7 +30,7 @@ aliases:
 ________________________________________
 
 ## Option 2) Use ChatControl rules AND "commands.yml"
-Here the command we are making is ``/ach`` to send a message to the admin channel.
+Here, the command we are making is a toggle command for the admin channel - ``/ach``
 
 1) ``commands.yml`` setup shown here
 
