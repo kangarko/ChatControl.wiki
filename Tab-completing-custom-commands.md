@@ -2,13 +2,11 @@ Thanks to @TheIntolerant, for this tutorial!
 
 Making your custom commands show via tab-completion is complex to do and would require ChatControl to register the commands, which it does not, in order for it to work with tab-completion.
 
-There are three ways to make custom commands work in tab-completion, using the file ``commands.yml`` or using a third party plugin (such as [CustomCommands](https://www.spigotmc.org/resources/customcommands-new-1-19-tab-completion-in-game-configs-edition.14363/)).
+Here I will show three ways to make custom commands work in tab completion. Please note that for commands to start working via tab completion, a full server restart is required after making these changes.
 
 ________________________________________
 
-Example: To make a short admin chat command "/ach" that can be tabbed, you can do this three ways,
-
-*For commands to start working via tab completion, a full server restart is required after making these changes.
+Example: To make a short admin chat command "/ach" that can be tabbed, you can do this three ways. 
 
 ________________________________________
 
@@ -70,10 +68,8 @@ NOTE: To make commands work with tab-completion using commands.yml the alias NEE
 
 ________________________________________
 
-## Option 3) Use a third-party plugin to make
+## Option 3) Use a third-party plugin to make which can "register commands" or create "custom commands"
 
-You will need to use a third-party plugin to register the command. 
+In most cases this plugins should register the commands making them work with tab completion.
 
-For example, you could use this plugin [CustomCommands](https://www.spigotmc.org/resources/customcommands-new-1-19-tab-completion-in-game-configs-edition.14363/) 
-
-**NOTE** This plugin is developed by someone else! If you need help you will need to contact them!
+For example, [CustomCommands](https://www.spigotmc.org/resources/customcommands-new-1-19-tab-completion-in-game-configs-edition.14363/). Please note, this is developed by someone else! If you need help you will need to contact them!
