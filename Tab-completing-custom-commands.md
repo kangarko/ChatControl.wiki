@@ -68,7 +68,7 @@ NOTE: To make commands work with tab-completion using commands.yml the alias NEE
 
 ________________________________________
 
-## Option 3) Use a third-party plugin to make which can "register commands" or create "custom commands"
+## Option 3) Use a third-party plugin, which can "register commands" or create "custom commands".
 
 In most cases this plugins should register the commands making them work with tab completion.
 
