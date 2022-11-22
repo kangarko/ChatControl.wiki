@@ -2,7 +2,7 @@ Thanks to @TheIntolerant, for this tutorial!
 
 Making your custom commands show via tab-completion is complex to do and would require ChatControl to register the commands, which it does not, in order for it to work with tab-completion.
 
-There are three ways to make custom commands work in tab-completion, using the file ``commands.yml`` or using a plugin such as [CustomCommands](https://www.spigotmc.org/resources/customcommands-new-1-19-tab-completion-in-game-configs-edition.14363/)
+There are three ways to make custom commands work in tab-completion, using the file ``commands.yml`` or using a third party plugin (such as [CustomCommands](https://www.spigotmc.org/resources/customcommands-new-1-19-tab-completion-in-game-configs-edition.14363/)).
 
 ________________________________________
 
@@ -12,9 +12,9 @@ Example: To make a short admin chat command "/ach" that can be tabbed, you can d
 
 ________________________________________
 
-## Option 1) Skip ChatControl rules completely and just make an alias in ``commands.yml``
+## Option 1) Skip ChatControl rules entirely and just make an alias in "commands.yml"
 
-> **commands.yml setup**
+##### ``commands.yml`` setup shown here.
 
 ```
 command-block-overrides: []
@@ -24,14 +24,15 @@ aliases:
   - channel send admin $1-
 ```
 
-**NOTE: Using commands.yml to make this alias, will mean the command isn't togglable, instead it will work as follows
-``/ach <message>``**
+**NOTE: Using commands.yml to make this alias, will mean the command isn't togglable, instead it will work as follows**
+``/ach <message>`` to send a message to the admin channel.
 
 ________________________________________
 
-## Option 2) Use ChatControl rules AND create a fake alias in ``commands.yml`` to make your command tabbable 
+## Option 2) Use ChatControl rules AND "commands.yml"
+Here the command we are making is ``/ach`` to send a message to the admin channel.
 
-> **Step 1) commands.yml setup**
+1) ``commands.yml`` setup shown here
 
 ```
 command-block-overrides: []
@@ -42,7 +43,7 @@ aliases:
 ```
 Note: "/say fake alias" will get overwritten by chatcontrol!
 
-> **Step 2) ChatControl rules - commanads.rs setup**
+2) ChatControl rules - commanads.rs setup**
 ```
 # This rule only executes when player is not in the admin channel for reading.
 match ^(\/ach)$
@@ -68,32 +69,10 @@ NOTE: To make commands work with tab-completion using commands.yml the alias NEE
 
 ________________________________________
 
-## Option 3) Find the two options above too confusing???
+## Option 3) Use a third-party plugin to make
 
-> You will need to use a third-party plugin to register the command. For example, you could use this plugin [Register Commands](https://github.com/RLNT/spigot-registercommands/releases), which all you need to put in the config for this plugin is as follows
+You will need to use a third-party plugin to register the command. 
 
-```
-commands:
-  ach:
-    description: Used to talk in admin chat
-    usageMessage: /ach
-```
+For example, you could use this plugin [CustomCommands](https://www.spigotmc.org/resources/customcommands-new-1-19-tab-completion-in-game-configs-edition.14363/) 
 
-Once you restart the server, the command will then work in a tab and you can use ChatControl to adjust how the command functions. So inside your command.rs file, you may want to add something like:
-
-```
-# This rule only executes when player is not in the admin channel for reading.
-match ^(\/ach)$
-dont verbose
-ignore channel admin write
-then command channel join admin write
-then deny
-
-# This rule only executes when player is in the admin channel for writing.
-match ^(\/ach)$
-before replace [^\u0000-\u007F]+
-dont verbose
-require channel admin write
-then command channel join standard write
-then deny
-```
+**NOTE** This plugin is developed by someone else! If you need help you will need to contact them!
