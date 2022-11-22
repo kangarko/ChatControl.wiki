@@ -34,6 +34,8 @@ Here the command we are making is ``/ach`` to send a message to the admin channe
 
 1) ``commands.yml`` setup shown here
 
+*The command here has to be a real command otherwise this won't work!*
+
 ```
 command-block-overrides: []
 ignore-vanilla-permissions: false
@@ -45,27 +47,26 @@ Note: "/say fake alias" will get overwritten by chatcontrol!
 
 2) ChatControl rules - commanads.rs setup**
 ```
-# This rule only executes when player is not in the admin channel for reading.
-match ^(\/ach)$
+# This rule only executes when the player 
+# is not in the admin channel for reading.
+match ^(\/ach)\b
 dont verbose
 ignore channel admin write
 then command channel join admin write
 then deny
 
-# This rule only executes when player is in the admin channel for writing.
-match ^(\/ach)$
-before replace [^\u0000-\u007F]+
+# This rule only executes when the player
+# is in the admin channel for writing.
+match ^(\/ach)\b
 dont verbose
 require channel admin write
 then command channel join standard write
 then deny
 ```
 
-ChatControl will always check the rules first before executing the command so if you add the ``then deny`` operator everything will be tabbable with this setup and the alias command won't get executed. 
+Due to the ``then deny`` operator, the alias in commands.yml won't ever execute the "/say" command you put in there. Since ChatControl will deny it if you add ``then deny`` inside the ChatControl rule.
 
-Due to the ``then deny`` operator, the alias in commands.yml won't ever execute the "/say" command you put in there. Since ChatControl will deny it if ``then deny`` is used in the chatcontrol rule.
-
-NOTE: To make commands work with tab-completion using commands.yml the alias NEEDS to be created for a command that already works with tab-completion. That is why /say, is used in this example as that is a command in minecraft itself.
+NOTE: To make commands work with tab-completion using commands.yml the alias NEEDS to be created for a command that already works with tab-completion. That is why /say, as that is a vanilla command in Minecraft itself.
 
 ________________________________________
 
