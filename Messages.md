@@ -35,6 +35,10 @@ To send a multiline message, you can either use \n or the following system:
 
 ![multiline](https://i.imgur.com/0YpXgms.png)
 
+If you do not wish to send any chat messages, this can be done by setting the message option as follows:
+
+![hide_message](https://user-images.githubusercontent.com/48093184/204598671-66464e43-83b3-4150-b550-d70f56f690f0.png)
+
 # Universal Conditions
 
 > PLEASE NOTE NOT ALL OPERATORS WORK ON BUNGEECORD SINCE THE "PLAYER" IS NOT PRESENT ON BUNGEECORD AND WE CANNOT GET ALL OF HIS DATA.
