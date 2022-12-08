@@ -94,6 +94,44 @@ Syntax: <from> - <to>
 
 Examples: "RED - GOLD" or "#123456 - #123456"
 
+#### "Image_File"
+Display an image to the left of the entire Messages of this part?
+
+Syntax: "<fileName.<fileExtension>"
+
+Example: Image_File: creeper-head.png - This will pull the creeper-head.png file from images/ folder in ChatControl Red folder.
+
+![a](https://i.imgur.com/yn2zxcT.png)
+
+#### "Image_Head"
+Similar to Image_File except we will display the image of the player's skin head by name of the player placed in the variable. Keep in mind this is a blocking operation!
+
+Example: Image_Head: 'Herobrine' - will always display head avatar of Herobrine player
+Example: Image_Head: '{player}' - will dynamically display message receiver's avatar
+
+#### "Image_Url"
+Similar to Image_File except you can download any images from the internet. Keep in mind this is a blocking operation!
+
+Example: Image_Url: 'https://mywebsite.com/images/creeper.png'
+Example: Image_Url: 'https://mywebsite.com/api/avatar/{player}.png'
+
+#### "Image_Height"
+See Image_File. The Image_Height key determines how many lines in the chat the image should take. Minimum 8.
+
+Example: 'Image_Height: 15'
+Default: 8
+
+#### "Image_Type"
+See Image_File. The Image_Type key determines the type of character used to render images.
+
+Available: BLOCK, DARK_SHADE, MEDIUM_SHADE, LIGHT_SHADE
+Default: BLOCK
+
+Example: 'Image_Type: DARK_SHADE'
+
+Example in action: 
+![a](https://i.imgur.com/SuHB3JS.png)
+
 ## TIP: Making Player Prefixes
 
 Some people prefer to use ChatControl instead of any prefix-management or permission plugin for different ranks. 
