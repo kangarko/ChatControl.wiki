@@ -24,8 +24,8 @@ Install this on your Velocity server if you want to enable BungeeCord/Velocity f
 
 **Velocity requires MySQL database**. If you use BungeeCord/Velocity features, you need to have a MySQL database where we synchronize your network's data.
 
-**IMPORTANT NOTE FOR VELOCITY USERS:**
-There is also no warranty on this product and it is provided as-is. It is not production friendly.
+**IMPORTANT NOTE REGARDING SUPPORT:**
+Please note VelocityControl is maintained by a third-party developer in his spare time. I, Matej, actively develop ChatControl Red and BungeeControl Red only.
 
 ## Minecraft Server
 
