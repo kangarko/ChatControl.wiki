@@ -7,6 +7,9 @@ ChatControl is developed with stability and performance in mind. It has been opt
 * **[Vault](https://www.spigotmc.org/resources/vault.34315/)** we use this a lot for prefixes, groups and suffixes in chat formatter, and taking money with "then fine" operator in rules.
 * Any permissions plugin otherwise chat formatting won't work. 
 
+**Recommended plugins:**
+* [AntiPopup](https://www.spigotmc.org/resources/103782/) prevents chat reporting "feature" added in 1.19 to collect private data such private messages and send them to Microsoft for censorship for different views than those accepted by the global agenda.
+
 **Supported plugins:**
 
 * See [this](Hooks) page please.
