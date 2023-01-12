@@ -602,6 +602,14 @@ Example:
 dont log
 ````
 
+#### `dont spy`
+Prevent the message that the rule catches from being spied using "/spy" feature.
+
+Example use case: In CraftBook plugin people can use the pipe system which requires people to place signs where line 2 is "[Pipe]" and it gets quite spammy, so you can filter signs containing a [Pipe] from being spied on. 
+````
+dont spy
+````
+
 #### `dont verbose`
 Prevent the rule from printing "MATCHED **" and similar messages to console.
 
