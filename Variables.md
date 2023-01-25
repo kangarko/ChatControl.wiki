@@ -126,6 +126,15 @@ The variables below can be used with the PlaceholderAPI plugin anywhere, or, rem
 | {chatcontrolred_player_newcomer} | Returns "true" or "false" whether or not the player is newcomer. Newcomer limits are set in settings.yml |
 | `{chatcontrolred_data_<key>}` | Returns any data at the given key. This is set in rules with data-related operators, see [Rules](Rules). |
 
+## The [#flpc-i] and [#flpc-1] variables
+Those special variables help you catch the color of the message and the restore it back. This is useful such as in rules, where you might want to create a rule which colorizes one word only, and then restore back to the original color of your message:
+
+````
+match house
+then replace [#flpc-i]&chouse[#flpc-1]
+````
+
+In this rule we find the word "house" in chat and replace it with &chouse to make it red. If the chat message was in green, we catch the old color automatically using [#flpc-i] and set it back into [#flpc-1] so that you don't end up having all words after "house" being red, but they get restored to being green automatically.
 
 ## The Plus Letter And Trailing Space Removal
 
