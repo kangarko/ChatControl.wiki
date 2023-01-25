@@ -107,13 +107,17 @@ Example: Image_File: creeper-head.png - This will pull the creeper-head.png file
 Similar to Image_File except we will display the image of the player's skin head by name of the player placed in the variable. Keep in mind this is a blocking operation!
 
 Example: Image_Head: 'Herobrine' - will always display head avatar of Herobrine player
+
 Example: Image_Head: '{player}' - will dynamically display message receiver's avatar
 
 #### "Image_Url"
 Similar to Image_File except you can download any images from the internet. Keep in mind this is a blocking operation!
 
 Example: Image_Url: 'https://mywebsite.com/images/creeper.png'
+
 Example: Image_Url: 'https://mywebsite.com/api/avatar/{player}.png'
+
+Example: Image_Url: "https://mc-heads.net/avatar/{player_uuid}"
 
 #### "Image_Height"
 See Image_File. The Image_Height key determines how many lines in the chat the image should take. Minimum 8.
