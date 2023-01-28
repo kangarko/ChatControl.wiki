@@ -6,17 +6,13 @@ By using any of "MineAcademy products" such as ChatControl, Boss, CoreArena, Con
 
 **Support is only given on GitHub:** Support is only given through the respective GitHub Issues page with each product. For paid products, you must be a buyer and able to produce evidence upon request to receive support. For pre-sale questions visit https://mineacademy.org/contact.
 
-**Please use /chc tour command and read our Wiki first before asking questions:** You can save days waiting for your reply by spending 5-10 minutes reading these guidelines. If you open a ticket, we're a tiny team and receiving help from us may take up to 5 business days. If you receive help from someone else until then, please close your issue.
+**Please use /chc tour command and read our Wiki first before asking questions:** You can save days waiting for your reply by spending 5-10 minutes reading these guidelines. If you open a ticket, we're a tiny team and receiving help from us may take up to 5 business days. If you receive help from someone else until then, please close your issue. We don't sell ChatControl for business purposes but as a hobby project. To accept that, type "/chc tour mothman" in game.
 
-**There's absolutely no warranty on any support or product updates what-so-ever:** Receiving support and product updates is a privilege and done at-will by MineAcademy team in our spare time. We love Minecraft and publish products as our passion, not as business. We are real people with lives outside of Minecraft and our contributions are made in the spare time we have, which, as we grow, is continuously challenged. To accept that, type "/chc tour mothman" in game. If you're not willing to accept that, please do not use our products. 
-
-**30-day money back guarantee:** If for any reason, you're unhappy with our product, you owe us absolutely nothing. Contact us through https://mineacademy.org/contact within 30 days of your purchase and we'll send you your money back. The only exception is breaching our terms of service, such as illegal redistribution etc., in which instances you are not entitled for a refund.
+**30-day money back guarantee:** If you're unhappy with our product and we can't resolve your issue (i.e. incompatible), you owe us absolutely nothing. Contact us through https://mineacademy.org/contact within 30 days of your purchase and we'll send you your money back. The only exception is breaching our terms of service, such as illegal redistribution etc., in which instances you are not entitled for a refund.
 
 **Usage on multiple networks/servers:** You may use our products freely on your entire network for commercial, and non-commercial purposes. You may also use our products for testing purposes on your local test server.
 
 **End of life:** While this is not something I want - there is the possibility that products will reach an end of life (EOL). This will in my best efforts be announced 1-3 months beforehand.
-
-**Technical limitation for large networks:** Our software is tested on servers operating less than 150 concurrent players. If your network regularly crosses that limit it may reach our packet size cap and some features may not function.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
