@@ -192,6 +192,26 @@ before replace dot|\[|\]|\{|\}|\(|\) with .
 before replace [\(\[\]\)]|\s*
 ````
 
+#### `strip colors`
+Overrides Rules.Strip_Colors option from settings.yml for an individual rule.
+
+Example:
+````
+strip colors
+strip colors true
+strip colors false
+````
+
+#### `strip accents`
+Overrides Rules.Strip_Accents option from settings.yml for an individual rule.
+
+Example:
+````
+strip accents
+strip accents true
+strip accents false
+````
+
 #### `expires`
 A date after which we stop executing this rule.
 
@@ -592,7 +612,6 @@ Example:
 ````
 spy command
 ````
-
 
 #### `dont log`
 Prevent the rule from being logged into "/chc log".
