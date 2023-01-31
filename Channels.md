@@ -187,6 +187,9 @@ Players with `chatcontrol.bypass.range.world` will reach everyone on the same wo
 
 If "Range" is set to "*", which means everyone on world sees the message, this is a list of worlds that are connected where players chat together.
 
+#### 'Min_Players_For_Range'
+The minimum online players to enable ranged chat. I.e. if the value is 20, then if there is 0-19 players, global chat will be used.
+
 #### "Party"
 This option will make channel messages only go to players in the same party of a third party plugin. You can combine this option with Range.
 
