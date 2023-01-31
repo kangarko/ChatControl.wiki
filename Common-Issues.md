@@ -135,8 +135,12 @@ Edit these messages in localization/messages_en.yml. See [Localization](Localiza
 ### How to allow my server's domain or IP address in chat?
 Open rules/global.rs, find "ignore string minecraft:|youtube.com|imgur.com" line and simply put "|yourdomain.com" at the end of it. You can separate multiple domains to ignore with "|".
 
-### Ad filter doesn't work, all dots are removed! (Example: www.google.com becomes www google com)
-This change is not coming from ChatControl. Essentials is known to do that, try adding your players `essentials.chat.url` and `essentials.msg.url` permissions
+### My URL / domains are broken / Ad filter doesn't work, all dots are removed! (Example: www.google.com becomes www google com)
+1. This change is not coming from ChatControl. Essentials is known to do that, try adding your players `essentials.chat.url` and `essentials.msg.url` permissions
+
+2. Make sure you don't use "Suggest_Command" in your format part as this is known to break links.
+
+3. Alternativelly, this can be fixed by adding " &r" after the URL. So it ends up looking like this: ``https://mineacademy.org/ &r``
 
 ### Rules, channels or chat don't show or show when not supposed to (Towny/Factions/Plot Squared, ...)
 Please see [this](Listener-Priorities) article on how to fix it.
@@ -227,14 +231,6 @@ Remembering, you want the permission to be "true" on BungeeCord, but "false" OR 
 
 **For Spigot** ``/luckperms group <group_name> permission check chatcontrol.bypass.range``
 
-
-
-
-
-### The URL in my messages are not clickable!
-In most cases this can be fixed by adding " &r" after the URL.
-
-So it ends up looking like this: ``https://mineacademy.org/ &r``
 
 # Placeholders
 
