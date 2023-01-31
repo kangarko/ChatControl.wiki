@@ -43,7 +43,7 @@ Every rule .rs file can import rules from other rs files (except from groups.rs)
 Please see [Variables page](Variables) for a list of placeholders you can use. Please know that not all placeholders are available on all places within the rules files.
 
 ## Chinese / Cyrillic / Accented languages and rules
-Rules should work fine for your non-English language and we even make it easier to catch swears by replacing accents so that á ä ô and others get replaced into regular a and o. If you want to disable this feature set **Rules.Strip_Accents** to **false** in **settings.yml**.
+Rules should work fine for your non-English language and we even make it easier to catch swears by replacing accents so that á ä ô and others get replaced into regular a and o. If you want to disable this feature set **Rules.Strip_Accents** to **false** in **settings.yml**. You can also disable this individually only for rules you need to, search below for "strip accents".
 
 ## Making Efficient Rules
 Below is an example of a filter which blocks the word "fuck", and is also immune to some bypasses like `f.u.c.k` and even `fuuu-ck`. It is simple to configure it to match other words, too.
