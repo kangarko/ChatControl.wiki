@@ -96,6 +96,7 @@ Sometimes we provide more variables than the ones above, such as {message} when 
 | {error_prefix} or {prefix_error} | Return the error prefix from your localization. |
 | {question_prefix} or {prefix_question} | Return the question prefix from your localization. |
 | {announce_prefix} or {prefix_announce} | Return the announce prefix from your localization. |
+| {data_X} | Returns a custom variable. This is set in rules with data-related operators, see [Rules](Rules). See rules/chat.rs for example (search for @bot name demo rule). |
 
 ## PlaceholderAPI-Compatible Variables
 
@@ -124,7 +125,7 @@ The variables below can be used with the PlaceholderAPI plugin anywhere, or, rem
 | {chatcontrolred_suffix_tag} | Return player's suffix set with /tag, or "" if not set. |
 | {chatcontrolred_reply_target} | Returns "none" or the /reply player if any. |
 | {chatcontrolred_player_newcomer} | Returns "true" or "false" whether or not the player is newcomer. Newcomer limits are set in settings.yml |
-| `{chatcontrolred_data_<key>}` | Returns any data at the given key. This is set in rules with data-related operators, see [Rules](Rules). |
+| `{chatcontrolred_data_<key>}` | Returns a custom variable. This is set in rules with data-related operators, see [Rules](Rules). See rules/chat.rs for example (search for @bot name demo rule). |
 
 ## The [#flpc-i] and [#flpc-1] variables
 Those special variables help you catch the color of the message and the restore it back. This is useful such as in rules, where you might want to create a rule which colorizes one word only, and then restore back to the original color of your message:
