@@ -20,8 +20,8 @@ You can also view the required permission directly in the error message when you
 
 # Main Commands
 
-![Commands 1](https://i.imgur.com/qLdHToR.png)
-![Commands 2](https://i.imgur.com/vBqSQLz.png)
+![Commands 1](https://i.imgur.com/4kTk2jI.png)
+![Commands 2](https://i.imgur.com/8YEHTB1.png)
 
 To see more on how commands works and how it can be used, simply hover your mouse over it and additional information will follow. On Minecraft <1.7.10, these information are printed directly in the chat.
 
@@ -45,9 +45,6 @@ Send any command to be executed on BungeeCord or even on another server.
 
 ### /chc info
 Utility command to view player nicks, view saved player data, parse variables to test them or view if player is a newcomer. Newly connected players can have different rules such as longer antispam delays, see [Newcomer](Newcomer).
-
-### /chc inspect 
-Removed due to security risks, see https://github.com/kangarko/ChatControl-Red/issues/1118.
 
 ### /chc log
 Discover what happened in game such as player messages, commands, what books were written, what mails were sent, what private messages were exchanged and much more. With a powerful filtering such as "/chc log all by:kangarko in:1h".
@@ -76,9 +73,6 @@ Reloads the plugin and its configuration. Some things by their nature, such as l
 ### /chc rule
 Add, import, list, reload or toggle chat filters. A filter, called a rule, is a simple way to catch ANYTHING in your chat, commands, signs, items, books or even server packets and execute actions on it. Such as by typing "apple" player receives a warning. This is used against spam, swears, ads, also to stop bots, or even creating entire help systems, chat bots or new plugin commands (like Skript). See [Rules](Rules).
 
-### /chc script
-Execute a JavaScript script in game. You can use the "player" variable to get the Bukkit player instance. This makes getting NMS stuff easy without having to import the X_R1 packages such as you can type: "player.getHandle().ping" and we will return ping from the NMS class EntityPlayer!
-
 ### /chc tag
 Admin command for setting custom nick, prefix or suffix for players. BungeeCord is supported. You can also list offline players' nicks, prefixes and suffixes!
 
@@ -87,7 +81,7 @@ A quick tour on getting started with ChatControl, or migrating from a previous v
 
 # Channels Commands
 
-![Channels](https://i.imgur.com/4vQzQoj.png)
+![Channels](https://i.imgur.com/vMHBjrP.png)
 
 ### /ch join
 Join a player a chat channel in a certain mode, either to write or to read it. BungeeCord is supported.
