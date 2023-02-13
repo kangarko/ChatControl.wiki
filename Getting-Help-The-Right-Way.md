@@ -1,5 +1,12 @@
 If you have a question or a bug to report, this page guides you on how to get the quickest and most efficient response.
 
+
+# Where To Get Help
+
+1. **To get the official support given by developers**, [open a ticket on GitHub](https://github.com/kangarko/ChatControl-Red/issues).
+2. **To chat with our volunteers and community**, [join our Discord](https://mineacademy.org/discord).
+
+
 ## Reading Stack Traces
 
 > Stack traces are essential to allow you to see where exactly the problem lies. Make sure you always check your startup log and console for any errors when having issues. Paste the entire error log to [pastebin.com](pastebin.com).
