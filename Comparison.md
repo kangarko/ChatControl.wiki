@@ -1,5 +1,9 @@
 ChatControl Red differs itself from its previous generation in both features, performance and stability. During the five years since the plugin was available as premium, the entire core has been rewritten in Red to optimize performance and stability. It is written according to my latest knowledge and coding standards, based on thousands of customers questions, complaints and ideas.
 
+
+### ⚠️ If you're a ChatControl Pro customer, [click here](https://mineacademy.org/migrate) for a free upgrade. ⚠️
+
+
 Please see [Changelog](Changelog) for line-by-line summary of all the most important changes from ChatControl Pro.
 
 ## Feature Comparison
