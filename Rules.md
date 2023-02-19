@@ -5,7 +5,7 @@ Rules are used to match [advertisements](https://mineacademy.org) in messages, s
 ![filter](https://i.imgur.com/2GeqdSJ.gif)
 
 ### Important Packet Rules Information
-If you use ViaVersion, ProtocolSupport or any weird Spigot fork, packet rules may not function and there's unfortunately nothing we can do about it.
+If you use ViaVersion, ProtocolSupport or some niche Spigot fork, packet rules may not work and you'd need to disable the hook in settings.yml's Integration section.
 
 ***
 
