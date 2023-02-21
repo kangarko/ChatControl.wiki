@@ -16,7 +16,8 @@ One of the best parts about ChatControl is that, you can view the required permi
 You can read more about channel permissions here: https://github.com/kangarko/ChatControl-Red/wiki/Channels#auto-join.
 
 ### TIP: Color Permissions
-If you see the dumb of the permissions file below, please note that chatcontrol.color.{color} can also have the color replaced to decorations, not only colors and hex. So you can use:
+For legacy colors use ``chatcontrol.color.{color}``, for hex colors use ``chatcontrol.hexcolor.{color_name}``
+If you see the dumb of the permissions file below, please note that chatcontrol.color.{color} can also have the color replaced with decorations too, not just legacy colors. So you can use:
 
 * chatcontrol.color.bold
 * chatcontrol.color.obfuscated
