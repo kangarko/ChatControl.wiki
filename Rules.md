@@ -561,7 +561,9 @@ Commands that will be executed in the given order from the console, with server 
 #### `then bungeeconsole <server> <command1|command2>`
 Commands that will be sent to BungeeCord to be executed. Use | to define multiple commands, and use the `{player}` variable to get the player.
 
-The server variable can either be "bungee" (so we run the command on BungeeCord), or a name of another server where the command should be forwarded.
+**Make sure that you give yourself the "chatcontrol.command.forward" permission on BungeeCord also.**
+
+The server variable can either be "bungee" (so we run the command on BungeeCord), or a name of another server where the command should be forwarded. 
 
 #### `then log`
 Log a message to the console.
