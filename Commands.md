@@ -41,7 +41,7 @@ Set yourself a custom chat color and decoration. You can set this via command fo
 If you want to report a bug, run this command. It will compile all files into a single ZIP file that you can then upload to GitHub when creating an Issue. We remove your MySQL password and other sensitive data.
 
 ### /chc forward
-Send any command to be executed on BungeeCord or even on another server.
+Send any command to be executed on BungeeCord or even on another server. Make sure that you give yourself the "chatcontrol.command.forward" permission on BungeeCord also.
 
 ### /chc info
 Utility command to view player nicks, view saved player data, parse variables to test them or view if player is a newcomer. Newly connected players can have different rules such as longer antispam delays, see [Newcomer](Newcomer).
