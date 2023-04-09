@@ -124,7 +124,8 @@ The variables below can be used with the PlaceholderAPI plugin anywhere, or, rem
 | {chatcontrolred_prefix_tag} | Return player's prefix set with /tag, or "" if not set. | 
 | {chatcontrolred_suffix_tag} | Return player's suffix set with /tag, or "" if not set. |
 | {chatcontrolred_reply_target} | Returns "none" or the /reply player if any. |
-| {chatcontrolred_player_newcomer} | Returns "true" or "false" whether or not the player is newcomer. Newcomer limits are set in settings.yml |
+| {chatcontrolred_player_newcomer} | Returns "true" or "false" whether or not the player is newcomer. Newcomer limits are set in settings.yml. |
+| `{chatcontrolred_is_ignoring_<mode>}` | Returns "true" or "false" if the player is ignoring the given mode via /toggle command. Modes available: `mail`, `announcement`, `me`, `pm`, `chat`, `soundnotify`.  |
 | `{chatcontrolred_data_<key>}` | Returns a custom variable. This is set in rules with data-related operators, see [Rules](Rules). See rules/chat.rs for example (search for @bot name demo rule). |
 
 ## The [#flpc-i] and [#flpc-1] variables
