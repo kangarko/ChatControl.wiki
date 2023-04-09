@@ -212,11 +212,18 @@ strip accents true
 strip accents false
 ````
 
+#### `begins`
+A date on which we stop executing this rule. This is a great addition to pre-create holiday or season special join, leave, death and timed messages!
+
+````
+begins 24 Dec 2023, 00:00
+````
+
 #### `expires`
 A date after which we stop executing this rule.
 
 ````
-expires 30 Dec 2021, 15:00
+expires 31 Dec 2023, 23:59
 ````
 
 #### `delay`
