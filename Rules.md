@@ -213,7 +213,7 @@ strip accents false
 ````
 
 #### `begins`
-A date on which we stop executing this rule. This is a great addition to pre-create holiday or season special join, leave, death and timed messages!
+A date on which we start executing this rule. This is a great addition to pre-create holiday or season special events!
 
 ````
 begins 24 Dec 2023, 00:00
