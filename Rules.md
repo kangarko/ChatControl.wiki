@@ -213,7 +213,7 @@ strip accents false
 ````
 
 #### `begins`
-A date on which we start executing this rule. This is a great addition to pre-create rules for the holiday or season special events!
+A date on which we start executing this rule. This is a great addition to pre-create rules for the holiday or special events!
 
 ````
 begins 24 Dec 2023, 00:00
