@@ -212,18 +212,30 @@ strip accents true
 strip accents false
 ````
 
-#### `begins`
-A date on which we start executing this rule. This is a great addition to pre-create rules for the holiday or special events!
+#### `begins` and `expires`
+Expires means the date on which we start executing this rule. Begins means the date after which we stop executing this rule.
+This is a great addition to pre-create rules for the holiday or special events!
+
+Examples:
 
 ````
 begins 24 Dec 2023, 00:00
 ````
 
-#### `expires`
-A date after which we stop executing this rule.
-
 ````
 expires 31 Dec 2023, 23:59
+````
+
+Or you can even use variables to replace with the current timestamp:
+
+````
+# This will broadcast from 24 Dec to 31 Dec each year.
+begins 24 Dec {year}, 00:00
+expires 31 Dec {year}, 23:56
+
+# This will broadcast between 0 and 30th minute of each hour
+begins {day} {month} {year}, {hour}:00
+expires {day} {month} {year}, {hour}:30
 ````
 
 #### `delay`
