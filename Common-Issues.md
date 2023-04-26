@@ -84,6 +84,10 @@ Please also make sure to surround the message that contains these characters wit
 ### The `<center>` prefix doesn't exactly centers chat when colors/Russian/Greek etc. special characters are used!
 Unfortunately this is the case of the free library extension we are using, anyone is encouraged to make a pull request to fix that: https://github.com/kangarko/Foundation/blob/master/src/main/java/org/mineacademy/fo/ChatUtil.java
 
+### I can't see join/quit messages, even though they were properly enabled and I don't ignore them!
+If you don't have any server resourcepack, make sure `Delay_Until_Resource_Pack_Loaded` is set to `false, otherwise the plugin will try to listen for the PlayerResourcePackStatusEvent event to fire before sending these messages.
+**Spoiler Alert: it will never fire without a server resourcepack or without a plugin that handles resourcepacks, such as ItemsAdder or Force Resourcepacks.**
+
 ### Magic color permission does not prevent players from typing and applying &k!
 The magic &k color has "obfuscated" permission name, give a negative "chatcontrol.color.obfuscated" permission instead.
 
