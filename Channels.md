@@ -221,6 +221,11 @@ This supports [Groups](Groups) so VIP players or staff can type faster. Discord 
 #### "Bungee"
 A true/false value goes here. Shall we send channel data over BungeeCord? This will then broadcast the message on all servers having a channel with the same name. If this is not set, uses the global setting from Integration section of settings.yml
 
+#### "Sound"
+Plays a sound to all channel participants except the sender.
+Format: sound_name, volume (float, from 0.0F to 1.0F), pitch (float, from 0.0F to 1.0F)
+For all available sounds, see https://mineacademy.org/sounds
+
 #### "Discord_Channel_Id"
 The ID of your [Discord](Discord) channel you want this channel to be linked with.
 
