@@ -307,6 +307,9 @@ public final class Permissions {
 
 		@Permission("Do not receive warning points and bypass their actions.")
 		public static final String WARNING_POINTS = "chatcontrol.bypass.warnpoints";
+
+		@Permission("Bypass the antispam parrot check.")
+		public static final String PARROT = "chatcontrol.bypass.parrot";
 	}
 
 	@PermissionGroup("Permissions for chat channels.")
@@ -365,4 +368,5 @@ public final class Permissions {
 	public static final String SOUND_NOTIFY = "chatcontrol.soundnotify";
 
 }
+
 ````
