@@ -1,4 +1,4 @@
-Most features such as channels, nicks, warning points etc. are supported on BungeeCord. That means you can tab-complete player names from the entire network, and manipulate with these player datas with ease.
+Most features such as channels, private messages, nicks, warning points etc. are supported on BungeeCord. That means you can tab-complete player names from the entire network, and manipulate with these player datas with ease.
 
 You can even list BungeeCord players using /list command we have.
 
