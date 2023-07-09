@@ -39,4 +39,4 @@ When testing a rule on regex101.com make sure you toggle "insensitive" and "unic
 
 ## Spark Profiler
 
-If you're still experiencing performance degradation, please install the [spart profiler](https://github.com/lucko/spark) and open a new issue ticket with a full report from a running production server (ensure to keep profiling for a significant enough time such as 30 minutes or even 2 hours on smaller servers).
+If you're still experiencing performance degradation, please install the [spark profiler](https://github.com/lucko/spark) and open a new issue ticket with a full report from a running production server (ensure to keep profiling for a significant enough time such as 30 minutes or even 2 hours on smaller servers).
