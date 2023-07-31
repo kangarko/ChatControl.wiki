@@ -278,8 +278,8 @@ public final class Permissions {
 		@Permission("Bypass the vanilla antispam kick when typing rapidly.")
 		public static final String SPAM_KICK = "chatcontrol.bypass.spamkick";
 
-		@Permission("Prevent player actions from being spied upon.")
-		public static final String SPY = "chatcontrol.bypass.spy";
+		@Permission("Prevent player actions from being spied upon. The {type} can be chat, command, private_message, mail, sígn, book or anvil.")
+		public static final String SPY_TYPE = "chatcontrol.bypass.spy.{type}";
 
 		@Permission("Prevent antibot sign duplication check.")
 		public static final String SIGN_DUPLICATION = "chatcontrol.bypass.signduplication";
