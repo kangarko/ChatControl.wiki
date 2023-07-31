@@ -278,9 +278,6 @@ public final class Permissions {
 		@Permission("Bypass the vanilla antispam kick when typing rapidly.")
 		public static final String SPAM_KICK = "chatcontrol.bypass.spamkick";
 
-		@Permission("Prevent player actions from being spied upon. The {type} can be chat, command, private_message, mail, sígn, book or anvil.")
-		public static final String SPY_TYPE = "chatcontrol.bypass.spy.{type}";
-
 		@Permission("Prevent antibot sign duplication check.")
 		public static final String SIGN_DUPLICATION = "chatcontrol.bypass.signduplication";
 
@@ -310,6 +307,9 @@ public final class Permissions {
 
 		@Permission("Bypass the antispam parrot check.")
 		public static final String PARROT = "chatcontrol.bypass.parrot";
+
+		@Permission("Prevent player actions from being spied upon. The {type} can be chat, command, private_message, mail, sígn, book or anvil.")
+		public static final String SPY_V2 = "chatcontrol.bypass.spy.{type}";
 	}
 
 	@PermissionGroup("Permissions for chat channels.")
@@ -347,6 +347,9 @@ public final class Permissions {
 	@PermissionGroup("Spying related permissions.")
 	public static final class Spy {
 
+		@Permission("Prevent player actions from being spied upon. The {type} can be chat, command, private_message, mail, sígn, book or anvil.")
+		public static final String TYPE = "chatcontrol.spy.{type}";
+
 		@Permission("Automatically start spying everything on join.")
 		public static final String AUTO_ENABLE = "chatcontrol.spy.autoenable";
 	}
@@ -368,5 +371,6 @@ public final class Permissions {
 	public static final String SOUND_NOTIFY = "chatcontrol.soundnotify";
 
 }
+
 
 ````
