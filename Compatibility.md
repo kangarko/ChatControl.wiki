@@ -4,8 +4,8 @@ ChatControl is developed with stability and performance in mind. It has been opt
 
 **Required plugins:**
 
-* **[Vault](https://www.spigotmc.org/resources/vault.34315/)** we use this a lot for prefixes, groups and suffixes in chat formatter, and taking money with "then fine" operator in rules.
-* Any permissions plugin otherwise chat formatting won't work. 
+* **[Vault](https://www.spigotmc.org/resources/vault.34315/)** we use this for player prefix, group and suffix, LuckPerms integration, and taking money with "then fine" operator in rules.
+* Any permissions plugin, otherwise chat formatting won't work. 
 
 **Recommended plugins:**
 * **[AntiPopup](https://www.spigotmc.org/resources/103782/)** prevents chat reporting "feature" added in 1.19 to collect private data such private messages and send them to Microsoft to punish you for thought crimes for different views than those forced upon by the global narrative.
@@ -13,6 +13,9 @@ ChatControl is developed with stability and performance in mind. It has been opt
 **Supported plugins:**
 
 * See [this](Hooks) page please.
+
+## Folia
+We support Folia. However, due to it being in an early development stage, some ChatControl features might not work.
 
 ## BungeeCord
 
@@ -39,6 +42,7 @@ For specific Minecraft versions please see below.
 | Server Distribution | Compatibility |
 |:-:|---|
 | Paper | Supported, tested, recommended. |
+| Folia | Beta support. Core ChatControl features work. |
 | Spigot | Supported, tested. |
 | Craftbukkit | Missing libraries, unsupported. |
 | Thermos/Cauldron 1.7.10 | Partial support without guaranties. |
