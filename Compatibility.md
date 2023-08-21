@@ -15,7 +15,7 @@ ChatControl is developed with stability and performance in mind. It has been opt
 * See [this](Hooks) page please.
 
 ## Folia
-We support Folia. However, due to it being in an early development stage, some ChatControl features might not work.
+We support Folia. Please install ProtocolLib alongside ChatControl. Note that, due to it being in an early development stage, some ChatControl features might not work.
 
 ## BungeeCord
 
