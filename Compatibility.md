@@ -44,7 +44,7 @@ For specific Minecraft versions please see below.
 | Paper | Supported, tested, recommended. |
 | Folia | Beta support. Core ChatControl features work. |
 | Spigot | Supported, tested. |
-| Craftbukkit | Missing libraries, unsupported. |
+| Craftbukkit | Supported for Minecraft <1.16. For newer versions, use Spigot or Paper. |
 | Thermos/Cauldron 1.7.10 | Partial support without guaranties. |
 | Other derivatives | (on a compatible Minecraft version). ChatControl accesses minimum server's internals and has several safety mechanisms to prevent data loss. It should work, but we recommend you watch your server logs thoroughly for a few days, just to make ensure no issues are raised.|
 
