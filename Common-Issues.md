@@ -34,6 +34,9 @@ Nope, Spigot and we send all messages as "system chat" so they cannot be reporte
 
 The "This message is not secure" is Microsoft's way of misinformation to get as many people as possible to enable their anti-feature and you can ignore it safely. There's no way a message can be edited (unless by our rules) if it is sent out through ChatControl Red.
 
+### Essentials / CMI nicks won't work
+Set Tag.Backward_Compatible to true in settings.yml.
+
 ### /chc color is not applied to chat
 You must use {chat_color} and {chat_decoration} in your formats to apply chat colours to chat messages, for example:
 ```yml
