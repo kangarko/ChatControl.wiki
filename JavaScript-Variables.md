@@ -29,6 +29,17 @@ There is an extensive guide on how to code Javascript for Java on these location
 * [Unofficial Nashorn Tutorial](http://winterbe.com/posts/2014/04/05/java8-nashorn-tutorial/)
 * [Official Nashorn Tutorial](http://www.oracle.com/technetwork/articles/java/jf14-nashorn-2126515.html)
 
+## Preventing Abuse
+
+You can prevent players abusing variables, i.e. typing [item] too many times and bypassing anti-spam by placing a rule for each variable to rules/chat.rs. Here is an example to limit [item] once per chat message:
+
+````
+match (\[item\])\s*(?:\1\s*)+
+then warn &cCannot use the item variable more then once per message.
+then deny
+````
+
+
 ## Setting Up And An Example
 
 Each variable residues in its own file in the variables/ folder. Before we create our own one, let's have a look at one of the default variables [item] that shows the item the player is hovering in his hands.
