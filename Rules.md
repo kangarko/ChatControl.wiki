@@ -5,7 +5,7 @@ Rules are used to match [advertisements](https://mineacademy.org) in messages, s
 ![filter](https://i.imgur.com/2GeqdSJ.gif)
 
 ### Important Packet Rules Information
-If you use ViaVersion, ProtocolSupport or some niche Spigot fork, packet rules may not work and you'd need to disable the hook in settings.yml's Integration section.
+If you use ViaVersion, ProtocolSupport or some weird Spigot fork, packet rules may not work and you'd need to disable the hook in settings.yml's Integration section.
 
 ***
 
@@ -118,6 +118,31 @@ Below you will find a rule that denies all special, unicode characters. Those ar
 match [^\u0000-\u007F]+
 then warn Unicode is prohibited
 then deny
+```
+
+## Matching chat and using PlaceholderAPI
+Here is an example of how to use with PlaceholderAPI to prevent vanished players from accidentally chatting in a given chat channel (here: standard). It should be fairly self-explanatory.
+
+```
+match ^.*
+
+#
+# Place your variable from PlaceholderAPI inside the {}. It must return true/false/yes/no. 
+# If it does not, you can simply turn this into a javascript condition like
+# require script "{some_variable} == 'blue'" 
+#
+require script {essentials_vanished}
+#
+# Require the channel standard in any mode
+#
+require channel standard
+#
+# Send warning messages, block the chat message and don't log the rule in the console.
+#
+then warn {prefix_error}&7You are vanished!
+then warn {prefix_error}&7Your message must start with &6/&7 to talk in chat.
+then deny
+dont verbose
 ```
 
 ## Regular expression group captures
