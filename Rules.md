@@ -123,6 +123,8 @@ then deny
 ## Matching chat and using PlaceholderAPI
 Here is an example of how to use with PlaceholderAPI to prevent vanished players from accidentally chatting in a given chat channel (here: standard). It should be fairly self-explanatory.
 
+Place this into rules/chat.rs:
+
 ```
 #
 # Match any chat message using regex.
