@@ -176,6 +176,35 @@ Then if someone were to say this in chat `This part is normal !this part is high
 
 Meaning any part of a users text which is surrounded by ! as shown here !this part is highlighted! will have the color changed. Thanks to @TheIntolerant for the tip!
 
+## Forcing chat message to start with . for vanished players
+
+The following is a great example of two rules working together to force Essentials vanished players to start their messages in local channel with "." in order to chat, preventing accidentally revealing that they are online.
+
+Make sure that PlaceholderAPI is installed with its Essentials expansion pack.
+
+````
+match ^\.(.*)
+dont verbose
+require script {essentials_vanished}
+require channel local
+# Use group matcher to remove the . from the message
+# This rewrites the entire chat message to its content
+# Read about group captures in the section above this one
+then rewrite $1
+# Stop processing the rule below which would prevent this message
+# Improvement tip: You can make the rule below ignore messages starting
+# with . and then this is not necessary
+then abort
+
+match ^.*
+dont verbose
+require script {essentials_vanished}
+require channel local
+then warn &7You are vanished!
+then warn &7Your message must start with &6&l.&7 to talk in chat.
+then deny
+````
+
 ## Operators
 
 Each rule consists of different things, we call them operators. We invented a custom language to write these because there simply was no other way and yaml was ineffective.
