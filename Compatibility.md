@@ -1,5 +1,9 @@
 ChatControl is developed with stability and performance in mind. It has been optimized since 2013 to run as efficiently and flawlessly as possible. Compatibility has always been a challenge, but we aim to support as many systems as it is feasible for us at the time.
 
+## Incompatibilites
+
+* Any plugin canceling chat event and sending custom formatted messages (i.e. InteractiveChat) - either disable that feature in that plugin or in ours, you can't use both for chat formatting. Not our fault, Bukkit does not let us send interactive components in its outdated chat event so anyone willing has to cancel the event and manually send clickable/hoverable msgs to all players.
+
 ## Plugin Dependencies
 
 **Required plugins:**
