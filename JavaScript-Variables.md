@@ -57,6 +57,9 @@ The second mandatory setting is "**Key**", that simply means what message you ne
 
 The third and final mandatory key is "**Value**", that is simply a JavaScript code that will return the value such as "Hello World" and replace our "[item]".
 
+## Testing Variables
+Use "/chc info script" command in-game to test your javascript variables. It will parse them for you and tell you if they return properly (i.e. if they return a valid boolean, etc.).
+
 ## Multiline Variables
 
 To put a text on multiple lines, simply prefix it with |- and then type on multiple lines after that. Example:
