@@ -345,7 +345,14 @@ then points ads 50
 Commands that will be executed in the given order for each receiver, with his permissions. Use | to define multiple commands, and use the `{player}` variable to get the player.
 
 #### `then console <command1|command2>`
-Commands that will be executed in the given order from the console, with server privileges. Use | to define multiple commands, and use the `{player}` variable to get the player.
+(see notice below) Commands that will be executed in the given order from the console, with server privileges. Use | to define multiple commands, and use the `{player}` variable to get the player.
+
+In timed messages, this will only execute once for the first receiving player. See "then foreach console".
+
+#### `then foreach console <command1|command2>`
+Only for timed messages: This will run the console commands for each player who receives the broadcast message. 
+
+Example: `then foreach console eco give {player} 1`
 
 #### `then bungeeconsole <server> <command1|command2>`
 Commands that will be sent to BungeeCord to be executed. Use | to define multiple commands, and use the `{player}` variable to get the player.
