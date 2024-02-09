@@ -62,6 +62,27 @@ Previously, in ChatControl Pro, you could turn channels off and only have one ch
 
 [![Video tutorial](https://i.imgur.com/MtMpN15.png)](https://www.youtube.com/watch?v=EKziLXSjwhY "Click to Watch!")
 
+### Use special character like ! to send message to global/range
+Install the following rules to your rules/chat.rs to let a player prepend his message with a specific letter for it to be forwarded to another channel.
+
+````
+# Forward any message starting with ! to bungee channel
+match ^(\!)(.+)
+then command ch send bungee $2
+strip colors false
+strip accents false
+dont verbose
+then deny
+
+# Forward any message starting with . to admin channel
+match ^(\.)(.+)
+then command ch send admin $2
+strip colors false
+strip accents false
+dont verbose
+then deny
+````
+
 ### Creating Channel Toggle
 If you'd like to let players toggle between a channel, for example by doing "/admin toggle" they will join/leave the admin channel, you can simply achieve this using our [Rules](Rules) system and the ignore/require channel operators. Here are the two rules from rules/commands.rs file.
 
