@@ -48,6 +48,7 @@ Sometimes we provide more variables than the ones above, such as {message} when 
 | Variable Name | Description |
 |---|---|
 | {player} or {player_name} | Dude's name. |
+| {sender} | The name of the message sender you can use in Receiver_Condition variables in your formats (If you use {player} in that keys it will return the message receiver's name and not the sender's). |
 | {tab_name} | Player's list name. |
 | {display_name} | Player's display name. |
 | {nick} or {player_nick} | Player's nick, or name if no nick. |
@@ -140,7 +141,7 @@ then replace [#flpc-i]&chouse[#flpc-1]
 
 In this rule we find the word "house" in chat and replace it with &chouse to make it red. If the chat message was in green, we catch the old color automatically using [#flpc-i] and set it back into [#flpc-1] so that you don't end up having all words after "house" being red, but they get restored to being green automatically.
 
-## The Plus Letter And Trailing Space Removal
+## The '+' Plus Letter And Trailing Space Removal
 
 Everyone knows how frustrating is to end up with trailing spaces if you want to show a factions prefix but a player doesn't have any faction `[VIP] ⠀kangarko: Hi!`.
 
