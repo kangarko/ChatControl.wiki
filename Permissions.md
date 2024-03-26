@@ -78,19 +78,6 @@ Info: Hide the switch message when the player goes from one server to another.
 Here is our full class responsible for permissions. You can view these exact permissions in the game too with the /chc perms command:
 
 ````java
-package org.mineacademy.chatcontrol.model;
-
-import org.mineacademy.fo.command.annotation.Permission;
-import org.mineacademy.fo.command.annotation.PermissionGroup;
-
-/**
- * Holds all permissions we can use in the plugin that
- * are also dynamically loaded in the /chc perms command.
- *
- * IF YOU ARE reading this class and have no coding knowledge, you need
- * to give permissions after the public static final String XX = ""
- * such as chatcontrol.command.book is the right permission etc.
- */
 public final class Permissions {
 
 	@PermissionGroup("Execute main plugin command.")
@@ -254,8 +241,11 @@ public final class Permissions {
 		@Permission("Prevents your screen from getting wiped when chat is cleared.")
 		public static final String CLEAR = "chatcontrol.bypass.clear";
 
-		@Permission("Bypass time limit for messages and commands.")
-		public static final String DELAY = "chatcontrol.bypass.delay";
+		@Permission("Bypass time limit for messages.")
+		public static final String DELAY_CHAT = "chatcontrol.bypass.delay.chat";
+
+		@Permission("Bypass time limit for commands.")
+		public static final String DELAY_COMMAND = "chatcontrol.bypass.delay.command";
 
 		@Permission("Do not apply capitalize first/insert dot grammar adjustments.")
 		public static final String GRAMMAR = "chatcontrol.bypass.grammar";
@@ -264,10 +254,10 @@ public final class Permissions {
 		public static final String LOG = "chatcontrol.bypass.log";
 
 		@Permission("Prevent antibot login delay from applying.")
-		public static final String LOGIN_DELAY = "chatcontrol.bypass.logindelay";
+		public static final String LOGIN_DELAY = "chatcontrol.bypass.login.delay";
 
 		@Permission("Allow player joining if he has a disallowed nickname.")
-		public static final String LOGIN_USERNAMES = "chatcontrol.bypass.loginusernames";
+		public static final String LOGIN_USERNAMES = "chatcontrol.bypass.login.usernames";
 
 		@Permission("Prevent antibot chat/command until move check.")
 		public static final String MOVE = "chatcontrol.bypass.move";
@@ -296,8 +286,11 @@ public final class Permissions {
 		@Permission("See vanished players, send messages and private messages to players who ignore you, or have PMs disabled.")
 		public static final String REACH = "chatcontrol.bypass.reach";
 
-		@Permission("Bypass similarity antispam check.")
-		public static final String SIMILARITY = "chatcontrol.bypass.similarity";
+		@Permission("Bypass similarity antispam check for messages.")
+		public static final String SIMILARITY_CHAT = "chatcontrol.bypass.similarity.chat";
+
+		@Permission("Bypass similarity antispam check for commands.")
+		public static final String SIMILARITY_COMMAND = "chatcontrol.bypass.similarity.command";
 
 		@Permission("Bypass tab-complete filtering.")
 		public static final String TAB_COMPLETE = "chatcontrol.bypass.tabcomplete";
@@ -371,6 +364,4 @@ public final class Permissions {
 	public static final String SOUND_NOTIFY = "chatcontrol.soundnotify";
 
 }
-
-
 ````
