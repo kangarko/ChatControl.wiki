@@ -385,6 +385,14 @@ Example:
 then abort
 ````
 
+#### `random`
+(Only applicable if you have multiple messages in "messages") Randomly picks one message from your messages list. See this example: https://i.imgur.com/iO5O6fD.png (you don't have to use json)
+
+Example:
+````
+random
+````
+
 #### `bungee`
 Makes this messages broadcast over BungeeCord network. See this example: https://i.imgur.com/vUVNjws.png
 
