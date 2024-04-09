@@ -641,7 +641,7 @@ Commands that will be sent to BungeeCord to be executed. Use | to define multipl
 
 **Make sure that you give yourself the "chatcontrol.command.forward" permission on BungeeCord also.**
 
-The server variable can either be "bungee" (so we run the command on BungeeCord), or a name of another server where the command should be forwarded. 
+The server variable can either be "bungee" (so we run the command on BungeeCord), "velocity" for Velocity, or a name of another server where the command should be forwarded. 
 
 #### `then log`
 Log a message to the console.
