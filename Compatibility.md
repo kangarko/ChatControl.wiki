@@ -34,9 +34,6 @@ Install this on your Velocity server if you want to enable BungeeCord/Velocity f
 
 **Velocity requires MySQL database**. If you use BungeeCord/Velocity features, you need to have a MySQL database where we synchronize your network's data.
 
-**IMPORTANT NOTE REGARDING SUPPORT:**
-Please note VelocityControl is maintained by a third-party developer in his spare time. I, Matej, actively develop ChatControl Red and BungeeControl Red only.
-
 ## Minecraft Server
 
 There are many variants of Bukkit which all do slightly different things that sometimes may be unexpected. Please view the list below to see if your version is compatible.
@@ -45,12 +42,11 @@ For specific Minecraft versions please see below.
 
 | Server Distribution | Compatibility |
 |:-:|---|
-| Paper | Supported, tested, recommended. |
-| Folia | Beta support. Core ChatControl features work. |
-| Spigot | Supported, tested. |
-| Craftbukkit | Supported for Minecraft <1.16. For newer versions, use Spigot or Paper. |
-| Thermos/Cauldron 1.7.10 | Partial support without guaranties. |
-| Other derivatives | (on a compatible Minecraft version). ChatControl accesses minimum server's internals and has several safety mechanisms to prevent data loss. It should work, but we recommend you watch your server logs thoroughly for a few days, just to make ensure no issues are raised.|
+| Paper | Officially tested and supported. |
+| Folia | Beta support for core features only. |
+| Spigot, Purpur, UniverseSpigot, PandaSpigot, JesusSpigot, and others | Untested. ChatControl accesses minimum server's internals and has several safety mechanisms to prevent data loss. It should work, but we recommend you watch your server logs thoroughly for errors for 1-2 days. **When having issues, always test on Paper first before opening a ticket to save our time. We don't have the capacity to test our software on dozens of niche forks.** |
+| Craftbukkit | Supported for Minecraft <1.16. For newer versions, use Paper. |
+| Thermos/Cauldron 1.7.10 | Partial support for core faetures. |
 
 ## Java Version
 **Java 8 or greater.**
@@ -59,7 +55,7 @@ For specific Minecraft versions please see below.
 If you decide to use MySQL or MariaDB - Your database need to support the "utf8mb4" charset (use utf8mb4_unicode_520_ci) otherwise it can not work with non-English letters such as emoji.
 
 ## Minecraft Version
-You can run ChatControl Pro on the following Minecraft versions below. Please note that the `x` stands for any sub-version, for example, 1.20 or 1.20.2.
+You can run ChatControl Pro on the following Minecraft versions below. Please note that the `x` stands for any sub-version, for example, 1.20 or 1.20.5.
 
 > Many issues are often caused not by Minecraft version, but by incompatible ProtocolLib or other plugins we hook into. Make sure all dependencies are running correctly and are up-to-date.
 
