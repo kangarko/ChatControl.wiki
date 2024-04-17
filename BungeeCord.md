@@ -7,14 +7,14 @@ Requirements:
 * MySQL database.
 * BungeeCord, Waterfall or Velocity.
 
-## 1. Installing BungeeControl or VelocityControl.
+## 1. Install BungeeControl or VelocityControl.
 
 Install these addons to your BungeeCord/Velocity network to synchronize cross-server communication.
 
 * Get BungeeControl Red from [this link](https://www.builtbybit.com/resources/24248/).
 * Get VelocityControl from [this link](https://builtbybit.com/resources/43226/).
 
-## 2. Enabling MySQL And Network
+## 2. Enable MySQL And Network
 
 We now require a database connection to synchronize data between your network effectively.
 
@@ -22,7 +22,7 @@ We now require a database connection to synchronize data between your network ef
 2. Enable network in bungee.yml inside plugins/ChatControlRed folder.
 3. Change "Server_Name" in bungee.yml to be unique for each server (see below).
 
-## 3. Linking Your Server Name
+## 3. Link Your Server Name
 
 Ensure that your server name on BungeeCord/Velocity equals to the Server_Name key from above so that we can properly link your server.
 
