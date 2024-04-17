@@ -4,7 +4,6 @@ That means you can tab-complete player names from the entire network, and manipu
 
 Requirements:
 
-* Spigot 1.7.10 or greater.
 * MySQL database.
 * BungeeCord, Waterfall or Velocity.
 
