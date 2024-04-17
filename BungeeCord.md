@@ -7,7 +7,7 @@ Requirements:
 * MySQL database.
 * BungeeCord, Waterfall or Velocity.
 
-## 1. Install BungeeControl or VelocityControl.
+## 1. Install BungeeControl or VelocityControl
 
 Install these addons to your BungeeCord/Velocity network to synchronize cross-server communication.
 
