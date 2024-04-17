@@ -23,16 +23,16 @@ We support Folia. Please install ProtocolLib alongside ChatControl. Note that, d
 
 ## BungeeCord
 
-**Support for BungeeCord requires the [BungeeControl Red](https://www.mc-market.org/resources/24248/)** plugin. Download and install it on your BungeeCord server if you want to enable BungeeCord features.
+**Support for BungeeCord requires the [BungeeControl Red](https://www.mc-market.org/resources/24248/)** plugin. Download and install it on your 
 
-
-**BungeeCord requires MySQL database**. If you use BungeeCord features, you need to have a MySQL database where we synchronize your network's data.
+Install BungeeControl Red on your BungeeCord server and keep ChatControl on your Spigot/Paper servers.
+**BungeeControl Red requires MySQL database**. If you use network features, you need to have a MySQL database where we synchronize your network's data.
 
 ## Velocity
-**Support for Velocity requires the VelocityControl plugin, [Download Here](https://github.com/kangarko/VelocityControl/releases)**. 
-Install this on your Velocity server if you want to enable BungeeCord/Velocity features.
+**Support for Velocity requires the VelocityControl plugin, [Download Here](https://builtbybit.com/resources/43226)**. 
 
-**Velocity requires MySQL database**. If you use BungeeCord/Velocity features, you need to have a MySQL database where we synchronize your network's data.
+Install VelocityControl on your Velocity server and keep ChatControl on your Spigot/Paper servers.
+**Velocity requires MySQL database**. If you use network features, you need to have a MySQL database where we synchronize your network's data.
 
 ## Minecraft Server
 
