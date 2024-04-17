@@ -23,7 +23,7 @@ We support Folia. Please install ProtocolLib alongside ChatControl. Note that, d
 
 ## BungeeCord
 
-**Support for BungeeCord requires the [BungeeControl Red](https://www.mc-market.org/resources/24248/)** plugin. Download and install it on your 
+**Support for BungeeCord requires the [BungeeControl Red](https://www.mc-market.org/resources/24248/)** plugin. 
 
 Install BungeeControl Red on your BungeeCord server and keep ChatControl on your Spigot/Paper servers.
 **BungeeControl Red requires MySQL database**. If you use network features, you need to have a MySQL database where we synchronize your network's data.
