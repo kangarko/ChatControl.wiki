@@ -18,9 +18,9 @@ Install these addons to your BungeeCord/Velocity network to synchronize cross-se
 
 We now require a database connection to synchronize data between your network effectively.
 
-1. Enable database in mysql.yml inside plugins/ChatControlRed folder.
-2. Enable network in bungee.yml inside plugins/ChatControlRed folder.
-3. Change "Server_Name" in bungee.yml to be unique for each server (see below).
+1. Enable database in **mysql.yml** inside plugins/ChatControlRed folder.
+2. Enable network in **bungee.yml** inside plugins/ChatControlRed folder.
+3. Change "**Server_Name**" in **bungee.yml** to be unique for each server (see below).
 
 ## 3. Link Your Server Name
 
