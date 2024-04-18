@@ -55,9 +55,9 @@ You can use the `then discord` operator in [Rules](Rules), such as `then discord
 ## Permissions
 Ensure to give your bot the ability (permission) to delete/manage messages.
 
-## BungeeCord
+## BungeeCord/Velocity
 
-If you have BungeeCord enabled, and your channel has Discord on, we will send it both to BungeeCord and to Discord. If the other server has DiscordSRV installed, it will not send it to Discord to avoid duplication.
+If you have BungeeCord/Velocity [enabled and installed](BungeeCord), and your channel has Discord on, we will send it both to BungeeCord and to Discord. If the other server has DiscordSRV installed, it will not send it to Discord to avoid duplication.
 
 If however, you send a message from a server on your network which lacks DiscordSRV but the channel has Discord enabled, it will try to find another network server which has **Integration.Discord.Forward_From_Bungee** on true in settings.yml and DiscordSRV installed and try forwarding the message to Discord through that server.
 
