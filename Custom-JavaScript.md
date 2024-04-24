@@ -1,4 +1,4 @@
-ChatControl does not natively support (running arbitrary JavaScript code)[https://winterbe.com/posts/2014/04/05/java8-nashorn-tutorial/] but you can hack that feature in using the following tutorial.
+ChatControl does not natively support [running arbitrary JavaScript code](https://winterbe.com/posts/2014/04/05/java8-nashorn-tutorial) but you can hack that feature in using the following tutorial.
 
 ## 1. Create a rule
 
