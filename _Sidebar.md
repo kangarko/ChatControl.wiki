@@ -24,6 +24,7 @@
 * [Messages](Messages)
 * [Variables](Variables)
 * [JavaScript Variables](JavaScript-Variables)
+* [Running JavaScript Code](Custom-JavaScript)
 * [Logs](Logs)
 * [Spying](Spy)
 * [Books](Books)
