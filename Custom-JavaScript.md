@@ -2,7 +2,7 @@ ChatControl does not natively support [running arbitrary JavaScript code](https:
 
 ## 1. Create a rule
 
-The following rule goes into rules/chat.rs. Same principles apply for any other rule type.
+The following rule goes into rules/chat.rs. If you want to run JavaScript in a command, make a rule in rules/command.rs. Same applies for other rule types.
 
 For example, we want our code to be executed whenever the chat message contains "run my secret script". If you want the code to be run always, use "match .*"
 
