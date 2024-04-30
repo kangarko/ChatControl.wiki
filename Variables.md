@@ -90,7 +90,8 @@ Sometimes we provide more variables than the ones above, such as {message} when 
 | {chat_line} | A simple chat line. |
 | {chat_line_smooth} | A smooth chat line. |
 | {server_name} | The "server-name" key from server.properties, or if you use PlaceholderAPI with the server extension, from its file. |
-| {nms_version} | (Advanced) The NMS package number such as 1_16R1 |
+| {server_version} | The full server version such as 1.21.2 |
+| {nms_version} | (Advanced) The NMS package number such as 1_20_R3 (Empty for 1.20.5+ on Paper.) |
 | {label} | Return our main command label. |
 | {plugin_prefix} | Return the Prefix key from your settings.yml |
 | {info_prefix} or {prefix_info} | Return the info prefix from your localization. |
