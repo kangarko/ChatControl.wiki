@@ -1,7 +1,7 @@
 Here is a collection of useful web resources that will make it easier for you to maintain both your server and your copy of this plugin.
 
 ## Minecraft
-* [Paper](https://papermc.io). Paper is a Minecraft server based on Spigot, that aims to provide high grade of performance and versatility. Developers are a bit salty, but my personal experience has been extremely satisfying, that is why I am recommending you to check it out.
+* [Paper](https://papermc.io). Paper is a Minecraft server based on Spigot, that aims to provide high grade of performance and versatility.
 * [Color Codes](http://minecraft.gamepedia.com/Formatting_codes). A list of all available color codes that you may use within this plugin.
 * [JSON Generator](http://minecraftjson.com). Very handy JSON generator for your chat that will produce interactive chat messages, for example with elements displaying on clicking or hovering on the message.
 
