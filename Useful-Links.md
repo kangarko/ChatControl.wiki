@@ -14,6 +14,6 @@ Here is a collection of useful web resources that will make it easier for you to
 * [YAML Parser](http://yaml-online-parser.appspot.com/). If you are having trouble writing .yml files, this service will check your syntax and displays exactly where the error lies.
 * [pastebin.com](http://pastebin.com). This is the best place to upload your errors and stack traces to. Code high-lightning is fully supported.
 
-## Specials
+## Trainings
 
 * [Project Orion](https://mineacademy.org/project-orion). This is my course on coding your own Minecraft plugins fast. Over 3,000 students have joined and tested Project Orion so far, and it's currently pronounced as the #1 platform to learn Minecraft plugins.
