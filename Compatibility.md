@@ -1,4 +1,4 @@
-ChatControl has been optimized since 2013 to run as efficiently and flawlessly as possible. Compatibility has always been a challenge for plugin developers, but we aim to support as many systems as it is feasible for us at the time.
+ChatControl has been optimized since 2013 to run as efficiently and flawlessly as possible. ChatControl aims to support a vast range of Minecraft versions including legacy versions. 
 
 ## Incompatibilities
 
