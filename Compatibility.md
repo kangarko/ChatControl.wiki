@@ -1,4 +1,4 @@
-ChatControl is developed with stability and performance in mind. It has been optimized since 2013 to run as efficiently and flawlessly as possible. Compatibility has always been a challenge, but we aim to support as many systems as it is feasible for us at the time.
+ChatControl has been optimized since 2013 to run as efficiently and flawlessly as possible. Compatibility has always been a challenge for plugin developers, but we aim to support as many systems as it is feasible for us at the time.
 
 ## Incompatibilities
 
