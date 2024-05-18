@@ -38,7 +38,7 @@ Install VelocityControl on your Velocity server and keep ChatControl on your Spi
 |:-:|---|
 | Paper | Officially tested and supported. |
 | Folia | Beta support for core features only. ProtocolLib required. |
-| Spigot, Purpur, UniverseSpigot, PandaSpigot, JesusSpigot, and others | Should work, untested. Protect accesses minimum NMS and has several safety mechanisms to prevent data loss. We recommend you watch your server logs for errors for 1-2 days. **When having issues, always test on Paper first before opening a ticket to save our time. We don't have the capacity to test our software on dozens of forks.** |
+| Spigot, Purpur, UniverseSpigot, PandaSpigot, JesusSpigot, and others | Should work, untested. ChatControl accesses minimum NMS and has several safety mechanisms to prevent data loss. We recommend you watch your server logs for errors for 1-2 days. **When having issues, always test on Paper first before opening a ticket to save our time. We don't have the capacity to test our software on dozens of forks.** |
 | Craftbukkit | Supported for Minecraft <1.16. For newer versions, use Paper. |
 | Thermos/Cauldron 1.7.10 | Partial support for core features. |
 
