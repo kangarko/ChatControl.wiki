@@ -23,16 +23,16 @@ We are not responsible for the paygate between the marketplace and PayPal. Somet
 ### MySQL database failure
 If you're on Minecraft 1.8.8 or anything that's not the latest one, your server may have outdated database driver. MySQL 8.0 thus won't work. Use MariaDB instead. Minecraft 1.8.8 is confirmed to work with MariaDB but breaks with MySQL 8.0. Minecraft 1.17 and higher works with MySQL 8.0.
 
-### Minecraft 1.19+: Chat messages are not cancelled
-See https://github.com/kangarko/ChatControl-Red/wiki/Listener-Priorities#important-regarding-paper-119
-
 **Make sure to set your database collation to "utf8mb4_unicode_520_ci".**
 
 If you're getting "Specified key was too long; max key length is 767 bytes" or any other error make sure your database supports the "utf8mb4" charset (use utf8mb4_unicode_520_ci) otherwise it won't work. Also see this [StackOverflow](https://stackoverflow.com/questions/1814532/1071-specified-key-was-too-long-max-key-length-is-767-bytes) issue for solutions to upgrading your db driver.
 
 # Chat
 
-### 1.19: Chat reporting / "This message is not secure"
+### 1.19+: Chat messages are not cancelled
+See https://github.com/kangarko/ChatControl-Red/wiki/Listener-Priorities#important-regarding-paper-119
+
+### 1.19+: Chat reporting / "This message is not secure"
 Nope, Spigot and we send all messages as "system chat" so they cannot be reported. If, in the future this feature starts to work, we'll disable it with a config option to protect you privacy, sanity and freedom.
 
 The "This message is not secure" is Microsoft's way of misinformation to get as many people as possible to enable their anti-feature and you can ignore it safely. There's no way a message can be edited (unless by our rules) if it is sent out through ChatControl Red.
