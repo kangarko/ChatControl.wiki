@@ -49,6 +49,7 @@ You can run ChatControl Red on the following Minecraft versions below. Please no
 
 | Minecraft Version | Compatibility |
 |:-:|---|
+| 1.21.x | Native. |
 | 1.20.x | Native. |
 | 1.19.x | Native. |
 | 1.18.x | Native. |
