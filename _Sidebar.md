@@ -21,6 +21,7 @@
 * [Channels](Channels)
 * [Formats](Formats)
 * [Rules](Rules)
+* **NEW** [Rules Creator](https://app.mineacademy.org/chatcontrol-rules-generator)
 * [Messages](Messages)
 * [Variables](Variables)
 * [JavaScript Variables](JavaScript-Variables)
