@@ -298,21 +298,23 @@ expires {day} {month} {year}, {hour}:30
 ````
 
 #### `delay`
-How much time to wait before running this rule again? 
+How much time to wait before running this rule again? You can append an optional message after the delay, which will prevent the chat message or command from appearing and send the player a notice.
 
 This delay is applied globally to all users.
 
 ````
 delay 6 seconds
+delay 6 seconds You must wait {delay} seconds before triggering this rule again!
 ````
 
 #### `player delay`
-How much time to wait before running this rule again for this player? 
+How much time to wait before running this rule again for this player? You can append an optional message after the delay, which will prevent the chat message or command from appearing and send the player a notice.
 
 Works similar to the above operator, however, the "player delay" operator only affects a single user. 
 
 ````
 player delay 6 seconds
+player delay 6 seconds You must wait {delay} seconds before triggering this rule again!
 ````
 
 #### `require perm <permission> [message]`
