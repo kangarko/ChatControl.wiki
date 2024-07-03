@@ -314,7 +314,7 @@ Works similar to the above operator, however, the "player delay" operator only a
 
 ````
 player delay 6 seconds
-player delay 6 seconds You must wait {delay} seconds before triggering this rule again!
+player delay 6 seconds You must wait {player_delay} seconds before triggering this rule again!
 ````
 
 #### `require perm <permission> [message]`
