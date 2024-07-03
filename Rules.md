@@ -4,6 +4,9 @@ Rules are used to match [advertisements](https://mineacademy.org) in messages, s
 
 ![filter](https://i.imgur.com/2GeqdSJ.gif)
 
+### New: Introducing web-based rules creator
+Do you have a list of words you want to block? Simply visit [https://app.mineacademy.org/chatcontrol-rules-generator](https://app.mineacademy.org/chatcontrol-rules-generator) and turn them into regex-based, effective rules!
+
 ### Important Packet Rules Information
 If you use ViaVersion, ProtocolSupport or some weird Spigot fork, packet rules may not work and you'd need to disable the hook in settings.yml's Integration section.
 
