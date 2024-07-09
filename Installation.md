@@ -20,4 +20,4 @@ Install [VelocityControl](https://builtbybit.com/resources/velocitycontrol-cross
 
 ## Quick Network Install
 
-After running /chc tour you can copy data.db over to all of your other servers so that you don't need to complete the tour on each one individually.
+After running /chc tour on one of your Bukkit servers you can copy data.db over to all of your other servers so that you don't need to complete the tour on each one individually.
