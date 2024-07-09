@@ -2,7 +2,7 @@
 
 > Avoid using '/reload' or plugin managers like PlugMan. They cause issues and are unsupported. Always shut your server down when installing or updating ChatControl.
 
-On Bukkit, Spigot and Paper, install ChatControl Red as any other plugin.
+On Bukkit, Spigot, Paper and Folia, install ChatControl Red as any other plugin.
 
 1. Shut your server down and start it again.
 2. Drop ChatControl jar into your plugins/ folder.
@@ -17,6 +17,10 @@ Install [BungeeControl](https://builtbybit.com/resources/bungeecontrol-red-cross
 ## Velocity
 
 Install [VelocityControl](https://builtbybit.com/resources/velocitycontrol-cross-network-chat.43226/) on your Velocity and keep ChatControl on all of your Bukkit servers.
+
+## Redis
+
+Install BungeeControl or VelocityControl from instructions above and we'll enable Redis support automatically once we detect RedisBungee or its forks present on the proxy.
 
 ## Quick Network Install
 
