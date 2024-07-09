@@ -1,15 +1,23 @@
-The installation process is extremely intuitive and simple. 
+# Bukkit
 
-> Avoid using '/reload' command or plugin managers like PlugMan. Those are known to cause issues and you may lose your data. Always shut your server down when installing or updating plugins.
+On Bukkit, Spigot and Paper, install ChatControl Red as any other plugin.
 
-1. **Once you've purchased ChatControl, download its latest release and drop it to your plugins/ folder.**
-2. **Shut your server down and start it again.**
-3. **Complete the quick starting tour and agree to our Terms of Service.**
+> Avoid using '/reload' or plugin managers like PlugMan. They cause issues and are unsupported. Always shut your server down when installing or updating ChatControl.
 
-The following image illustrates the first launch. You are notified when a new files are made to the plugins/ChatControl/ folder.
+1. Shut your server down and start it again.
+2. Once you've purchased ChatControl, download its latest release and drop it to your plugins/ folder.
+3. Complete the quick starting tour using /chc tour and agree to our Terms of Service.
 
-![Launch Image](https://i.imgur.com/aPyXjfu.png)
+# Proxy
 
-> Pay special attention to the console on startup. It will tell you helpful information about the installation process, and also inform you what has changed when you update the plugin.
+## BungeeCord
 
-To use ChatControl, we ask you to complete a quick onboarding process called Tour. This will help you get started with ChatControl as fast as possible. Follow the in-game instructions using the `/chc tour` command.
+Install [BungeeControl](https://builtbybit.com/resources/bungeecontrol-red-cross-network-chat.24248/) on your BungeeCord and keep ChatControl on all of your Bukkit servers.
+
+## Velocity
+
+Install [VelocityControl](https://builtbybit.com/resources/velocitycontrol-cross-network-chat.43226/) on your Velocity and keep ChatControl on all of your Bukkit servers.
+
+## Quick Network Install
+
+After running /chc tour you can copy data.db over to all of your other servers so that you don't need to complete the tour on each one individually.
