@@ -5,7 +5,7 @@ ChatControl has been optimized since 2013 to run as efficiently and flawlessly a
 * Any plugin canceling chat event and sending custom formatted messages (i.e. InteractiveChat) - either disable that feature in that plugin or in ours, you can't use both for chat formatting. Not our fault, Bukkit does not let us send interactive components in its outdated chat event so anyone willing has to cancel the event and manually send clickable/hoverable msgs to all players.
 
 ## Java Version
-Java 8 or greater. Running Java 11+ on Minecraft older than 1.16 requires [LibraryHelper](https://mineacademy.org/libraryhelper) plugin.
+Java 8 or greater. 
 
 ## Database (Optional)
 If you decide to use MySQL or MariaDB - Your database need to support the "utf8mb4" charset (use utf8mb4_unicode_520_ci) otherwise it can not work with non-English letters such as emoji.
@@ -55,7 +55,7 @@ You can run ChatControl Red on the following Minecraft versions below. Please no
 | 1.18.x | Native. |
 | 1.17.x | Native. |
 | 1.16.x | Native. |
-| 1.15.x | Native. [LibraryHelper](https://mineacademy.org/libraryhelper) required for Java 11+ here and below. |
+| 1.15.x | Native. |
 | 1.14.x | Native. |
 | 1.13.x | Native. |
 | 1.12.x | Native. |
