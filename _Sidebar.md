@@ -1,18 +1,22 @@
-**About**
-* [Issues & Questions](Common-Issues)
-* [Supported Plugins](Hooks)
-* [Terms of Service](Terms)
-
-**Basics**
+**Installation**
 * [Compatibility](Compatibility)
 * [Installation](Installation)
+* [Proxy (BungeeCord/Velocity)](Proxy)
+* [Discord](Discord)
+* [Supported Plugins](Hooks)
+
+**Troubleshooting**
+* [Issues & Questions](Common-Issues)
+* [Getting Help The Right Way](Getting-Help-The-Right-Way)
+* [Use Right Encoding](Use-Right-Encoding)
+* [Useful Links](Useful-Links)
+
+**Basics**
 * [Commands](Commands)
 * [Configuration](Configuration)
 * [Permissions](Permissions)
 
 **Learn**
-* [Proxy (BungeeCord/Velocity)](Proxy)
-* [Discord](Discord)
 * [Channels](Channels)
 * [Formats](Formats)
 * [Rules](Rules)
@@ -41,7 +45,5 @@
 * [Soft Mute](Soft-Mute)
 * [Tab Completing Custom Commands](Tab-completing-custom-commands)
 
-**Help**
-* [Getting Help The Right Way](Getting-Help-The-Right-Way)
-* [Use Right Encoding](Use-Right-Encoding)
-* [Useful Links](Useful-Links)
+**About**
+* [Terms of Service](Terms)
