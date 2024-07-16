@@ -8,7 +8,6 @@
 * [Installation](Installation)
 * [Commands](Commands)
 * [Configuration](Configuration)
-* [Localization](Localization)
 * [Permissions](Permissions)
 
 **Learn**
