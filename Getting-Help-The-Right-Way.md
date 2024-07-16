@@ -40,7 +40,7 @@ Other times it might be something else; take a bit of time to read and try to un
 * **Reloading** (/reload, PlugMan, ..) may cause issues. Do a clean server restart first.
 * Never edit any files on a running server.
 * Shut down the server before installing or updating plugins. **Do not reload.**
-* Run the **latest version of ChatControl on all of your servers**. DO NOT RUN DIFFERENT VERSIONS OF THE PLUGIN IF YOU HAVE BUNGEE NETWORK, THIS WILL BREAK.
+* Run the **latest version of ChatControl on all of your servers**. DO NOT RUN DIFFERENT VERSIONS OF THE PLUGIN IF YOU HAVE A NETWORK, THIS WILL BREAK.
 * Run the **newest Spigot** for your server version (last 1.9, or last 1.8.8 build, etc.) and BuildTools.
 * Run the **correct (usually latest) versions of dependencies** (pay special attention to ProtocolLib, PowerNBT, Essentials or EssentialsX, and others)
 
