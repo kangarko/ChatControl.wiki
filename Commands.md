@@ -20,10 +20,10 @@ You can also view the required permission directly in the error message when you
 
 # Main Commands
 
-![Commands 1](https://i.imgur.com/4kTk2jI.png)
-![Commands 2](https://i.imgur.com/8YEHTB1.png)
+![Commands 1](https://i.imgur.com/zmrU8KJ.png)
+![Commands 2](https://i.imgur.com/BAN8xwA.png)
 
-To see more on how commands works and how it can be used, simply hover your mouse over it and additional information will follow. On Minecraft <1.7.10, these information are printed directly in the chat.
+To see more on how commands works and how it can be used, simply hover your mouse over it and additional information will follow.
 
 ### /chc announce
 Send any message to everyone on your server, BungeeCord or Redis network. You can send a chat message, title, boss bar, action bar, toast or even json.
@@ -51,9 +51,6 @@ Discover what happened in game such as player messages, commands, what books wer
 
 ### /chc message
 Manipulate player join, quit, death messages or with timed message broadcasts without leaving the game.
-
-### /chc migrate
-Import or export data from previous ChatControl version or from/to MySQL.
 
 ### /chc permissions
 View all permissions the plugin has, what permissions you have and what are given by default.
