@@ -22,7 +22,7 @@ If you have /ignore feature enabled, players will not see messages of players th
 
 You can mute channel for a certain duration with an optional reason, so only administrators will be able to write to it.
 
-Channels fully support [BungeeCord](BungeeCord) and [Discord](Discord). You don't even have to name your Discord channels the same.
+Channels fully support [Proxy](Proxy) and [Discord](Discord). You don't even have to name your Discord channels the same.
 
 Channels can be either:
 
@@ -55,10 +55,10 @@ Also, leave `Show_Tips` options on true in settings.yml. When we remove a player
 
 ### Removing Messages
 
-If you have ProtocolLib installed, there's a way to remove every chat message, even from Discord and BungeeCord. See formats/chat.yml format for the delete part where we invoke a hidden command to achieve this.
+If you have ProtocolLib installed, there's a way to remove every chat message, even from Discord and proxy. See formats/chat.yml format for the delete part where we invoke a hidden command to achieve this.
 
 ### Not Having Channels And Only Having 1 Chat (Classic System)
-Previously, in ChatControl Pro, you could turn channels off and only have one chat everywhere. On top of that, you could have your admin and bungee chats. Check out the video below to learn how to achieve the same using our new channels system:
+Previously, in ChatControl Pro, you could turn channels off and only have one chat everywhere. On top of that, you could have your admin and proxy chats. Check out the video below to learn how to achieve the same using our new channels system:
 
 [![Video tutorial](https://i.imgur.com/MtMpN15.png)](https://www.youtube.com/watch?v=EKziLXSjwhY "Click to Watch!")
 
@@ -66,9 +66,9 @@ Previously, in ChatControl Pro, you could turn channels off and only have one ch
 Install the following rules to your rules/chat.rs to let a player prepend his message with a specific letter for it to be forwarded to another channel.
 
 ````
-# Forward any message starting with ! to bungee channel
+# Forward any message starting with ! to proxy channel
 match ^(\!)(.+)
-then command ch send bungee $2
+then command ch send proxy $2
 strip colors false
 strip accents false
 dont verbose
@@ -239,8 +239,8 @@ How long should players write between each messages to this channel? E.g. "2 sec
 
 This supports [Groups](Groups) so VIP players or staff can type faster. Discord is also supported.
 
-#### "Bungee"
-A true/false value goes here. Shall we send channel data over BungeeCord? This will then broadcast the message on all servers having a channel with the same name. If this is not set, uses the global setting from Integration section of settings.yml
+#### "Proxy"
+A true/false value goes here. Shall we send channel data over Proxy? This will then broadcast the message on all servers having a channel with the same name. If this is not set, uses the global setting from Integration section of settings.yml
 
 #### "Sound"
 Plays a sound to all channel participants except the sender.
