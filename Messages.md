@@ -46,7 +46,7 @@ message:
 
 # Universal Conditions
 
-> PLEASE NOTE NOT ALL OPERATORS WORK ON BUNGEECORD SINCE THE "PLAYER" IS NOT PRESENT ON BUNGEECORD AND WE CANNOT GET ALL OF HIS DATA.
+> PLEASE NOTE NOT ALL OPERATORS WORK ON PROXY SINCE THE "PLAYER" IS NOT PHYSICALLY PRESENT THERE ON AND WE CANNOT GET ALL OF HIS DATA.
 
 When creating join, kick, quit, death or timed message, you can apply the following conditions, they work in all files.
 
@@ -354,10 +354,10 @@ Only for timed messages: This will run the console commands for each player who 
 
 Example: `then foreach console eco give {player} 1`
 
-#### `then bungeeconsole <server> <command1|command2>`
-Commands that will be sent to BungeeCord to be executed. Use | to define multiple commands, and use the `{player}` variable to get the player.
+#### `then proxyconsole <server> <command1|command2>`
+Commands that will be sent to proxy to be executed. Use | to define multiple commands, and use the `{player}` variable to get the player.
 
-The server variable can either be "bungee" (so we run the command on BungeeCord), or a name of another server where the command should be forwarded.
+The server variable can either be "proxy" (so we run the command on proxy), or a name of another server where the command should be forwarded.
 
 #### `then log`
 Log a message to the console.
@@ -393,12 +393,12 @@ Example:
 random
 ````
 
-#### `bungee`
-Makes this messages broadcast over BungeeCord network. See this example: https://i.imgur.com/vUVNjws.png
+#### `proxy`
+Makes this messages broadcast over your proxy.
 
 Example:
 ````
-bungee
+proxy
 ````
 
 #### `disabled`
@@ -415,7 +415,7 @@ The files for these messages are: join.rs, quit.rs, kick.rs.
 
 We don't have any special conditions for these messages. Simply set their group name, the message(s) and select options from above.
 
-# BungeeCord Join, Quit And Kick Conditions
+# Proxy Join, Quit And Kick Conditions
 
 The files for these messages are: join.rs, quit.rs, kick.rs.
 
