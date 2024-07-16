@@ -102,26 +102,6 @@ then command channel join standard write
 then deny
 ````
 
-### Channel Commands
-
-#### /ch or /channel
-List your channels.
-
-#### /ch join
-Join a player to channel. Depending on your settings, your old channel will be switched to reading.
-
-#### /ch leave
-Leave a player from channel.
-
-#### /ch send
-Send message to channel, even if you're not a part of it.
-
-#### /ch sendas
-Send message to channel as someone else.
-
-#### /ch list
-List players in channels.
-
 ### Custom channel commands
 
 Using our [Rules](Rules) you can create new in-game commands to send channel messages.
@@ -165,90 +145,6 @@ To add a new channel, simply place it in the "Channel.List" like you see with th
 
 ### Configuration
 
-We made it extremely clean to configure channels. You only have to type those options you actually will use. Below you find what options are supported.
+We made it extremely clean to configure channels. You only have to type options for your channels you actually need. 
 
-#### "Format"
-The only mandatory option. Represents the style of the message when sent into the channel.
-
-Either type the format directly such as "{player}: {message}" there, or type the name of a [Format](Formats) from your formats/ folder, such as "chat" if your format file is called chat.yml. Formats can have fancy hoverable and clickable parts.
-
-You can use all variables here, see [Variables](Variables).
-
-#### "Format_Console"
-Represents how the channel message will look in the console. If you don't specify this, we use the default console formatting from Channels section of settings.yml above.
-
-To hide from console, set it to "none". **Warning**: The only way to hide console log is to cancel the event, which may conflict with DynMap or other plugins. Be careful hiding this!
-
-#### "Format_Discord"
-How your message will look on Discord. If not specified, we use default Discord formatting from Channels section of settings.yml above.
-
-To hide from Discord, set it to "none". We only will send it to Discord if you connect your channels to it, see [Discord](Discord) for quick tutorial.
-
-#### "Format_Discord_Webhook_Name"
-
-If Integration.Discord.Webhook key in settings.yml is enabled, this option overrides the name shown on the message, if you want to show a player's prefix here simply set it to "[{player_prefix}] {player_name}" for example.
-
-Example of how this looks like: https://i.imgur.com/JzX2xIx.png
-
-#### "Format_Spy"
-How your message will look to spying players. If not specified, we use default Format_Chat from Spy section of settings.yml.
-
-To hide from Discord, set it to "none". You can use "@noprefix " before the format to not use the Spy prefix from that section, and use {channel} variable to get the channel name player is chatting from, to show for the spying player.
-
-#### "Range"
-How far in blocks around player should others see the message? 
-
-To make the range per-world, set it to "*", otherwise set it to a number such as "50" that would be 50 blocks around the sender.
-
-Staff with `chatcontrol.bypass.range` permission will reach everyone on all worlds.
-
-Players with `chatcontrol.bypass.range.world` will reach everyone on the same world and linked worlds.
-
-#### "Range_Worlds"
-
-If "Range" is set to "*", which means everyone on world sees the message, this is a list of worlds that are connected where players chat together.
-
-#### 'Min_Players_For_Range'
-The minimum online players to enable ranged chat. I.e. if the value is 20, then if there is 0-19 players, global chat will be used.
-
-#### "Party"
-This option will make channel messages only go to players in the same party of a third party plugin. You can combine this option with Range.
-
-Available parties are:
-* factions-faction: Factions, FactionsUUID or FactionsX players in the same faction.
-* plotsquared-plot: PlotSquared players in the same plot.
-* towny-town: Towny players in the same town.
-* towny-nation: Towny players in the same nation.
-* towny-ally: Towny players in the same ally.
-* mcmmo-party: mcMMO players in the same party.
-* lands-land: Lands players in the same land.
-
-We also support BentoBox and all SkyBlock/SkyGrid/etc. plugins which use it. The way those variables work is very simple: we will show the chat message to all recipients who are on the same island as the sender, and **have the same, or higher, rank as the sender**. Ranks are listed from the lowest one to highest one.
-
-* bentobox-island-visitor: Sender and recipient at least have Visitor rank on the same island.
-* bentobox-island-coop: Sender and recipient at least have Coop rank on the same island.
-* bentobox-island-trusted: Sender and recipient at least have Trusted rank on the same island.
-* bentobox-island-member: Sender and recipient at least have Member rank on the same island.
-* bentobox-island-subowner: Sender and recipient at least have Subowner rank on the same island.
-* bentobox-island-owner: Sender and recipient at least have Owner rank on the same island.
-* bentobox-island-mod: Sender and recipient at least have Mod rank on the same island.
-* bentobox-island-admin: Sender and recipient at least have Admin rank on the same island.
-
-#### "Message_Delay"
-How long should players write between each messages to this channel? E.g. "2 seconds". This overrides Anti_Spam.Chat.Delay from settings.yml section below Channels. If not set, we use the Anti_Spam option.
-
-This supports [Groups](Groups) so VIP players or staff can type faster. Discord is also supported.
-
-#### "Proxy"
-A true/false value goes here. Shall we send channel data over Proxy? This will then broadcast the message on all servers having a channel with the same name. If this is not set, uses the global setting from Integration section of settings.yml
-
-#### "Sound"
-Plays a sound to all channel participants except the sender.
-Format: sound_name, volume (float, from 0.0F to 1.0F), pitch (float, from 0.0F to 1.0F)
-For all available sounds, see https://mineacademy.org/sounds
-
-#### "Discord_Channel_Id"
-The ID of your [Discord](Discord) channel you want this channel to be linked with.
-
-#### "Cancel_Event"
-A true/false option. Set to true if you want this channel to be hidden from DynMap or other plugins. You may need adjusting https://github.com/kangarko/ChatControl-Red/wiki/Listener-Priorities
+For up-to-date list of available options, see the comments inside settings.yml in the Channels.List key.
