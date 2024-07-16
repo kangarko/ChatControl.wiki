@@ -1,49 +1,33 @@
-ChatControl has been optimized since 2013 to run as efficiently and flawlessly as possible. ChatControl aims to support a vast range of Minecraft versions including legacy versions. 
 
 ## Incompatibilities
 
-* Any plugin canceling chat event and sending custom formatted messages (i.e. InteractiveChat) - either disable that feature in that plugin or in ours, you can't use both for chat formatting. Not our fault, Bukkit does not let us send interactive components in its outdated chat event so anyone willing has to cancel the event and manually send clickable/hoverable msgs to all players.
+* Due to how Bukkit handles chat event, our channel formatting might be incompatible with plugins like InteractiveChat, DeluxeChat or other chat plugins. Use our system or theirs, not both. You can keep using ChatControl without channel formatter just fine.
+* Fixing most issues can be done by adjusting your [Listener Priorities](Listener-Priorities).
 
-## Java Version
+## Java
 Java 8 or greater. 
 
 ## Database (Optional)
-If you decide to use MySQL or MariaDB - Your database need to support the "utf8mb4" charset (use utf8mb4_unicode_520_ci) otherwise it can not work with non-English letters such as emoji.
-
-## Recommended Plugins
-
-* **[Vault](https://www.spigotmc.org/resources/vault.34315/)** we use this for player prefix, group and suffix, LuckPerms integration, and taking money with "then fine" operator in rules.
-* **[AntiPopup](https://www.spigotmc.org/resources/103782/)** prevents chat reporting "feature" added in 1.19 to collect private data such private messages and send them to Microsoft to punish you for thought crimes for different views than those forced upon by the global narrative.
-* Any permissions plugin, otherwise chat formatting won't work. 
+MySQL or MariaDB with "utf8mb4" charset (use utf8mb4_unicode_520_ci) otherwise it can not work with non-English letters such as emoji.
 
 ## Supported Plugins
+* See [Hooks](Hooks) page.
 
-* See [this](Hooks) page.
+## Proxy (BungeeCord/Waterfall, Velocity, Redis etc.)
+* See [Proxy](Proxy) page.
 
-## BungeeCord
-**Support for BungeeCord requires the BungeeControl Red plugin, [Download Here](https://www.builtbybit.com/resources/24248)**. 
-
-Install BungeeControl Red on your BungeeCord server and keep ChatControl on your Spigot/Paper servers.
-**BungeeControl Red requires MySQL database**. If you use network features, you need to have a MySQL database where we synchronize your network's data.
-
-## Velocity
-**Support for Velocity requires the VelocityControl plugin, [Download Here](https://builtbybit.com/resources/43226)**. 
-
-Install VelocityControl on your Velocity server and keep ChatControl on your Spigot/Paper servers.
-**Velocity requires MySQL database**. If you use network features, you need to have a MySQL database where we synchronize your network's data.
-
-## Minecraft Server Mod
+## Server Mod
 
 | Server Distribution | Compatibility |
 |:-:|---|
 | Paper | Officially tested and supported. |
-| Folia | Beta support for core features only. ProtocolLib required. |
-| Spigot, Purpur, UniverseSpigot, PandaSpigot, JesusSpigot, and others | Should work, untested. ChatControl accesses minimum NMS and has several safety mechanisms to prevent data loss. We recommend you watch your server logs for errors for 1-2 days. **When having issues, always test on Paper first before opening a ticket to save our time. We don't have the capacity to test our software on dozens of forks.** |
+| Folia | Officially supported with limitations due to missing APIs. ProtocolLib required. |
+| Spigot, Purpur, PandaSpigot, JesusSpigot, and other bro-Spigot forks | Supported on a best-effort basis. We recommend you stick with Paper. |
 | Craftbukkit | Supported for Minecraft <1.16. For newer versions, use Paper. |
-| Thermos/Cauldron 1.7.10 | Partial support for core features. |
+| Thermos/Cauldron 1.7.10 | Support with limitations due to missing APIs. |
 
 ## Minecraft Version
-You can run ChatControl Red on the following Minecraft versions below. Please note that the `x` stands for any sub-version, for example, 1.20 or 1.20.5.
+You can run ChatControl on the following Minecraft versions below. Please note that the `x` stands for any sub-version, for example, 1.21 or 1.21.1.
 
 > Many issues are often caused by incompatible other plugins such as ProtocolLib and not by your Minecraft version. Make sure all dependencies are up-to-date. We reserve the right to close tickets with startup log with errors from other plugins since they might interfere.
 
@@ -63,9 +47,5 @@ You can run ChatControl Red on the following Minecraft versions below. Please no
 | 1.10.x | Native. |
 | 1.9.x | Native. Rules for books don't work here and below due to missing API. |
 | 1.8.x | Native. |
-| 1.7.10 | [BungeeChatAPI](https://bitbucket.org/kangarko/bungeechatapi/downloads/) required. BungeeCord may or may not work here and below. |
-| 1.6.4 | BungeeChatAPI required. |
-| 1.5.2 | BungeeChatAPI required. |
-| 1.4.7 | BungeeChatAPI required. |
-| 1.3.2 | BungeeChatAPI required. |
-| 1.2.5 | Please follow installation guide [here](http://mineacademy.org/oldmcsupport). |
+| 1.7.10 | Native. |
+| 1.6.4 and older | Unsupported as of ChatControl 11. |
