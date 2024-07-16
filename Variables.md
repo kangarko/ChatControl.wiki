@@ -8,9 +8,9 @@ For a tutorial on variables in variables/ folder, see [JavaScript Variables](Jav
 
 **Warning:** We may lowercase placeholders for performance reasons. If your PlaceholderAPI contains a variable with Uppercased Letters that doesn't work, try writing it in all lower space: Such as {VotingPlugin_alltimetotal} to {votingplugin_alltimetotal}
 
-## BungeeControl Red Variables
+## Proxy  Variables
 
-**Notice**: These variables are taken from player's Bukkit server.
+**Notice**: These variables are taken from player's Bukkit server and work on [Proxy](Proxy).
 
 | Variable Name | Description |
 |---|---|
@@ -63,7 +63,7 @@ Sometimes we provide more variables than the ones above, such as {message} when 
 | {chat_decoration_name} | Get player's decoration name, such as 'bold', if set, or return 'none'. |
 | {chat_decoration_letter} | Get player's decoration code, such as '&l' for bold, or return ''. |
 | {channel_range} | Returns the current player channel's chat range (if defined - non-decimal) or `none` if the channel has no defined range. |
-| {receiver_prefix} | Shows the prefix of the receiver in private messages. Feature is limited on bungee due to the nature of parsing variables cross network. |
+| {receiver_prefix} | Shows the prefix of the receiver in private messages. Feature is limited on proxy due to the nature of parsing variables cross network. |
 | {town} | Towny plugin: Player's town, if any. |
 | {nation} | Towny plugin: Player's native, if any. |
 | {faction} | Factions, FactionsUUID or FactionsX: Player's faction, if any. |
