@@ -58,9 +58,9 @@ Some permissions are taken away by default, even that OPs won't have them (you h
 * **chatcontrol.spy.autoenable**: We disable players starting to spy everything when they join, by default.
 * **chatcontrol.bypass.range.world**: Even if you have "chatcontrol.bypass.range" we still prevent you from chatting across the entire world, if your channel has a Range option. That means you need to give yourself this permission explicitly to chat over your entire world and other connected worlds.
 
-## BungeeControl Permissions
+## Proxy Permissions
 
-Here are some extra permissions for [BungeeControl](https://www.spigotmc.org/resources/13079/), which is a bungee-only plugin allowing ChatControl cross-server communication.
+Here are some extra permissions for [Proxy](Proxy):
 
 ````yml
 Perm: chatcontrol.silence.join
