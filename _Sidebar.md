@@ -1,10 +1,7 @@
 **About**
-* **[Home](https://github.com/kangarko/ChatControl-Red/wiki)**
-* **[Issues & Questions](Common-Issues)**
-* **[Supported Plugins](Hooks)**
-* [Changelog from Pro](Changelog)
+* [Issues & Questions](Common-Issues)
+* [Supported Plugins](Hooks)
 * [Terms of Service](Terms)
-* [Red vs. Pro/Free Comparison](Comparison)
 
 **Basics**
 * [Compatibility](Compatibility)
