@@ -1,24 +1,16 @@
-Here's a list of all of the most "popular" problems and solutions that people have. Read this and save hours waiting for reply from our support team. If an issue is arising multiple times, we will change things in the plugin to prevent this.
+Read this to save hours waiting for our reply and fix common issues yourself quickly.
 
-**PLEASE COMPLETE THE FOLLOWING STEPS WHEN HAVING ISSUES**
+# Read this first:
 
-1. This sounds silly, but 99% of bugs are solved on the latest version. Use not only the latest ChatControl, BungeeControl but also ProtocolLib, Essentials etc. We're a tiny team and can't support outdated ChatControl versions what-so-ever.
+1. No support for PlugMan or /reload. Always restart if having issues.
 
-2. Plugin saves files in **UTF-8** format. WordPad or Notepad on Windows WILL break them. Use Notepad++ or Sublime Text. You can test different UTF-8 encodings until you find one that works.
+2. No support for old versions. Use the latest version of ChatControl and its proxy addons.
 
-3. Do not use PlugMan. Do a clean restart if having issues.
-
-4. Read our Wiki. Takes 10 minutes but will save you 2 hours and more.
+3. To edit your settings files, use a **UTF-8** compatible text editor. WordPad or Notepad are broken. Use Notepad++ or Sublime Text. Test different UTF-8 variants until you find one that works.
 
 ***
 
 # Critical Issues
-
-### Plugin won't start or shows up red in /plugins!
-Open a ticket and include a FULL STARTUP LOG from your server till it says 'Done!'. Upload it to pastebin.com and send it to us. Also include your PayPal transaction ID and SpigotMC username to check your identity. **Only buyers receive support.**
-
-### Lost license / I purchased the plugin but don't have download access!
-We are not responsible for the paygate between the marketplace and PayPal. Sometimes things can take up to 24 hours. However, if you still can't access your plugin, contact us through https://mineacademy.org/contact with your transaction ID, the plugin name and where you purchased it, and we will fix that quickly.
 
 ### MySQL database failure
 If you're on Minecraft 1.8.8 or anything that's not the latest one, your server may have outdated database driver. MySQL 8.0 thus won't work. Use MariaDB instead. Minecraft 1.8.8 is confirmed to work with MariaDB but breaks with MySQL 8.0. Minecraft 1.17 and higher works with MySQL 8.0.
@@ -71,7 +63,7 @@ Disable the broadcasting of advancements via the command: `/gamerule announceAdv
 ### My chat is being duplicated!
 This is a known issue if you have CMI, EssentialsChat, DeluxeChat, mcMMO party or anything else that sends chat. You need to tweak the other plugin to remove this issue. Before opening an issue with us, run a local test server on your computer with only ChatControl Red and your production settings installed (and DiscordSRV, if you use that) and only open a ticket if the problem remains.
 
-**Notice:** If you're using Discord with BungeeCord, see [this](https://github.com/kangarko/ChatControl-Red/wiki/Discord#notes).
+**Notice:** If you're using Discord with proxy, see [this](https://github.com/kangarko/ChatControl-Red/wiki/Discord#notes).
 
 ### How can I turn off automatic channel join/spy for ops?
 To disable automatically joining a channel, give yourself or your group negative `chatcontrol.autojoin.{channel}.{mode}` permission. Replace {channel} with your channel name. Replace {mode} with the mode you wish to disable (write, read), or use `chatcontrol.autojoin.*` to completely disable auto-joining.
@@ -222,29 +214,29 @@ Ensure you are not vanished, we ignore vanished players by default.
 > If you have SpectatorOnLogin in your CMI plugin, set this to false, since CMI will tell us the player is vanished and we won't show the message otherwise.
 
 
-### Join/switch/quit messages from BungeeControl don't always show if in vanish?
+### Join/switch/quit messages from proxy (bungeecord/waterfall/velocity) don't always show if in vanish?
 If you are using a plugin such as PremiumVanish, you can force vanished users to have their messages shown if they have the permission ``chatcontrol.bypass.reach`` 
 
 **IMPORTANT NOTE**
 
-The permission ``chatcontrol.bypass.reach`` also gives people the ability to talk to people who ignored them etc if this permission node is also assigned to the Spigot server. Permission checks to bypass players' ignored list, are done on the spigot server, and the permission check to make sure these messages (join/switch/quit) is sent, are done on the BungeeCord server, so to ensure you do not give regular players the permission to bypass such features, you need to make sure to only assign it to the BungeeCord server.
+The permission ``chatcontrol.bypass.reach`` also gives people the ability to talk to people who ignored them etc if this permission node is also assigned to the Spigot server. Permission checks to bypass players' ignored list, are done on the spigot server, and the permission check to make sure these messages (join/switch/quit) is sent, are done on the proxy server, so to ensure you do not give regular players the permission to bypass such features, you need to make sure to only assign it to the proxy.
 
 
-To assign a permission node just on BungeeCord when using a permissions plugin like LuckPerms, this is the command you need to use (assuming you have LuckPerms on all of your servers linked to a database like MySQL or a similar setup).
+To assign a permission node just on proxy (bungeecord/waterfall/velocity) when using a permissions plugin like LuckPerms, this is the command you need to use (assuming you have LuckPerms on all of your servers linked to a database like MySQL or a similar setup).
 
 ``/luckpermsbungee group <group_name> permission set chatcontrol.bypass.range true server:<server_name>``
 
 ``<group_name>`` = group/rank name
 
-``<server_name>`` = Server name as stated in your LuckPerms config on Bungeecord.
+``<server_name>`` = Server name as stated in your LuckPerms config on proxy.
 
 If you want to check the permissions, you can run these commands if using LuckPerms.
 
-Remembering, you want the permission to be "true" on BungeeCord, but "false" OR "undefined" on your spigot servers, unless you are happy for that specific group to be able to talk to people who have them ignored, etc.
+Remembering, you want the permission to be "true" on proxy, but "false" OR "undefined" on your spigot servers, unless you are happy for that specific group to be able to talk to people who have them ignored, etc.
 
-**For BungeeCord** ``/luckpermsbungee group <group_name> permission check chatcontrol.bypass.range``
+**For proxy** ``/luckpermsbungee group <group_name> permission check chatcontrol.bypass.range``
 
-**For Spigot** ``/luckperms group <group_name> permission check chatcontrol.bypass.range``
+**For Bukkit** ``/luckperms group <group_name> permission check chatcontrol.bypass.range``
 
 
 # Placeholders
