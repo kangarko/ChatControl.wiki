@@ -14,9 +14,4 @@ By using any of "MineAcademy products" such as ChatControl, Boss, CoreArena, Con
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-### Network unlock
-If you have a large network, here's how to complete the tour in the plugin as fast as possible.
-
-Boot one Spigot server and complete the tour. It will write a flag to data.db. Then type /stop and copy and paste this file over your entire network.
-
 **YOU WILL FIND THE UNLOCK COMMAND ABOVE BY READING THE ARTICLE IN FULL.**
