@@ -57,7 +57,7 @@ Ensure to give your bot the ability (permission) to delete/manage messages.
 
 ## Proxy (BungeeCord/Waterfall, Velocity, Redis etc.)
 
-If you have [proxy](Proxy), and your channel has Discord on, we will send it both to proxy and to Discord. If the other server has DiscordSRV installed, it will not send it to Discord to avoid duplication.
+If you have [proxy enabled](Proxy), and your channel has Discord on, we will send it both to proxy and to Discord. If the other server has DiscordSRV installed, it will not send it to Discord to avoid duplication.
 
 If however, you send a message from a server on your network which lacks DiscordSRV but the channel has Discord enabled, it will try to find another network server which has **Integration.Discord.Forward_From_Proxy** on true in settings.yml and DiscordSRV installed and try forwarding the message to Discord through that server.
 
