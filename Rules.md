@@ -641,12 +641,12 @@ Commands that will be executed in the given order as the sender, with his permis
 #### `then console <command1|command2>`
 Commands that will be executed in the given order from the console, with server privileges. Use | to define multiple commands, and use the `{player}` variable to get the player.
 
-#### `then bungeeconsole <server> <command1|command2>`
-Commands that will be sent to BungeeCord to be executed. Use | to define multiple commands, and use the `{player}` variable to get the player.
+#### `then proxyconsole <server> <command1|command2>`
+Commands that will be sent to proxy to be executed. Use | to define multiple commands, and use the `{player}` variable to get the player.
 
-**Make sure that you give yourself the "chatcontrol.command.forward" permission on BungeeCord also.**
+**Make sure that you give yourself the "chatcontrol.command.forward" permission on proxy also.**
 
-The server variable can either be "bungee" (so we run the command on BungeeCord), "velocity" for Velocity, or a name of another server where the command should be forwarded. 
+The server variable can either be "proxy" (so we run the command on bungee) or a name of another server where the command should be forwarded. 
 
 #### `then log`
 Log a message to the console.
