@@ -8,20 +8,10 @@ On Bukkit, Spigot, Paper and Folia, install ChatControl Red as any other plugin.
 2. Drop ChatControl jar into your plugins/ folder.
 3. Complete the quick starting tour using /chc tour and agree to our Terms of Service.
 
-# Proxy
+# Proxy/Redis
 
-## BungeeCord
+See [Proxy](Proxy) article.
 
-Install [BungeeControl](https://builtbybit.com/resources/bungeecontrol-red-cross-network-chat.24248/) on your BungeeCord and keep ChatControl on all of your Bukkit servers.
+# Discord
 
-## Velocity
-
-Install [VelocityControl](https://builtbybit.com/resources/velocitycontrol-cross-network-chat.43226/) on your Velocity and keep ChatControl on all of your Bukkit servers.
-
-## Redis
-
-Install BungeeControl or VelocityControl from instructions above and we'll enable Redis support automatically once we detect RedisBungee or its forks present on the proxy.
-
-## Quick Network Install
-
-After running /chc tour on one of your Bukkit servers you can copy data.db over to all of your other servers so that you don't need to complete the tour on each one individually.
+See [Discord](Discord) article.
