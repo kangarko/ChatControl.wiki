@@ -6,7 +6,6 @@
 **Basics**
 * [Compatibility](Compatibility)
 * [Installation](Installation)
-* [Upgrading / Migration](Upgrading)
 * [Commands](Commands)
 * [Configuration](Configuration)
 * [Localization](Localization)
