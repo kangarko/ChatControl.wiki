@@ -4,6 +4,7 @@ Most features such as channels, private messages, nicks, warning points etc. are
 
 * BungeeCord/Waterfall - [Install BungeeControl Red](https://www.builtbybit.com/resources/24248) on your proxy and keep ChatControl on Bukkit servers.
 * Velocity - Install [VelocityControl](https://builtbybit.com/resources/43226) on your proxy and keep ChatControl on Bukkit servers. 
+* RedisBungee or forks - Install addons from above and we'll enable Redis support automatically.
 
 ## Requirements:
 
