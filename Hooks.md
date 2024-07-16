@@ -9,7 +9,7 @@ Support ChatControl nicks in party chat.
 Support ChatControl nicks or any other supported [variable](Variables) in party chat.
 
 
-# Bukkit/Spigot supported plugins
+# Bukkit supported plugins
 
 ### AuthMe
 We support AuthMe by hiding the quit message if player is not logged in.
