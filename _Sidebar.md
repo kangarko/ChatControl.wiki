@@ -16,7 +16,7 @@
 * [Permissions](Permissions)
 
 **Learn**
-* **[BungeeCord/Velocity](BungeeCord)**
+* **[BungeeCord/Velocity](Proxy)**
 * **[Discord](Discord)**
 * [Channels](Channels)
 * [Formats](Formats)
