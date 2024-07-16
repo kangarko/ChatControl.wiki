@@ -13,12 +13,12 @@
 * [Permissions](Permissions)
 
 **Learn**
-* **[BungeeCord/Velocity](Proxy)**
-* **[Discord](Discord)**
+* [BungeeCord/Velocity](Proxy)
+* [Discord](Discord)
 * [Channels](Channels)
 * [Formats](Formats)
 * [Rules](Rules)
-* **NEW** [Rules Creator](https://app.mineacademy.org/chatcontrol-rules-generator)
+* [Rules Creator](https://app.mineacademy.org/chatcontrol-rules-generator)
 * [Messages](Messages)
 * [Variables](Variables)
 * [JavaScript Variables](JavaScript-Variables)
@@ -41,7 +41,7 @@
 
 **Tutorials**
 * [Soft Mute](Soft-Mute)
-* [Tab completing custom commands](Tab-completing-custom-commands)
+* [Tab Completing Custom Commands](Tab-completing-custom-commands)
 
 **Help**
 * [Getting Help The Right Way](Getting-Help-The-Right-Way)
