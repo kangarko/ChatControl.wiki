@@ -78,7 +78,7 @@ A quick tour on getting started with ChatControl, or migrating from a previous v
 
 # Channels Commands
 
-![Channels](https://i.imgur.com/vMHBjrP.png)
+![Channels](https://i.imgur.com/rFglGaw.png)
 
 ### /ch join
 Join a player a chat channel in a certain mode, either to write or to read it. BungeeCord is supported.
