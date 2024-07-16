@@ -73,24 +73,21 @@ Perm: chatcontrol.silence.switch
 Info: Hide the switch message when the player goes from one server to another.
 ````
 
-## ChatControl Red Permissions Dump
+## All Permissions
 
 Here is our full class responsible for permissions. You can view these exact permissions in the game too with the /chc perms command:
 
 ````java
 public final class Permissions {
 
-	@PermissionGroup("Execute main plugin command.")
+	@PermissionGroup("Permissions for plugin commands.")
 	public static final class Command {
 
-		@Permission("Announce important messages to everyone. Replace 'type' with: chat, title, actionbar, bossbar, toast.")
-		public static final String ANNOUNCE = "chatcontrol.command.announce.{type}";
+		@Permission("Announce important messages to everyone. Append chat, title, actionbar, bossbar or toast at the end.")
+		public static final String ANNOUNCE_TYPE = "chatcontrol.command.announce.";
 
 		@Permission("Read or save books you can use in rules etc.")
 		public static final String BOOK = "chatcontrol.command.book";
-
-		@Permission("Forward commands to BungeeCord.")
-		public static final String BUNGEE = "chatcontrol.command.bungee";
 
 		@Permission("Answer or regenerate captcha.")
 		public static final String CAPTCHA = "chatcontrol.command.captcha";
@@ -110,7 +107,7 @@ public final class Permissions {
 		@Permission("Compress settings for GitHub issues.")
 		public static final String DEBUG = "chatcontrol.command.debug";
 
-		@Permission("Send commands to BungeeCord or another server.")
+		@Permission("Send commands to proxy or another server.")
 		public static final String FORWARD = "chatcontrol.command.forward";
 
 		@Permission("Toggle seeing messages/PMs from players.")
@@ -125,7 +122,7 @@ public final class Permissions {
 		@Permission("Print various debug information.")
 		public static final String INFO = "chatcontrol.command.info";
 
-		@Permission("Browse players on your server or BungeeCord.")
+		@Permission("Browse players on your server or proxy.")
 		public static final String LIST = "chatcontrol.command.list";
 
 		@Permission("View last player communication.")
@@ -188,8 +185,8 @@ public final class Permissions {
 		@Permission("Toggle spying player commands and messages.")
 		public static final String SPY = "chatcontrol.command.spy";
 
-		@Permission("Set yourself a tag such as prefix, suffix or nick. Type is either prefix, suffix or nick.")
-		public static final String TAG = "chatcontrol.command.tag.{type}";
+		@Permission("Set yourself a tag such as prefix, suffix or nick. Append prefix, suffix or nick at the end.")
+		public static final String TAG_TYPE = "chatcontrol.command.tag.";
 
 		@Permission("Control tags for players.")
 		public static final String TAG_ADMIN = "chatcontrol.command.tag.admin";
@@ -200,8 +197,8 @@ public final class Permissions {
 		@Permission("Discover what ChatControl is and how it can help your server.")
 		public static final String TOUR = "chatcontrol.command.tour";
 
-		@Permission("Toggle seeing parts of the plugin. Replace type with: mail, announcement, me, pm, death, join, kick, quit, list, soundnotify")
-		public static final String TOGGLE = "chatcontrol.command.toggle.{type}";
+		@Permission("Toggle seeing parts of the plugin. Apend mail, announcement, me, pm, death, join, kick, quit, list or soundnotify at the end.")
+		public static final String TOGGLE_TYPE = "chatcontrol.command.toggle.";
 
 		@Permission(value = "Toggle a given plugin part on, see the main toggle permission.", def = true)
 		public static final String TOGGLE_STATE_ON = "chatcontrol.command.toggle.on";
@@ -216,20 +213,20 @@ public final class Permissions {
 	@PermissionGroup("Use certain colors in chat via & or via command.")
 	public static final class Color {
 
-		@Permission("Allow players use & colors in chat. Replace color with name such as red.")
-		public static final String CHAT_LETTER = "chatcontrol.color.{color}";
+		@Permission("Allow players use & colors in chat. Append color name at the end such as red.")
+		public static final String LEGACY_TYPE = "chatcontrol.color.";
 
-		@Permission("Allow players use hex colors in chat. Replace color with code such as ccffdd without #.")
-		public static final String CHAT_HEX = "chatcontrol.hexcolor.{color}";
+		@Permission("Allow players use hex colors in chat. Append color at the end such as ccffdd without #.")
+		public static final String HEX_TYPE = "chatcontrol.hexcolor.";
 
-		@Permission("Allow players use color names in /{label} color command and menu. Replace color with name such as red.")
-		public static final String GUI_LETTER = "chatcontrol.guicolor.{color}";
+		@Permission("Allow players use color names in /{label} color command and menu. Append color at the end with name such as red.")
+		public static final String GUI_LEGACY_TYPE = "chatcontrol.guicolor.";
 
-		@Permission("Allow players use hex colors in /{label} color command and menu. Replace color with code such as ccffdd without #.")
-		public static final String GUI_HEX = "chatcontrol.hexguicolor.{color}";
+		@Permission("Allow players use hex colors in /{label} color command and menu. Append color at the end with code such as ccffdd without #.")
+		public static final String GUI_HEX_TYPE = "chatcontrol.hexguicolor.";
 
-		@Permission(value = "Allow players use & and hex colors. Replace apply_on with Colors.Apply_On sections from settings.yml (by default players can use colors everywhere)", def = true)
-		public static final String USE = "chatcontrol.use.color.{apply_on}";
+		@Permission(value = "Allow players use & and hex colors. Append Colors.Apply_On sections from settings.yml at the end (by default players can use colors everywhere)", def = true)
+		public static final String USE_APPLY_ON = "chatcontrol.use.color.";
 	}
 
 	@PermissionGroup("Prevent applying certain parts of the plugin.")
@@ -301,8 +298,8 @@ public final class Permissions {
 		@Permission("Bypass the antispam parrot check.")
 		public static final String PARROT = "chatcontrol.bypass.parrot";
 
-		@Permission("Prevent player actions from being spied upon. The {type} can be chat, command, private_message, mail, sígn, book or anvil.")
-		public static final String SPY_V2 = "chatcontrol.bypass.spy.{type}";
+		@Permission("Prevent player actions from being spied upon. Append chat, command, private_message, mail, sígn, book or anvil at the end.")
+		public static final String SPY_TYPE = "chatcontrol.bypass.spy.";
 	}
 
 	@PermissionGroup("Permissions for chat channels.")
@@ -340,8 +337,8 @@ public final class Permissions {
 	@PermissionGroup("Spying related permissions.")
 	public static final class Spy {
 
-		@Permission("Prevent player actions from being spied upon. The {type} can be chat, command, private_message, mail, sígn, book or anvil.")
-		public static final String TYPE = "chatcontrol.spy.{type}";
+		@Permission("Prevent player actions from being spied upon. Append chat, command, private_message, mail, sígn, book or anvil at the end.")
+		public static final String TYPE_NEW = "chatcontrol.spy.";
 
 		@Permission("Automatically start spying everything on join.")
 		public static final String AUTO_ENABLE = "chatcontrol.spy.autoenable";
@@ -357,8 +354,8 @@ public final class Permissions {
 		public static final String WRITE = "chatcontrol.chat.write";
 	}
 
-	@Permission("Automatically assign a certain group to player.")
-	public static final String GROUP = "chatcontrol.group.{group}";
+	@Permission("Automatically assign a certain group to player. Append the group name at the end.")
+	public static final String GROUP_NAME = "chatcontrol.group.";
 
 	@Permission(value = "Use the sound notify feature. True by default.", def = true)
 	public static final String SOUND_NOTIFY = "chatcontrol.soundnotify";
