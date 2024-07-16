@@ -13,7 +13,7 @@
 * [Permissions](Permissions)
 
 **Learn**
-* [BungeeCord/Velocity](Proxy)
+* [Proxy (BungeeCord/Waterfall/Velocity)](Proxy)
 * [Discord](Discord)
 * [Channels](Channels)
 * [Formats](Formats)
