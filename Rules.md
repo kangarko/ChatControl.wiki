@@ -666,6 +666,14 @@ Example:
 then write logs/swear.log {player} at {world} {x} {y} {z} has triggered this rule with: {original_message}
 ````
 
+#### `clear chat history`
+Requires ProtocolLib. Remove all known past messages in the chat that the player has sent.
+
+Example:
+````
+clear chat history
+````
+
 #### `then abort`
 Stop processing rules that follow after this one. We process rules from top to bottom of your files.
 
