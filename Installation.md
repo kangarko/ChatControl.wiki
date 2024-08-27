@@ -1,4 +1,4 @@
-# Bukkit
+# Spigot, Paper, Folia, etc.
 
 > Avoid using '/reload' or plugin managers like PlugMan. They cause issues and are unsupported. Always shut your server down when installing or updating ChatControl.
 
@@ -8,10 +8,10 @@ On Bukkit, Spigot, Paper and Folia, install ChatControl Red as any other plugin.
 2. Drop ChatControl jar into your plugins/ folder.
 3. Complete the quick starting tour using /chc tour and agree to our Terms of Service.
 
-# Proxy/Redis
+# If using Proxy/Redis
 
 See [Proxy](Proxy) article.
 
-# Discord
+# If using Discord
 
 See [Discord](Discord) article.
