@@ -94,13 +94,13 @@ Sometimes we provide more variables than the ones above, such as {message} when 
 | {server_version} | The full server version such as 1.21.2 |
 | {nms_version} | (Advanced) The NMS package number such as 1_20_R3 (Empty for 1.20.5+ on Paper.) |
 | {label} | Return our main command label. |
-| {plugin_prefix} | Return the Prefix key from your settings.yml |
-| {info_prefix} or {prefix_info} | Return the info prefix from your localization. |
-| {success_prefix} or {prefix_success} | Return the success prefix from your localization. |
-| {warn_prefix} or {prefix_warn} | Return the warn prefix from your localization. |
-| {error_prefix} or {prefix_error} | Return the error prefix from your localization. |
-| {question_prefix} or {prefix_question} | Return the question prefix from your localization. |
-| {announce_prefix} or {prefix_announce} | Return the announce prefix from your localization. |
+| {prefix_plugin} | Return the Prefix key from your settings.yml |
+| {prefix_info} | Return the info prefix from your localization. |
+| {prefix_success} | Return the success prefix from your localization. |
+| {prefix_warn} | Return the warn prefix from your localization. |
+| {prefix_error} | Return the error prefix from your localization. |
+| {prefix_question} | Return the question prefix from your localization. |
+| {prefix_announce} | Return the announce prefix from your localization. |
 | {data_X} | Returns a custom variable. This is set in rules with data-related operators, see [Rules](Rules). See rules/chat.rs for example (search for @bot name demo rule). |
 
 ## PlaceholderAPI-Compatible Variables
