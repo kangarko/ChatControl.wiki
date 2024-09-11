@@ -5,7 +5,7 @@ Minecraft uses JSON when handling chat. In addition to the plain chat message, J
 > To create JSON, you can use this [JSON generator](http://minecraftjson.com). It is a very handy tool that will produce interactive chat messages, for example with elements displaying on clicking or hovering on the message.
 
 ## JSON in formats
-The best and easiest way to use JSON without those weird symbols is to create a format and then reference to it from elsewhere. See [Formats](Formats) on how formats are created.
+Starting ChatControl 11, we no longer supports JSON in format parts in favor of increased performance. Please use [MiniMessage format](https://webui.advntr.dev/) which supports all component features.
 
 ## JSON in .yml Files
 Files such as settings.yml or localization files support JSON just where a normal message would be. There are two ways of using it.
