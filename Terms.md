@@ -1,8 +1,6 @@
 ## 🔴 PLEASE READ IN FULL. IT WILL SAVE YOUR SERVER AND YOUR NERVES. 🔴
 
-MineAcademy Products involve ChatControl, Boss, CoreArena, Protect, Winter and others listed at mineacademy.org.
-
-By using our Products, you are agreeing and acknowledging that you have read and understood to the following terms and conditions.
+By using MineAcademy or kangarko's Products, you are agreeing and acknowledging that you have read and understood to the following terms and conditions.
 
 ## 1. Distribution of paid products is not allowed
 
