@@ -1,12 +1,16 @@
-Using ChatControl you can easily create simple, yet advanced player messages:
+Inside the messages/ folder, you will find files for
 
-* join messages
-* quit messages
-* kick messages
-* death messages
-* timed message broadcaster
+* join messages (join.rs)
+* quit messages (quit.rs)
+* kick messages (kick.rs)
+* death messages (death.rs)
+* timed message broadcaster (timed.rs)
 
-We store these files in the messages/ folder. You can simply open RS files using any compatible text editor, see [Use Right Encoding](Use-Right-Encoding).
+You can simply open .rs files using a [compatible text editor](Use-Right-Encoding).
+
+There are tons of examples there. Simply remove `#` before a line to make it work. 
+
+You can customize and delete everything in each file up to your liking, meaning it's programmable.
 
 All messages are constructed similarly to [Rules](Rules), that means we use our custom language to create and edit them.
 
