@@ -20,7 +20,7 @@ Illegal distribution will lead to legal action.
 
 You must be a buyer and able to produce evidence upon request to receive support. 
 
-For pre-sale questions, visit https://mineacademy.org/contact.
+For pre-sale questions, see the link below for contact.
 
 ## 3. Please use "/chc tour" and read the docs before asking questions
 
@@ -48,7 +48,7 @@ This will in my best efforts be announced 1-3 months beforehand.
 
 In exceptional circumstances we issue refunds 30 days of purchase. Such as when you use ChatControl on a heavily customized network and find it incompatible. 
 
-Contact support(at)mineacademy.org for assistance first.
+Contact us (see the link at the bottom) for assistance first.
 
 No refunds are given in case of abusive treatment of our support team, opening 1* reviews without attempting to resolve the issue with us first or violating the rules on this page.
 
@@ -57,6 +57,10 @@ No refunds are given in case of abusive treatment of our support team, opening 1
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 <u>You will find the unlock command above by reading the terms in full.</u>
+
+## 8. Contact
+
+You can contact us in private via [mineacademy.org/contact](https://mineacademy.org/contact)
 
 Thanks for stopping by,
 
