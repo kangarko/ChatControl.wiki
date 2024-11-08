@@ -1,4 +1,4 @@
-# PLEASE READ IN FULL. IT WILL SAVE YOUR SERVER AND YOUR NERVES.
+## 🔴 PLEASE READ IN FULL. IT WILL SAVE YOUR SERVER AND YOUR NERVES. 🔴
 
 MineAcademy Products involve ChatControl, Boss, CoreArena, Protect, Winter and others listed at mineacademy.org.
 
