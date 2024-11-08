@@ -10,13 +10,13 @@ This applies both to the binaries or any sources.
 
 Illegal distribution will lead to legal action. 
 
-You can decompile our plugins to learn but you cannot copy paste code into plugins you publish online.
+<u>You can decompile our plugins to learn but you cannot copy paste or use our code in plugins you publish online.</u>
 
 ## 2. Support is only given on GitHub.
 
-Discord is for volunteer-based support only. 
+<u>Discord is for volunteer-based support only.</u>
 
-To contact our developers, report bugs, you need to open a ticket on Github.
+<u>To contact our developers, report bugs, you need to open a ticket on Github.</u>
 
 You must be a buyer and able to produce evidence upon request to receive support. 
 
@@ -26,19 +26,23 @@ For pre-sale questions, visit https://mineacademy.org/contact.
 
 You can save days waiting for your reply by spending 3 minutes reading [docs.mineacademy.org](https:://docs.mineacademy.org). 
 
-**We're a tiny team and answering tickets may take 0-5 business days. **
+<u>We're a tiny team and answering tickets may take 0-5 business days.</u>
 
 We don't sell ChatControl for business purposes but as a hobby project. To accept that, type "/chc tour confirm" in game.
 
 ## 4. Usage on multiple networks/servers
 
-You may use our products freely on one entire network that belongs to you for commercial, and non-commercial purposes. 
+You may use our products freely on 1 network you own for commercial, and non-commercial purposes.
+
+If you operate multiple, separated networks (i.e. not one Velocity cluster), contact us for a multi-license discount.
 
 You may also use our products for testing purposes on your local test server.
 
 ## 5. End of life
 
-While this is not something I want - there is the possibility that products will reach an end of life (EOL). This will in my best efforts be announced 1-3 months beforehand.
+While this is not something I want - there is the possibility that products will reach an end of life (EOL). 
+
+This will in my best efforts be announced 1-3 months beforehand.
 
 ## 6. Refunds
 
