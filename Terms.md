@@ -1,4 +1,4 @@
-# PLEASE READ THIS PAGE IN FULL. IT WILL ONLY TAKE A 2 MINUTES.
+# PLEASE READ IN FULL. IT WILL SAVE YOUR SERVER AND YOUR NERVES.
 
 MineAcademy Products involve ChatControl, Boss, CoreArena, Protect, Winter and others listed at mineacademy.org.
 
