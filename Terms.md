@@ -6,7 +6,7 @@ By using any of "MineAcademy products" such as ChatControl, Boss, CoreArena, Con
 
 **Support is only given on GitHub:** Support is only given through the respective GitHub Issues page with each product. For paid products, you must be a buyer and able to produce evidence upon request to receive support. For pre-sale questions visit https://mineacademy.org/contact.
 
-**Please use /chc tour command and read our Wiki first before asking questions:** You can save days waiting for your reply by spending 5-10 minutes reading these guidelines. If you open a ticket, we're a tiny team and receiving help from us may take up to 5 business days. If you receive help from someone else until then, please close your issue. We don't sell ChatControl for business purposes but as a hobby project. To accept that, type "/chc tour mothman" in game.
+**Please use /chc tour command and read our Wiki first before asking questions:** You can save days waiting for your reply by spending 5-10 minutes reading these guidelines. If you open a ticket, we're a tiny team and receiving help from us may take up to 5 business days. If you receive help from someone else until then, please close your issue. We don't sell ChatControl for business purposes but as a hobby project. To accept that, type "/chc tour confirm" in game.
 
 **Usage on multiple networks/servers:** You may use our products freely on your entire network for commercial, and non-commercial purposes. You may also use our products for testing purposes on your local test server.
 
