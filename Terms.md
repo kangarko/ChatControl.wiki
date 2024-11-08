@@ -2,6 +2,8 @@
 
 By using MineAcademy or kangarko's Products, you are agreeing and acknowledging that you have read and understood to the following terms and conditions.
 
+<u>You will find the unlock command above by reading the terms in full.</u>
+
 ## 1. Distribution of paid products is not allowed
 
 You are not allowed to distribute the product outside your Minecraft server or a Network. 
@@ -49,8 +51,6 @@ No refunds are given in case of abusive treatment of our support team, opening 1
 ## 6. Legal disclaimer
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-
-<u>You will find the unlock command above by reading the terms in full.</u>
 
 ## 7. Contact
 
