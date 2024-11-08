@@ -8,7 +8,7 @@ You are not allowed to distribute the product outside your Minecraft server or a
 
 This applies both to the binaries or any sources. 
 
-Illegal distribution can lead to legal action. 
+Illegal distribution will lead to legal action. 
 
 You can decompile our plugins to learn but you cannot copy paste code into plugins you publish online.
 
