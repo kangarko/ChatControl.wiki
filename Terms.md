@@ -26,9 +26,9 @@ For pre-sale questions, see the link below for contact.
 
 You can save days waiting for your reply by spending 3 minutes reading [docs.mineacademy.org](https:://docs.mineacademy.org). 
 
-<u>We're a tiny team and answering tickets may take 0-5 business days.</u>
+<u>Because I'm mostly developing ChatControl alone, answering tickets may take 0-5 business days.</u>
 
-We don't sell ChatControl for business purposes but as a hobby project. To accept that, type "/chc tour confirm" in game.
+I don't sell ChatControl for business purposes but as a hobby. To accept that, type "/chc tour confirm" in game.
 
 ## 4. Usage on multiple networks/servers
 
