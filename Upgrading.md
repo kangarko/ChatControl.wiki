@@ -1,4 +1,4 @@
-## Upgrading From ChatControĺ 8, 9
+## Upgrading From ChatControl Pro (8, 9)
 Please use ChatControl 10 first, then upgrade to 11.
 
 ## Upgrading From ChatControl 10 To 11
