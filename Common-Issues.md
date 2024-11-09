@@ -130,9 +130,7 @@ Set the "Debug" option in settings.yml file to "[discord]", restart your server 
 
 ### I cannot use @ mentions or my discord plugin broke when ChatControl Red is installed!
 
-When you send a message, by default we have to unsend it and send it again through our own system. This makes filtering functional but poses some limitations. You can turn this off in Integration section of settings.yml, see:
-
-![a](https://i.imgur.com/TKaANEK.png)
+When you send a message, by default we have to unsend it and send it again through our own system. This makes filtering functional but poses some limitations. You can turn this off in Discord section of settings.yml.
 
 # Antispam And Rules
 
@@ -167,7 +165,7 @@ Make sure you have tab-complete set to -1 in your spigot.yml file in the root se
 Give yourself "chatcontrol.bypass.spamkick" permission.
 
 ### I am getting kicked when I chat!
-Set Channels.Prevent_Spying to false, unfortunately some setups and plugins cause issues here. If you have ViaVersion or other protocol-hack plugins, set Integration.ProtocolLib.Listen_For_Packets to false. Also try disabling console filter by setting Console_Filter.Enabled to false.
+Set Channels.Prevent_Spying to false, unfortunately some setups and plugins cause issues here. If you have ViaVersion or other protocol-hack plugins, set ProtocolLib.Listen_For_Packets to false. Also try disabling console filter by setting Console_Filter.Enabled to false.
 
 
 # Commands
