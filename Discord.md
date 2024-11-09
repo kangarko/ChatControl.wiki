@@ -59,12 +59,12 @@ Ensure to give your bot the ability (permission) to delete/manage messages.
 
 If you have [proxy enabled](Proxy), and your channel has Discord on, we will send it both to proxy and to Discord. If the other server has DiscordSRV installed, it will not send it to Discord to avoid duplication.
 
-If however, you send a message from a server on your network which lacks DiscordSRV but the channel has Discord enabled, it will try to find another network server which has **Integration.Discord.Forward_From_Proxy** on true in settings.yml and DiscordSRV installed and try forwarding the message to Discord through that server.
+If however, you send a message from a server on your network which lacks DiscordSRV but the channel has Discord enabled, it will try to find another network server which has **Discord.Forward_From_Proxy** on true in settings.yml and DiscordSRV installed and try forwarding the message to Discord through that server.
 
 ## Rules and mentions
 
 If you want rules and filtering for your Discord, the @ mentions or your other Discord plugin may not work.
 
-When you send a message to Discord, by default we have to unsend it and send it again through our own system. This is because Discord doesn't let developers to edit messages sent by other players. This makes filtering functional but poses some limitations. You can turn this off in Integration section of settings.yml, see:
+When you send a message to Discord, by default we have to unsend it and send it again through our own system. This is because Discord doesn't let developers to edit messages sent by other players. This makes filtering functional but poses some limitations. You can turn this off in Discord section of settings.yml, see:
 
 ![a](https://i.imgur.com/TKaANEK.png)
