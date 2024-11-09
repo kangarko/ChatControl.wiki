@@ -47,5 +47,4 @@ You can run ChatControl on the following Minecraft versions below. Please note t
 | 1.10.x | Native. |
 | 1.9.x | Native. Rules for books don't work here and below due to missing API. |
 | 1.8.x | Native. |
-| 1.7.10 | Native. |
-| 1.6.4 and older | Unsupported as of ChatControl 11. |
+| 1.7.10 and older | Unsupported as of ChatControl 11. |
