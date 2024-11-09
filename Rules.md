@@ -7,9 +7,6 @@ Rules are used to match [advertisements](https://mineacademy.org) in messages, s
 ### New: Introducing web-based rules creator
 Do you have a list of words you want to block? Simply visit [https://app.mineacademy.org/chatcontrol-rules-generator](https://app.mineacademy.org/chatcontrol-rules-generator) and turn them into regex-based, effective rules!
 
-### Important Packet Rules Information
-If you use ViaVersion, ProtocolSupport or some weird Spigot fork, packet rules may not work and you'd need to disable the hook in settings.yml's Integration section.
-
 ***
 
 How they work is that they are simple regular expressions that we test against every message. When matched, they can execute numerous operators you define. The rules/ folder contains files for all aspects of the game:
@@ -20,7 +17,6 @@ How they work is that they are simple regular expressions that we test against e
 * command.rs: Rules applied to commands.
 * global.rs: Rules applied to everything, if you import this file, see below.
 * groups.rs: Groups of rule operators, so you can catch 50 curse words all of which will alert your staff members the same way but don't have to copy paste the alert message 50 times. You simple create a group and reference to it later. See below.
-* packet.rs: (Requires ProtocolLib) Rules applied to ANY messages from any plugin or even server itself.
 * sign.rs: Rules applied to signs when placed.
 * tag.rs: Rules applied to /tag command when players set their own nick, prefix or suffix.
 
