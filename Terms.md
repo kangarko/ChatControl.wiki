@@ -32,6 +32,8 @@ You can save days waiting for your reply by spending 3 minutes reading [docs.min
 
 I don't sell ChatControl for business purposes but as a hobby. To accept that, type "/chc tour confirm" in game.
 
+<u>NB: On older ChatControl versions, you additionally need to type "/chc tour mothman".</u>
+
 ## 4. Usage on multiple networks/servers
 
 You may use our products freely on 1 network you own for commercial, and non-commercial purposes.
