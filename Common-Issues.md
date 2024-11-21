@@ -14,7 +14,7 @@ Read this to save hours waiting for our reply and fix common issues yourself qui
 
 ## BungeeCord Known Issues
 
-- Using <lang>, <font> and <selector> will disconnect modern clients. This was reported when the backend server was 1.8.8 running ViaVersion.
+- Using `<lang>`, `<font>` and `<selector>` will disconnect modern clients. This was reported when the backend server was 1.8.8 running ViaVersion.
 
 # Critical Issues
 
