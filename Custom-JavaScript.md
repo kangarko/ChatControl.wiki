@@ -1,5 +1,7 @@
 ChatControl does not natively support [running arbitrary JavaScript code](https://winterbe.com/posts/2014/04/05/java8-nashorn-tutorial) but you can hack that feature in using the following tutorial.
 
+Check out this link for official documentation: https://github.com/szegedi/nashorn/wiki/Java-Type-Objects
+
 ## 1. Create a rule
 
 The following rule goes into rules/chat.rs. If you want to run JavaScript in a command, make a rule in rules/command.rs. Same applies for other rule types.
