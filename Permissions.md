@@ -280,8 +280,11 @@ public final class Permissions {
 		@Permission("Bypass channel range and reach everyone on the same world only. False even to OPs by default.")
 		public static final String RANGE_WORLD = "chatcontrol.bypass.range.world";
 
-		@Permission("See vanished players, send messages and private messages to players who ignore you, or have PMs disabled.")
+		@Permission("See vanished players (chatcontrol 10), send messages and private messages to players who ignore you, or have PMs disabled.")
 		public static final String REACH = "chatcontrol.bypass.reach";
+
+                @Permission("See and message vanished players (requires chatcontrol 11)")
+		public static final String VANISH_ONLY_IN_CHATCONTROL_11 = "chatcontrol.bypass.vanish";
 
 		@Permission("Bypass similarity antispam check for messages.")
 		public static final String SIMILARITY_CHAT = "chatcontrol.bypass.similarity.chat";
