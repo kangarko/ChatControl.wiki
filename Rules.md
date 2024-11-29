@@ -265,9 +265,19 @@ Overrides Rules.Strip_Accents option from settings.yml for an individual rule.
 
 Example:
 ````
-strip accents
+strip accents # sets it true
 strip accents true
 strip accents false
+````
+
+#### `strip colors`
+Overrides Rules.Strip_Colors option from settings.yml for an individual rule.
+
+Example:
+````
+strip colors # sets it true
+strip colors true
+strip colors false
 ````
 
 #### `begins` and `expires`
