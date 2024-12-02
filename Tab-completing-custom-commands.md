@@ -47,7 +47,7 @@ Note: "/say fake alias" will get overwritten by chatcontrol!
 ```
 # This rule only executes when the player 
 # is not in the admin channel for reading.
-match ^(\/ach)\b
+match ^[/]ach\b
 dont verbose
 ignore channel admin write
 then command channel join admin write
@@ -55,7 +55,7 @@ then deny
 
 # This rule only executes when the player
 # is in the admin channel for writing.
-match ^(\/ach)\b
+match ^[/]ach\b
 dont verbose
 require channel admin write
 then command channel join standard write
