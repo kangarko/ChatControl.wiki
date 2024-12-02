@@ -119,6 +119,93 @@ then warn Unicode is prohibited
 then deny
 ```
 
+## Integrating with TownyChat
+Create the following channels in settings.yml 
+
+````yaml
+    town:
+      Format: town-chat
+      Party: towny-town
+    nation:
+      Format: nation-chat
+      Party: towny-nation
+    ally:
+      Format: ally-chat
+      Party: towny-ally
+````
+
+Now place this into rules/commands.rs
+
+````
+# -----------------------------------------------------------------------------------------------
+# Create /g, /tc, /nc & /ac commands that toggle & sends messages to those channels.
+# -----------------------------------------------------------------------------------------------
+
+#Catch "/g" and join the standard channel.
+match ^([/]g)$
+dont verbose
+strip colors false
+strip accents false
+then command channel join standard
+then deny
+
+#Catch "/tc" and join the town channel.
+match ^([/]tc)$
+dont verbose
+strip colors false
+strip accents false
+then command channel join town
+then deny
+
+#Catch "/nc" and join the nation channel.
+match ^([/]nc)$
+dont verbose
+strip colors false
+strip accents false
+then command channel join nation
+then deny
+
+#Catch "/ac" and join the ally channel.
+match ^([/]ac)$
+dont verbose
+strip colors false
+strip accents false
+then command channel join ally
+then deny
+
+#Catch "/g <message>" and redirect to the standard channel.
+match ^([/]g) (.*)
+dont verbose
+strip colors false
+strip accents false
+then command channel send standard $2
+then deny
+
+#Catch "/tc <message>" and redirect to the town channel.
+match ^([/]tc) (.*)
+dont verbose
+strip colors false
+strip accents false
+then command channel send town $2
+then deny
+
+#Catch "/nc <message>" and redirect to the nation channel.
+match ^([/]nc) (.*)
+dont verbose
+strip colors false
+strip accents false
+then command channel send nation $2
+then deny
+
+#Catch "/ac <message>" and redirect to the ally channel.
+match ^([/]ac) (.*)
+dont verbose
+strip colors false
+strip accents false
+then command channel send ally $2
+then deny
+````
+
 ## Matching chat and using PlaceholderAPI
 Here is an example of how to use with PlaceholderAPI to prevent vanished players from accidentally chatting in a given chat channel (here: standard). It should be fairly self-explanatory.
 
