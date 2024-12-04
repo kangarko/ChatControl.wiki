@@ -35,6 +35,9 @@ Nope, Spigot and we send all messages as "system chat" so they cannot be reporte
 
 The "This message is not secure" is Microsoft's way of misinformation to get as many people as possible to enable their anti-feature and you can ignore it safely. There's no way a message can be edited (unless by our rules) if it is sent out through ChatControl Red.
 
+### How to recreate TownyChat?
+See this issue for a tutorial by @iRollNeed: https://github.com/kangarko/ChatControl-Red/issues/2880#issuecomment-2513653251
+
 ### Gradients
 We do not support gradients for players to type in their chat messages for now, however, here is how to use gradients in your chat format in formats/ folder:
 ![a](https://i.imgur.com/wwpcq9D.png)
