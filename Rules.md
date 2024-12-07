@@ -230,8 +230,8 @@ require channel standard
 #
 # Send warning messages, block the chat message and don't log the rule in the console.
 #
-then warn {prefix_error}&7You are vanished!
-then warn {prefix_error}&7Your message must start with &6/&7 to talk in chat.
+then warn {prefix_error} You are vanished!
+then warn {prefix_error} Your message must start with / to talk in chat.
 then deny
 dont verbose
 ```
@@ -247,20 +247,6 @@ Example:
 match (You are being teleported to) (.*)
 then rewrite You have been moved to . Do /spawn to get back.
 ````
-
-## Colorizing parts of message using our hidden feature
-If you add this to your chat.rs file:
-
-````
-match !(.+)!
-then replace [#flpc-i]&e[#flpc-1]
-````
-
-Then if someone were to say this in chat `This part is normal !this part is highlighted! but this part is normal again` it will make the message look like this:
-
-![a](https://user-images.githubusercontent.com/48093184/183109462-69a71a9f-6880-49c2-9c4f-1fa796d59dc3.png)
-
-Meaning any part of a users text which is surrounded by ! as shown here !this part is highlighted! will have the color changed. Thanks to @TheIntolerant for the tip!
 
 ## Forcing chat message to start with . for vanished players
 
@@ -286,8 +272,8 @@ match ^.*
 dont verbose
 require variable {essentials_vanished} true
 require channel local
-then warn &7You are vanished!
-then warn &7Your message must start with &6&l.&7 to talk in chat.
+then warn <gray>You are vanished!
+then warn <gray>Your message must start with . to talk in chat.
 then deny
 ````
 
@@ -430,12 +416,25 @@ Parse the placeholder and only process the rule if its parsed value equals the o
 
 This is significantly more performant than parsing JavaScript, however we only support "equals" matching.
 
+Prepend "!" before the value to negate the condition.
+
 Example:
 
 ````
 require variable {player_vanished} # requires player to be vanished
 require variable {player_vanished} true # requires player to be vanished
 require variable {player_vanished} false # requires player to not be vanished
+require variable {player_gamemode} CREATIVE # requires player to be in creative
+require variable {player_gamemode} !CREATIVE # requires player to be not in creative
+````
+
+Example 2:
+
+````
+match I am in creative.
+require variable {player_gamemode} !CREATIVE
+then warn <red>Do not lie, you are in {player_gamemode}!
+then deny
 ````
 
 #### `require script <javascript returning a boolean>`
@@ -653,8 +652,8 @@ The `fadein`, `stay` and `fadeout` values are in ticks (20 = 1s), and they __are
 Example:
 
 ````
-then title &6Hi {player}|&cThis is a subtitle
-then title &6Hi {player}|&cThis is a subtitle|10|60|10
+then title <gold>Hi {player}|<red>This is a subtitle
+then title <gold>Hi {player}|<red>This is a subtitle|10|60|10
 ````
 
 #### `then actionbar <message>`
@@ -701,7 +700,7 @@ You can also specify a format name there to be used.
 Example:
 
 ````
-then notify chatcontrol.rules.swear &8[&4{rule_name} violation&8] &c{player} wrote: {original_message}
+then notify chatcontrol.rules.swear <dark_gray>[<dark_red>{rule_name} violation<dark_gray>] <red>{player} wrote: {original_message}
 then notify chatcontrol.rules.ad Ad_Info
 ````
 
