@@ -424,6 +424,8 @@ require perm chatcontrol.rule.special {error_prefix} You lack the ‘{permission
 ````
 
 #### `require variable <placeholder> <value>`
+(Requires ChatControl 11)
+
 Parse the placeholder and only process the rule if its parsed value equals the one you set. If you don't set a value it will default to true. 
 
 This is significantly more performant than parsing JavaScript, however we only support "equals" matching.
