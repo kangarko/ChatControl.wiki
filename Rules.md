@@ -220,9 +220,9 @@ match ^.*
 #
 # Place your variable from PlaceholderAPI inside the {}. It must return true/false/yes/no. 
 # If it does not, you can simply turn this into a javascript condition like
-# require script "{some_variable} == 'blue'" 
+# require variable {some_variable} output
 #
-require script {essentials_vanished}
+require variable {essentials_vanished} true
 #
 # Require the channel standard in any mode
 #
@@ -271,7 +271,7 @@ Make sure that PlaceholderAPI is installed with its Essentials expansion pack.
 ````
 match ^\.(.*)
 dont verbose
-require script {essentials_vanished}
+require variable {essentials_vanished} true
 require channel local
 # Use group matcher to remove the . from the message
 # This rewrites the entire chat message to its content
@@ -284,7 +284,7 @@ then abort
 
 match ^.*
 dont verbose
-require script {essentials_vanished}
+require variable {essentials_vanished} true
 require channel local
 then warn &7You are vanished!
 then warn &7Your message must start with &6&l.&7 to talk in chat.
@@ -423,15 +423,30 @@ require perm chatcontrol.rule.special
 require perm chatcontrol.rule.special {error_prefix} You lack the ‘{permission}’ for this action.
 ````
 
+#### `require variable <placeholder> <value>`
+Parse the placeholder and only process the rule if its parsed value equals the one you set. If you don't set a value it will default to true. 
+
+This is significantly more performant than parsing JavaScript, however we only support "equals" matching.
+
+Example:
+
+````
+require variable {player_vanished} # requires player to be vanished
+require variable {player_vanished} true # requires player to be vanished
+require variable {player_vanished} false # requires player to not be vanished
+````
+
 #### `require script <javascript returning a boolean>`
 An optional JavaScript that must return true/false. The rule will only be executed if it returns a value of true. You can use "player" or "sender" variable to get the sender’s instance. You can also use [Variables](variables) there and they will be translated in the script directly, so a variable returning "true" will be treated as a boolean, such as "{player_vanished}".
+
+Compiling JavaScript has a performance penalty. For simple booleans, it's faster to use "require variable" instead.
 
 Warning: JavaScript knowledge is required to program the script. We currently don’t have the capacity to do so we don’t offer help with creating your own scripts.
 
 Example:
 
 ````
-require script {sender_is_player}
+#require script {sender_is_player} # do not use for simple booleans, see require variable above
 require script player.getHandle().ping > 10
 ````
 
@@ -536,6 +551,8 @@ ignore type sign|book|anvil
 
 #### `ignore script <javascript returning a boolean>`
 See "require script", except that, if this script here returns true, the rule will not be applied.
+
+Compiling JavaScript has a performance penalty. For simple booleans, it's faster to use "require variable" instead.
 
 #### `ignore command <command>`
 Ignore the given command labels. Use | to separate multiple labels to ignore.
