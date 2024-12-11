@@ -11,7 +11,7 @@ In these examples we are going to make a short admin chat command "/ach" that ca
 
 ## Solution 1 (Easy)
 ### Use "commands.yml" to create a custom command.<br><br>
-Here, the command we are making a command for the admin channel: ``/ach <message>``
+Here, the command we are making a command for the admin channel: ``/ach <message>``<br>
 <br><br>
 *For togglable commands, see Solution 2, as it is not possible to make these types of commands in "commands.yml" alone.*
 
@@ -21,8 +21,10 @@ Open the ``commands.yml`` file in the root/server directory.
 This is where you will make your custom command.
 <br><br>
 ### Step 2.
-Once you have opened the file add the custom command under ``aliases``, then place the actual command below.
-See below for an example!
+Once you have opened the file add the custom command under ``aliases``, then place the actual command below. <br>
+In this example our actual command is ``/channel send admin <message>``
+<br><br>
+See here for an example!
 ```
 command-block-overrides: []
 ignore-vanilla-permissions: false
@@ -47,8 +49,8 @@ This is where you will make your custom command.
 ### Step 2.
 Once you have opened the file add the custom command under ``aliases``, then add a random command under the custom command.<br>
 Ensure the "random command" is already registered, we recommend using a vanilla command such as ``/minecraft:say`` or ``/say`` etc.
-
-**See below for an example:**
+<br><br>
+See here for an example!
 ```
 command-block-overrides: []
 ignore-vanilla-permissions: false
@@ -56,7 +58,7 @@ aliases:
   ach:
   - minecraft:say fake alias
 ```
-Note: "/say fake alias" will get overwritten by chatcontrol!
+Note: ``/minecraft:say fake alias`` will get overwritten by ChatControl!
 <br><br>
 
 ### Step 3.
