@@ -1,6 +1,6 @@
 Thanks to @TheIntolerant, for this tutorial!
 
-Making your custom commands show via tab-completion is complex to do and would require ChatControl to register the commands, which it does not, in order for it to work with tab-completion.
+Making your custom commands show via tab completion is complex and would require ChatControl to register the commands, which it does not do!
 
 Here I will show three ways to make custom commands work in tab completion. Please note that for commands to start working via tab completion, a full server restart is required after making these changes.
 
@@ -9,13 +9,13 @@ In these examples we are going to make a short admin chat command "/ach" that ca
 <hr><br>
 
 
-# Solution 1) Only use "commands.yml" to make a command alias.
+## Solution 1 - Only use "commands.yml" to make a command alias.
 Here, the command we are making a command for the admin channel: ``/ach <message>``
-
+<br><br>
 ### Step 1.
 Open the ``commands.yml`` file in the root/server directory.
 This is where you will make your custom command.
-
+<br><br>
 ### Step 2.
 Once you have opened the file add the custom command under ``aliases``, then place the actual command below.
 See below for an example!
@@ -32,13 +32,13 @@ aliases:
 
 <br><hr>
 
-## Solution 2) Use ChatControl rules AND "commands.yml"
+## Solution 2 - Use ChatControl rules AND "commands.yml"
 Here, the command we are making is a toggle command for the admin channel: ``/ach``
-
+<br><br>
 ### Step 1.
 Open the ``commands.yml`` file in the root/server directory.
 This is where you will make your custom command.
-
+<br><br>
 ### Step 2.
 Once you have opened the file add the custom command under ``aliases``, then add a real command under the custom command.
 See below for an example!
@@ -54,7 +54,7 @@ aliases:
   - minecraft:say fake alias
 ```
 Note: "/say fake alias" will get overwritten by chatcontrol!
-
+<br><br>
 ### Step 3.
 Open the ``/plugins/ChatControlRed/rules/command.rs`` file and add the following
 
@@ -63,6 +63,7 @@ Open the ``/plugins/ChatControlRed/rules/command.rs`` file and add the following
 # is not in the admin channel for reading.
 match ^[/]ach\b
 dont verbose
+then warn You are now writing to the admin channel!
 ignore channel admin write
 then command channel join admin write
 then deny
@@ -71,6 +72,7 @@ then deny
 # is in the admin channel for writing.
 match ^[/]ach\b
 dont verbose
+then warn You are no longer writing to the admin channel!
 require channel admin write
 then command channel join standard write
 then deny
