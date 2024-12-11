@@ -27,9 +27,6 @@ aliases:
   - channel send admin $1-
 ```
 
-**NOTE: Using commands.yml to make this alias, will mean the command isn't togglable, instead it will work as follows**
-``/ach <message>`` to send a message to the admin channel.
-
 <br><hr>
 
 ## Solution 2 - Use ChatControl rules AND "commands.yml"
