@@ -12,7 +12,7 @@ In these examples we are going to make a short admin chat command "/ach" that ca
 ## Solution 1 - Only use "commands.yml" to make a command alias.
 Here, the command we are making a command for the admin channel: ``/ach <message>``
 <br><br>
-*For toggleable commands, see Solution 2, as it is not possible to make these types of commands in "commands.yml" alone.*
+*For togglable commands, see Solution 2, as it is not possible to make these types of commands in "commands.yml" alone.*
 
 <br><br>
 ### Step 1.
