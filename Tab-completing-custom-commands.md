@@ -4,16 +4,21 @@ Making your custom commands show via tab-completion is complex to do and would r
 
 Here I will show three ways to make custom commands work in tab completion. Please note that for commands to start working via tab completion, a full server restart is required after making these changes.
 
-________________________________________
+<br><hr>
+In these examples we are going to make a short admin chat command "/ach" that can be tabbed, you can do this three ways. 
+<hr><br>
 
-Example: To make a short admin chat command "/ach" that can be tabbed, you can do this three ways. 
 
-________________________________________
+# Solution 1) Only use "commands.yml" to make a command alias.
+Here, the command we are making a command for the admin channel: ``/ach <message>``
 
-## Option 1) Only use "commands.yml" to make a command alias.
+### Step 1.
+Open the ``commands.yml`` file in the root/server directory.
+This is where you will make your custom command.
 
-##### ``commands.yml`` setup shown here.
-
+### Step 2.
+Once you have opened the file add the custom command under ``aliases``, then place the actual command below.
+See below for an example!
 ```
 command-block-overrides: []
 ignore-vanilla-permissions: false
@@ -25,25 +30,34 @@ aliases:
 **NOTE: Using commands.yml to make this alias, will mean the command isn't togglable, instead it will work as follows**
 ``/ach <message>`` to send a message to the admin channel.
 
-________________________________________
+<br><hr>
 
-## Option 2) Use ChatControl rules AND "commands.yml"
-Here, the command we are making is a toggle command for the admin channel - ``/ach``
+## Solution 2) Use ChatControl rules AND "commands.yml"
+Here, the command we are making is a toggle command for the admin channel: ``/ach``
 
-1) ``commands.yml`` setup shown here
+### Step 1.
+Open the ``commands.yml`` file in the root/server directory.
+This is where you will make your custom command.
 
-*The command here has to be a real command otherwise this won't work!*
+### Step 2.
+Once you have opened the file add the custom command under ``aliases``, then add a real command under the custom command.
+See below for an example!
+
+*The command here has to be a REAL command otherwise this won't work!*
+**A real command should work with tab completion such as ``/minecraft:say`` or ``/say`` etc**
 
 ```
 command-block-overrides: []
 ignore-vanilla-permissions: false
 aliases:
   ach:
-  - say fake alias
+  - minecraft:say fake alias
 ```
 Note: "/say fake alias" will get overwritten by chatcontrol!
 
-2) ChatControl rules - commanads.rs setup**
+### Step 3.
+Open the ``/plugins/ChatControlRed/rules/command.rs`` file and add the following
+
 ```
 # This rule only executes when the player 
 # is not in the admin channel for reading.
@@ -66,9 +80,9 @@ Due to the ``then deny`` operator, the alias in commands.yml won't ever execute 
 
 NOTE: To make commands work with tab-completion using commands.yml the alias NEEDS to be created for a command that already works with tab-completion. That is why /say is used in this example as that is a vanilla command in Minecraft itself.
 
-________________________________________
+<br><br><br><hr>
 
-## Option 3) Use a third-party plugin, which can "register commands" or create "custom commands".
+## Solution 3) Use a third-party plugin, which can "register commands" or create "custom commands".
 
 In most cases, these plugins should register the commands making them work with tab completion! However, it will be up to you to work out if a plugin does this or not by testing it yourself.
 
