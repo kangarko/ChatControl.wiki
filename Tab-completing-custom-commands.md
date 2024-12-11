@@ -9,7 +9,7 @@ In these examples we are going to make a short admin chat command "/ach" that ca
 <hr><br>
 
 
-## Solution 1 - Only use "commands.yml" to make a command alias.
+## Solution 1 (Easy) - Use "commands.yml" to create a custom command.
 Here, the command we are making a command for the admin channel: ``/ach <message>``
 <br><br>
 *For togglable commands, see Solution 2, as it is not possible to make these types of commands in "commands.yml" alone.*
@@ -32,7 +32,7 @@ aliases:
 
 <br><hr>
 
-## Solution 2 - Use ChatControl rules AND "commands.yml"
+## Solution 2 (Advanced) - Use "commands.yml" to create a custom command BUT ChatControl controls how it functions
 Here, the command we are making is a toggle command for the admin channel: ``/ach``
 <br><br>
 ### Step 1.
@@ -40,12 +40,10 @@ Open the ``commands.yml`` file in the root/server directory.
 This is where you will make your custom command.
 <br><br>
 ### Step 2.
-Once you have opened the file add the custom command under ``aliases``, then add a real command under the custom command.
-See below for an example!
+Once you have opened the file add the custom command under ``aliases``, then add a random command under the custom command.<br>
+Ensure the "random command" is already registered, we recommend using a vanilla command such as ``/minecraft:say`` or ``/say`` etc.
 
-*The command here has to be a REAL command otherwise this won't work!*
-**A real command should work with tab completion such as ``/minecraft:say`` or ``/say`` etc**
-
+**See below for an example:**
 ```
 command-block-overrides: []
 ignore-vanilla-permissions: false
@@ -84,8 +82,10 @@ NOTE: To make commands work with tab-completion using commands.yml the alias NEE
 
 <br><br><br><hr>
 
-## Solution 3) Use a third-party plugin, which can "register commands" or create "custom commands".
+## Solution 3 (Advanced) - Use a third-party plugin, which can "register commands" or create "custom commands".
 
 In most cases, these plugins should register the commands making them work with tab completion! However, it will be up to you to work out if a plugin does this or not by testing it yourself.
 
 For example, [CustomCommands](https://www.spigotmc.org/resources/customcommands-new-1-19-tab-completion-in-game-configs-edition.14363/). Please note, this is developed by someone else! If you need help you will need to contact them!
+
+
