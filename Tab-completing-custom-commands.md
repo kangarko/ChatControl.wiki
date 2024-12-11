@@ -11,8 +11,9 @@ In these examples we are going to make a short admin chat command "/ach" that ca
 
 ## Solution 1 (Easy)
 ### Use "commands.yml" to create a custom command.<br><br>
-Here, the command we are making a command for the admin channel: ``/ach <message>``<br>
-<br><br>
+In this example, we are making a command to chat in the admin channel.<br>
+The command is ``/ach <message>``
+<br><br><br>
 *For togglable commands, see Solution 2, as it is not possible to make these types of commands in "commands.yml" alone.*
 
 <br><br>
@@ -38,8 +39,9 @@ aliases:
 ## Solution 2 (Advanced)
 ### Use "commands.yml" to create a custom command BUT ChatControl controls how the command functions.<br><br>
 
-Here, the command we are making is a toggle command for the admin channel: ``/ach``
-<br><br>
+In this example, we are making a togglable command for the admin channel, which will switch users between two channels.<br>
+The command is ``/ach``
+<br><br><br>
 
 ### Step 1.
 Open the ``commands.yml`` file in the root/server directory.
