@@ -9,7 +9,8 @@ In these examples we are going to make a short admin chat command "/ach" that ca
 <hr><br>
 
 
-## Solution 1 (Easy) - Use "commands.yml" to create a custom command.
+## Solution 1 (Easy)
+### Use "commands.yml" to create a custom command.<br><br>
 Here, the command we are making a command for the admin channel: ``/ach <message>``
 <br><br>
 *For togglable commands, see Solution 2, as it is not possible to make these types of commands in "commands.yml" alone.*
@@ -32,13 +33,17 @@ aliases:
 
 <br><hr>
 
-## Solution 2 (Advanced) - Use "commands.yml" to create a custom command BUT ChatControl controls how it functions
+## Solution 2 (Advanced)
+### Use "commands.yml" to create a custom command BUT ChatControl controls how the command functions.<br><br>
+
 Here, the command we are making is a toggle command for the admin channel: ``/ach``
 <br><br>
+
 ### Step 1.
 Open the ``commands.yml`` file in the root/server directory.
 This is where you will make your custom command.
 <br><br>
+
 ### Step 2.
 Once you have opened the file add the custom command under ``aliases``, then add a random command under the custom command.<br>
 Ensure the "random command" is already registered, we recommend using a vanilla command such as ``/minecraft:say`` or ``/say`` etc.
@@ -53,8 +58,9 @@ aliases:
 ```
 Note: "/say fake alias" will get overwritten by chatcontrol!
 <br><br>
+
 ### Step 3.
-Open the ``/plugins/ChatControlRed/rules/command.rs`` file and add the following
+Open the ``/plugins/ChatControlRed/rules/command.rs`` file and add the following.
 
 ```
 # This rule only executes when the player 
@@ -82,7 +88,8 @@ NOTE: To make commands work with tab-completion using commands.yml the alias NEE
 
 <br><br><br><hr>
 
-## Solution 3 (Advanced) - Use a third-party plugin, which can "register commands" or create "custom commands".
+## Solution 3 (Advanced)
+### Use a third-party plugin, which can "register commands" or create "custom commands".<br><br>
 
 In most cases, these plugins should register the commands making them work with tab completion! However, it will be up to you to work out if a plugin does this or not by testing it yourself.
 
