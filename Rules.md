@@ -743,18 +743,29 @@ Example:
 then rewritein hardcore This action is prohibited on the hardcore world.
 ````
 
-#### `then command <command1|command2>`
-Commands that will be executed in the given order as the sender, with his permissions. Use | to define multiple commands, and use the `{player}` variable to get the player.
-
 #### `then console <command1|command2>`
-Commands that will be executed in the given order from the console, with server privileges. Use | to define multiple commands, and use the `{player}` variable to get the player.
+Commands that will be executed as the console. Use | to define multiple commands, one of which will randomly be executed, and use the `{player}` variable to get the player. Use this operator on multiple lines to add multiple commands.
 
-#### `then proxyconsole <server> <command1|command2>`
-Commands that will be sent to proxy to be executed. Use | to define multiple commands, and use the `{player}` variable to get the player.
+**NB:** Starting ChatControl 11, the | divider is used to pick one command randomly. On ChatControl 10, the | is used to separate multiple commands (all of which will be executed at the same time).
 
-**Make sure that you give yourself the "chatcontrol.command.forward" permission on proxy also.**
+In the example, two commands will be executed in total. The first one being picked either "/say Hello" and "/me me I'm {player}", and the second always being the same:
 
-The server variable can either be "proxy" (so we run the command on bungee) or a name of another server where the command should be forwarded. 
+````
+then console say Hello|me I'm {player}
+then console say {player} typed {message}
+````
+
+#### `then command <command1|command2>`
+Commands that will be executed as the player sender, with his permissions. Use | to define multiple commands, one of which will randomly be executed, and use the `{player}` variable to get the player. Use this operator on multiple lines to add multiple commands.
+
+See "then console" above for example use. 
+
+#### `then proxyconsole <server/proxy> <command1|command2>`
+Commands that will be executed on proxy if "proxy" is used as the server name, or on another server. Use | to define multiple commands, one of which will randomly be executed, and use the `{player}` variable to get the player. Use this operator on multiple lines to add multiple commands.
+
+**Make sure that you give yourself the "chatcontrol.command.forward" permission on proxy.**
+
+See "then console" above for example use. 
 
 #### `then log`
 Log a message to the console.
