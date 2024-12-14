@@ -47,6 +47,8 @@ Rules should work fine for your non-English language and we even make it easier 
 ## Making Efficient Rules
 Below is an example of a filter which blocks the word "fuck", and is also immune to some bypasses like `f.u.c.k` and even `fuuu-ck` or `f#ck`. 
 
+`match \b(f+[\W\d_]*[u_!@#$%^&*]+[\W\d_]*c+[\W\d_]*k+)(?=[^\s]*\b)`
+
 [[https://i.imgur.com/XgGtbKo.png]]
 
 The bold underline letters match the word. Notice how we also match _!@#$%^&*]+[\ letters as replacements for u, such that f_ck or f#ck is also caught. The last brown section will match the word inside another such as fucker, but will properly stop the filter in a sentence: "fuck you" will make only "fuck" matched and stop in the whitespace.
