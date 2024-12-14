@@ -45,18 +45,13 @@ Please see [Variables page](Variables) for a list of placeholders you can use. P
 Rules should work fine for your non-English language and we even make it easier to catch swears by replacing accents so that á ä ô and others get replaced into regular a and o. If you want to disable this feature set **Rules.Strip_Accents** to **false** in **settings.yml**. You can also disable this individually only for rules you need to, search below for "strip accents".
 
 ## Making Efficient Rules
-Below is an example of a filter which blocks the word "fuck", and is also immune to some bypasses like `f.u.c.k` and even `fuuu-ck`. It is simple to configure it to match other words, too.
+Below is an example of a filter which blocks the word "fuck", and is also immune to some bypasses like `f.u.c.k` and even `fuuu-ck` or `f#ck`. 
 
-[[https://i.imgur.com/98Oew9Z.png]]
+[[https://i.imgur.com/XgGtbKo.png]]
+
+The bold underline letters match the word. Notice how we also match _!@#$%^&*]+[\ letters as replacements for u, such that f_ck or f#ck is also caught. The last brown section will match the word inside another such as fucker, but will properly stop the filter in a sentence: "fuck you" will make only "fuck" matched and stop in the whitespace.
 
 ---
-
-Here is an example of a rule that catches 'jerk', even in forms like jeeerrk and so on.
-
-    match \b(j+(\W|\d|_)*e+(\W|\d|_)*r+(\W|\d|_)*k+(\W|\d|_)*)
-    group swear
-
-The 'match' operator has a regular expression that is evaluated against players' messages. If it matches, the rule applies. The latter operator, 'group', tells the program to do all the instructions stated in the 'swear' group in `groups.rs` file. You can write all the operators manually to the rule itself, if you want, but in case you wish to handle multiple swear words the same way, it becomes more convenient to store the instructions in one place.
 
 ## Making super-efficient rules
 You can use the "before replace" operator to remove anything matching the given regex BEFORE the message is matched, thus making it harder for players to bypass the filter by inserting special characters or anything else into it.
