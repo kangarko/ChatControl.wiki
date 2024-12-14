@@ -751,8 +751,8 @@ Commands that will be executed as the console. Use | to define multiple commands
 In the example, two commands will be executed in total. The first one being picked either "/say Hello" and "/me me I'm {player}", and the second always being the same:
 
 ````
-then console say Hello|me I'm {player}
-then console say {player} typed {message}
+then console say Hello|me I'm {player} # pick one and execute
+then console say {player} typed {message} # always run this command
 ````
 
 #### `then command <command1|command2>`
