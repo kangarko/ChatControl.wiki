@@ -768,7 +768,7 @@ Commands that will be executed on proxy if "proxy" is used as the server name, o
 See "then console" above for example use. 
 
 #### `then log`
-Log a message to the console.
+Log a message to the console. Split multiple messages by | to pick one at random. Use this operator on multiple lines to log multiple messages.
 
 Example:
 
