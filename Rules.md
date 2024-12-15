@@ -773,7 +773,7 @@ Log a message to the console. Split multiple messages by | to pick one at random
 Example:
 
 ````
-then log {player} at {world} {x} {y} {z} has triggered this rule!
+then log {player} {player_world} {player_x} {player_y} {player_z} has triggered this rule!
 ````
 
 #### `then write`
@@ -782,7 +782,7 @@ Write a message to the file.
 Example:
 
 ````
-then write logs/swear.log {player} at {world} {x} {y} {z} has triggered this rule with: {original_message}
+then write logs/swear.log {player} at {player_world} {player_x} {player_y} {player_z} has triggered this rule with: {original_message}
 ````
 
 #### `clear chat history`
