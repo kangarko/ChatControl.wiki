@@ -640,7 +640,13 @@ then toast WITCH_SPAWN_EGG CHALLENGE Hello world!
 ````
 
 #### `then discord <channel> <message>`
-Requires DiscordSRV. Send a message to the given Discord channel. Use the `{player}` variable to get the player and other variables normally.
+Requires DiscordSRV. Send a message to the given Discord channel. Use the `{player}` variable to get the player and other variables normally. Discord formatting is supported.
+
+Example:
+
+````
+then discord 123456789132456 **{player}** said: {message}
+````
 
 #### `then title <title|subtitle|fadeIn|stay|fadeOut>`
 Send a title with subtitle to the player, if possible. Use the `{player}` variable to get the player and other variables normally. Split the message with | to send the other part as subtitle.
