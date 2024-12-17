@@ -10,7 +10,6 @@ To resolve this, you can:
 
 This ensures the desired version of the command is used.
 
-This guide will show you how to override a command to ensure it uses the ChatControl command instead of a vanilla command.
 <br> 
 *** 
 
