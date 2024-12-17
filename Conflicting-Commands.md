@@ -1,0 +1,62 @@
+# Vanilla Commands Overwriting Plugin Commands
+
+In Minecraft servers, vanilla commands can sometimes override plugin commands when they share the same name (e.g. /tell).
+<br>
+To resolve this, you can:
+
+* Use the plugin's namespace (e.g. ``/PluginName:Command``).
+* Override vanilla commands in commands.yml or with command management plugins.
+* Adjust plugin configurations to rename or prioritise commands.
+
+This ensures the desired version of the command is used.
+
+This guide will show you how to override a command to ensure it uses the ChatControl command instead of a vanilla command.
+<br> 
+*** 
+
+# Guide On How To Resolve Command Conflicts!
+### In this guide I will be demonstrating how to do this if the vanilla ``/msg`` command is overriding ChatControl's ``/msg`` command. 
+<br><br>
+## Step 1. 
+Open the ``commands.yml`` file in the root/server directory. This is where you will make your custom command.
+<br><br><br>
+## Step 2.
+Once you have opened the file add the command under ``aliases``, then place the actual command below. 
+<br>
+<br>
+Typically the "actual" command uses this syntax ``/PluginName:Command`` but as ChatControl allows users to fully customise each command, we must use the first alias we find in our settings, instead of the plugin-name.
+<br>
+<br>
+In this case, it is ``/tell:tell``, due to our ChatControl Settings.
+<br>
+See below for an example
+```yml
+  # The tell command aliases.
+  # EDIT AS YOU WISH BUT THERE MUST BE AT LEAST ONE ALIAS
+  Tell_Aliases: [tell, w, m, t, pm, message, msg, whisper]
+```
+Please take a look below to see how these commands should be added to this file, based on my settings (as shown above).
+<br>
+<br>
+```yml
+aliases:
+  tell:
+  - tell:tell $1-
+  w:
+  - tell:w $1-
+  m:
+  - tell:m $1-
+  t:
+  - tell:t $1-
+  pm:
+  - tell:pm $1-
+  message:
+  - tell:message $1-
+  msg:
+  - tell:msg $1-
+  whisper:
+  - tell:whisper $1-
+```
+<br><br>
+## Step 3.
+Restart the server to make these changes go into full effect.
