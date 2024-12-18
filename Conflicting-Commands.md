@@ -14,7 +14,8 @@ This ensures the desired version of the command is used.
 *** 
 
 # Guide On How To Resolve Command Conflicts!
-### In this guide I will be demonstrating how to do this if the vanilla ``/msg`` command is overriding ChatControl's ``/msg`` command. 
+### In this guide I will be demonstrating how to do this if the vanilla ``/msg`` command is overriding ChatControl's ``/msg`` command.
+### Not what you need help with?? Check out [Common-Issues#Commands](https://github.com/kangarko/ChatControl-Red/wiki/Common-Issues#commands)
 <br><br>
 ## Step 1. 
 Open the ``commands.yml`` file in the root/server directory. This is where you will make your custom command.
