@@ -223,7 +223,7 @@ Set Channels.Prevent_Spying to false, unfortunately some setups and plugins caus
 # Commands
 
 ### The vanilla `/msg` is conflicting with the ChatControl `/msg` command
-For a guide on how to fix this issue, go to [Conflicting-Commands](#Conflicting-Commands)
+For a guide on how to fix this issue, go to our [conflicting commands wiki page.](https://github.com/kangarko/ChatControl-Red/wiki/Conflicting-Commands)
 <br><br>
 
 
