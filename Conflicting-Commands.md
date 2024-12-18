@@ -21,23 +21,37 @@ This ensures the desired version of the command is used.
 Open the ``commands.yml`` file in the root/server directory. This is where you will make your custom command.
 <br><br><br>
 ## Step 2.
-Once you have opened the file add the command under ``aliases``, then place the actual command below. 
+Once you have opened the file add the command under ``aliases``, then place the actual command below.
 <br>
 <br>
+
 Typically the "actual" command uses this syntax ``/PluginName:Command`` but as ChatControl allows users to fully customise each command, we must use the first alias we find in our settings, instead of the plugin-name.
-<br>
-<br>
-In this case, it is ``/tell:tell``, due to our ChatControl Settings.
-<br>
-See below for an example
+<br><br>
+
+**See below for an example of ChatControl settings for Private Messages**
+
 ```yml
   # The tell command aliases.
   # EDIT AS YOU WISH BUT THERE MUST BE AT LEAST ONE ALIAS
   Tell_Aliases: [tell, w, m, t, pm, message, msg, whisper]
 ```
-Please take a look below to see how these commands should be added to this file, based on my settings (as shown above).
+In this example, as “tell” is the first aliase, my commands will follow this syntax.
+<br>
+```
+/tell:tell
+/tell:w
+/tell:m
+/tell:t
+/tell:pm
+/tell:message
+/tell:msg
+/tell:whisper
+```
+These are the “actual” commands we will use, to ensure the correct commands are executed when using `/tell` etc.
 <br>
 <br>
+
+**See below for `commands.yml` setup for all the commands listed in my setting**.
 ```yml
 aliases:
   tell:
