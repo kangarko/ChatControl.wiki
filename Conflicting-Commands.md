@@ -15,7 +15,7 @@ To resolve this, you can:
 >  # EDIT AS YOU WISH BUT THERE MUST BE AT LEAST ONE ALIAS
 >  Tell_Aliases: [tell, w, m, t, pm, message, msg, whisper]
 >```
-> The commands follow this syntax ``/tell:tell``, ``/tell:w``, ``/tell:m`` etc
+> The command namespacing follow this syntax ``/tell:tell``, ``/tell:w``, ``/tell:m`` etc
 
 This ensures the desired version of the command is used.
 <br> 
