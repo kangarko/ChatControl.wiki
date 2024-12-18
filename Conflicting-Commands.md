@@ -4,7 +4,7 @@ In Minecraft servers, vanilla commands can sometimes override plugin commands wh
 <br>
 To resolve this, you can:
 
-* Override vanilla commands in commands.yml or with command management plugins.
+* Override vanilla commands in ``commands.yml`` or with command management plugins.
 * Adjust plugin configurations to rename or prioritise commands.
 * Use the command namespacing (e.g. ``/PluginName:Command``)
 > Typically it follows this syntax, however due to how ChatControl Regiesters commands this syntax is slightly different.<br>
@@ -15,26 +15,26 @@ To resolve this, you can:
 >  # EDIT AS YOU WISH BUT THERE MUST BE AT LEAST ONE ALIAS
 >  Tell_Aliases: [tell, w, m, t, pm, message, msg, whisper]
 >```
-> The command namespacing follow this syntax ``/tell:tell``, ``/tell:w``, ``/tell:m`` etc
+> The ``command namespacing`` follow this syntax ``/tell:tell``, ``/tell:w``, ``/tell:m`` etc
 
-This ensures the desired version of the command is used.
-<br> 
+**This ensures the desired version of the command is used.**
+<br><br> 
 
 *** 
 
 # Guide On How To Resolve Command Conflicts!
-### In this guide I will be demonstrating how to do this if the vanilla ``/msg`` command is overriding ChatControl's ``/msg`` command.
-### Not what you need help with?? Check out [common-issues with commands](https://github.com/kangarko/ChatControl-Red/wiki/Common-Issues#commands)
-<br><br>
+This guide will show you how to override vanilla commands in ``commands.yml``<br>
+If this is not what you need help with, check out [common-issues with commands](https://github.com/kangarko/ChatControl-Red/wiki/Common-Issues#commands)!
+<br><br><br>
 ## Step 1. Find The Commands Namespacing.
-Open ``/plugins/ChatControlRed/settings.yml``, this is where you will find the first command alias which is needed in **STEP 3**.<br><br>
+Open ``/plugins/ChatControlRed/settings.yml``, this will help you work out the ``command namespacing`` syntax for the conflicting commands, which is needed in **STEP 3**.<br><br>
 **Example for ``Private_Messages`` and its command aliases**
 ```yml
   # The tell command aliases.
   # EDIT AS YOU WISH BUT THERE MUST BE AT LEAST ONE ALIAS
   Tell_Aliases: [tell, w, m, t, pm, message, msg, whisper]
 ```
-**Based on these settings, the commands will follow this syntax:**
+Based on these settings, the ``command namespacing`` will follow this syntax:
 ```
 /tell:tell
 /tell:w
@@ -50,8 +50,8 @@ Open ``/plugins/ChatControlRed/settings.yml``, this is where you will find the f
 Open the ``commands.yml`` file in the root/server directory. This is where you will override these commands to ensure the correct commands are used.
 <br><br><br>
 ## Step 3. Make Changes To ``commands.yml``
-Once you have opened the file add the command aliases under ``aliases``, then place the command namespacing below.<br>
-The command namespacing, are those commands you got in **STEP 1**.<br>
+Once you have opened the file add the command aliases under ``aliases``, then place the commands using ``command namespacing`` below.<br>
+These are the commands you got in **STEP 1**.<br><br>
 **Example of ``commands.yml`` setup based on the ``Private_Messages.Tell_Aliases`` in ChatControl's Settings.**
 
 ```yml
