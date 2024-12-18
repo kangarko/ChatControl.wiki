@@ -47,12 +47,13 @@ Based on these settings, the ``command namespacing`` will follow this syntax:
 ```
 <br><br>
 ## Step 2. Open ``commands.yml`` File
-Open the ``commands.yml`` file in the root/server directory. This is where you will override these commands to ensure the correct commands are used.
+Open the ``commands.yml`` file in the root/server directory. This is the same location where the ``server.jar`` & ``server.properties`` is located.<br><br>
+This is where you will override these commands to ensure the correct commands are used.
 <br><br><br>
 ## Step 3. Make Changes To ``commands.yml``
 Once you have opened the file add the command aliases under ``aliases``, then place the commands using ``command namespacing`` below.<br>
 These are the commands you got in **STEP 1**.<br><br>
-**Example of ``commands.yml`` setup based on the ``Private_Messages.Tell_Aliases`` in ChatControl's Settings.**
+**Example of ``commands.yml`` setup based on the ``Private_Messages.Tell_Aliases`` settings in ChatControl.**
 
 ```yml
 aliases:
