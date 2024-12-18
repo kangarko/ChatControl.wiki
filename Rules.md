@@ -552,8 +552,18 @@ See "require script", except that, if this script here returns true, the rule wi
 
 Compiling JavaScript has a performance penalty. For simple booleans, it's faster to use "require variable" instead.
 
+#### `ignore commandprefix`
+Only applied in commands. Ignore the command label such as "/chc:me" in "/chc:me hello world" and only test the rule against the rest (i.e. "hello world") to prevent false catches.
+
+Example:
+
+````
+ignore commandprefix
+````
+
 #### `ignore command <command>`
 Ignore the given command labels. Use | to separate multiple labels to ignore.
+
 Example:
 
 ````
