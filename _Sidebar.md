@@ -7,7 +7,6 @@
 
 **Troubleshooting**
 * [Issues & Questions](Common-Issues)
-* [Conflicting-Commands](Conflicting-Commands)
 * [Getting Help The Right Way](Getting-Help-The-Right-Way)
 * [Use Right Encoding](Use-Right-Encoding)
 * [Useful Links](Useful-Links)
