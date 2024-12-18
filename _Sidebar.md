@@ -44,6 +44,7 @@
 **Tutorials**
 * [Soft Mute](Soft-Mute)
 * [Tab Completing Custom Commands](Tab-completing-custom-commands)
+* [Conflicting Commands](Conflicting-Commands)
 
 **About**
 * [Terms of Service](Terms)
