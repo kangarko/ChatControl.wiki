@@ -9,8 +9,8 @@ To resolve this, you can:
 * Adjust plugin configurations to rename or prioritise commands.
 
 This ensures the desired version of the command is used.
-
 <br> 
+
 *** 
 
 # Guide On How To Resolve Command Conflicts!
