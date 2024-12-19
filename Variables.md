@@ -19,7 +19,7 @@ For a tutorial on variables in variables/ folder, see [JavaScript Variables](Jav
 | Variable Name | Description |
 |---|---|
 | {player_name} | Dude's name. |
-| {nick} or {player_nick} | Player's nick (or name if not set). |
+| {player_nick} | Player's nick (or name if not set). |
 | {player_group} | Player's group from permission plugin installed on his server. |
 | {player_prefix} | Player's prefix from the server he is on. |
 | {player_server} | Player's server he is on. |
@@ -52,36 +52,35 @@ Sometimes we provide more variables than the ones above, such as {message} when 
 | Variable Name | Description |
 |---|---|
 | {player} or {player_name} | Dude's name. |
-| {sender} | The name of the message sender you can use in Receiver_Condition variables in your formats (If you use {player} in that keys it will return the message receiver's name and not the sender's). |
-| {tab_name} | Player's list name. |
-| {display_name} | Player's display name. |
-| {nick} or {player_nick} | Player's nick, or name if no nick. |
+| {sender_name} | The name of the message sender you can use in Receiver_Condition variables in your formats (If you use {player} in that keys it will return the message receiver's name and not the sender's). |
+| {player_tab_name} | Player's list name. |
+| {player_display_name} | Player's display name. |
+| {player_nick} | Player's nick, or name if no nick. |
 | {player_prefix} | Vault plugin: Player's prefix. |
 | {player_suffix} | Vault plugin: Player's suffix. |
 | {player_group} | Vault plugin: Player's group name from your permissions plugin. |
 | {player_primary_group} | Vault plugin: Player's primary permission group. |
-| {chat_color} | Get player's chat color, if set, or empty. This formats the message. |
-| {chat_color_name} | Get player's color name, such as 'red', if set, or return 'none'. |
-| {chat_color_letter} | Get player's color code, such as '&c' for red, or return ''. |
-| {chat_decoration} | Get player's decoration, if set, or empty. This formats the message. |
-| {chat_decoration_name} | Get player's decoration name, such as 'bold', if set, or return 'none'. |
-| {chat_decoration_letter} | Get player's decoration code, such as '&l' for bold, or return ''. |
-| {channel_range} | Returns the current player channel's chat range (if defined - non-decimal) or `none` if the channel has no defined range. |
-| {receiver_prefix} | Shows the prefix of the receiver in private messages. Feature is limited on proxy due to the nature of parsing variables cross network. |
-| {town} | Towny plugin: Player's town, if any. |
-| {nation} | Towny plugin: Player's native, if any. |
-| {faction} | Factions, FactionsUUID or FactionsX: Player's faction, if any. |
-| {player_vanished} | Returns true or false if the player is vanished. |
+| {player_chat_color} | Get player's chat color, if set, or empty. This formats the message. |
+| {player_chat_color_name} | Get player's color name, such as 'red', if set, or return 'none'. |
+| {player_chat_color_letter} | Get player's color code, such as '&c' for red, or return ''. |
+| {player_chat_decoration} | Get player's decoration, if set, or empty. This formats the message. |
+| {player_chat_decoration_name} | Get player's decoration name, such as 'bold', if set, or return 'none'. |
+| {player_chat_decoration_letter} | Get player's decoration code, such as '&l' for bold, or return ''. |
+| {player_channel_range} | Returns the current player channel's chat range (if defined - non-decimal) or `none` if the channel has no defined range. |
+| {player_receiver_prefix} | Shows the prefix of the receiver in private messages. Feature is limited on proxy due to the nature of parsing variables cross network. |
+| {player_town} | Towny plugin: Player's town, if any. |
+| {player_nation} | Towny plugin: Player's native, if any. |
+| {player_faction} | Factions, FactionsUUID or FactionsX: Player's faction, if any. |
+| {player_is_vanished} | Returns true or false if the player is vanished. |
 | {player_newcomer} | Returns true or false if the player is a [Newcomer](Newcomer). |
-| {country_code} | MAY BLOCK THE MAIN THREAD: Looks up player's country code from his IP. |
-| {country_name} | MAY BLOCK THE MAIN THREAD: Looks up player's country name from his IP. |
-| {region_name} | MAY BLOCK THE MAIN THREAD: Looks up player's region name from his IP. |
-| {isp} | MAY BLOCK THE MAIN THREAD: Looks up player's isp from his IP. |
-| {world} | Player's world name. Multiverse-Core aliases are supported. |
-| {health} | Player's health. |
-| {location} | Player's full location. |
-| {x}, {y} and {z} | Player's location points. |
-| {ip_address} | Player's IP address. |
+| {player_country_code} | MAY BLOCK THE MAIN THREAD: Looks up player's country code from his IP. |
+| {player_country_name} | MAY BLOCK THE MAIN THREAD: Looks up player's country name from his IP. |
+| {player_region_name} | MAY BLOCK THE MAIN THREAD: Looks up player's region name from his IP. |
+| {player_isp} | MAY BLOCK THE MAIN THREAD: Looks up player's isp from his IP. |
+| {player_world} | Player's world name. Multiverse-Core aliases are supported. |
+| {player_health} | Player's health. |
+| {player_location} | Player's full location. |
+| {player_x}, {y} and {z} | Player's location points. |
 | {sender_is_player} | Return true/false depending if player is not console and not discord. |
 | {sender_is_console} | Return true/false depending if player is console. |
 | {sender_is_discord} | Return true/false depending if player is from Discord. |
@@ -89,15 +88,14 @@ Sometimes we provide more variables than the ones above, such as {message} when 
 | {date} | A time formatted according to your Date_Format in settings.yml |
 | {date_short} | A time formatted according to your Date_Format_Short in settings.yml |
 | {date_month} | A time formatted according to your Date_Format_Month in settings.yml |
-| {last_active} | Return the last active player date using Timestamp_Format from settings.yml. |
-| {last_active_elapsed} | Return the time in Xd Xm Xs since player's last join. |
-| {last_active_elapsed_seconds} | Return the time in seconds since player's last join. |
+| {player_last_active} | Return the last active player date using Timestamp_Format from settings.yml. |
+| {player_last_active_elapsed} | Return the time in Xd Xm Xs since player's last join. |
+| {player_last_active_elapsed_seconds} | Return the time in seconds since player's last join. |
 | {chat_line} | A simple chat line. |
 | {chat_line_smooth} | A smooth chat line. |
 | {server_name} | The "server-name" key from server.properties, or if you use PlaceholderAPI with the server extension, from its file. |
 | {server_version} | The full server version such as 1.21.2 |
-| {nms_version} | (Advanced) The NMS package number such as 1_20_R3 (Empty for 1.20.5+ on Paper.) |
-| {label} | Return our main command label. |
+| {label_main} | Return our main command label. |
 | {prefix_plugin} | Return the Prefix key from your settings.yml |
 | {prefix_info} | Return the info prefix from your localization. |
 | {prefix_success} | Return the success prefix from your localization. |
@@ -129,23 +127,13 @@ The variables below can be used with the PlaceholderAPI plugin anywhere, or, rem
 | `{chatcontrolred_player_in_channel_<channel>}` | Returns "true" or "false" if the player is in the given channel. |
 | {chatcontrolred_channel} | Returns the player's current channel he's writing into. |
 | `{chatcontrolred_player_channel_mode_<channel>}` | Returns the channel mode ("read" or "write") or "none" if player has no such channel. |
-| {chatcontrolred_nick} | Return player's nick, or player's name if not set. |
-| {chatcontrolred_prefix_tag} | Return player's prefix set with /tag, or "" if not set. | 
-| {chatcontrolred_suffix_tag} | Return player's suffix set with /tag, or "" if not set. |
+| {chatcontrolred_player_nick} | Return player's nick, or player's name if not set. |
+| {chatcontrolred_player_prefix} | Return player's prefix set with /tag, or "" if not set. | 
+| {chatcontrolred_player_suffix} | Return player's suffix set with /tag, or "" if not set. |
 | {chatcontrolred_reply_target} | Returns "none" or the /reply player if any. |
 | {chatcontrolred_player_newcomer} | Returns "true" or "false" whether or not the player is newcomer. Newcomer limits are set in settings.yml. |
 | `{chatcontrolred_is_ignoring_<mode>}` | Returns "true" or "false" if the player is ignoring the given mode via /toggle command. Modes available: `mail`, `announcement`, `me`, `pm`, `chat`, `soundnotify`.  |
 | `{chatcontrolred_data_<key>}` | Returns a custom variable. This is set in rules with data-related operators, see [Rules](Rules). See rules/chat.rs for example (search for @bot name demo rule). |
-
-## The [#flpc-i] and [#flpc-1] variables
-Those special variables help you catch the color of the message and the restore it back. This is useful such as in rules, where you might want to create a rule which colorizes one word only, and then restore back to the original color of your message:
-
-````
-match house
-then replace [#flpc-i]&chouse[#flpc-1]
-````
-
-In this rule we find the word "house" in chat and replace it with &chouse to make it red. If the chat message was in green, we catch the old color automatically using [#flpc-i] and set it back into [#flpc-1] so that you don't end up having all words after "house" being red, but they get restored to being green automatically.
 
 ## The '+' Plus Letter And Trailing Space Removal
 
@@ -158,7 +146,3 @@ By adding the + at the end or the start of a variable, such as "{player_group+}"
 ## Adding New Variables Via API
 
 You can just hook into PlaceholderAPI and use their API to add placeholders, including relational placeholders: https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/PlaceholderExpansion
-
-We will support them automatically in the plugin, such as in formats/:
-
-![a](https://i.imgur.com/uzxRf0A.png)
