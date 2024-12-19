@@ -1,10 +1,10 @@
 A variable (placeholder) is a message in brackets `{}`, which is replaced by the actual data. Example: {player} is replaced with the player name. ChatControl supports thousands of placeholders and you can even create your own ones!
 
-> WARN: Please use the `{syntax}` as the `%syntax%` might be unsupported some places.
+> WARN: Please use the `{syntax}` as the `%syntax%` syntax is unsupported to avoid double-parsing and performance dragging.
 
 > WARN: When using PlaceholderAPI, you need to prefix the variable with the plugin's name, i.e. {origin_origin} if using the Origins plugin because just {origin} will NOT work.
 
-**Note**: When using LuckPerms, to avoid double prefixes, we suggest you use {luckperms_prefix} from PlaceholderAPI plugin instead of {pl_prefix} from Vault.
+**Note**: When using LuckPerms, to avoid double prefixes, we suggest you use {luckperms_prefix} from PlaceholderAPI plugin instead of {player_prefix} from Vault.
 
 For a tutorial on variables in variables/ folder, see [JavaScript Variables](JavaScript-Variables).
 
