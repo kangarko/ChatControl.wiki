@@ -43,7 +43,7 @@
 
 **Tutorials**
 * [Soft Mute](Soft-Mute)
-* [Tab Completing Custom Commands](Tab-completing-custom-commands)
+* [Tab Completion of Custom Commands](Tab-Completion-of-Custom-Commands)
 * [Conflicting Commands](Conflicting-Commands)
 
 **About**
