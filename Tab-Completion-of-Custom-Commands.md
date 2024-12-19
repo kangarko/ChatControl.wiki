@@ -84,8 +84,7 @@ require channel admin write
 then command channel join standard write
 then deny
 ```
-Due to the ``then deny`` operator, the alias in ``commands.yml`` won't ever execute the command you put in ``commands.yml`` (see step 2).<br>
-Here is where ChatControl manages how the command functions.<br>
+Due to the ``then deny`` operator, the alias in ``commands.yml`` won't ever execute the command you put in ``commands.yml``. Here is where ChatControl manages how the command functions.<br>
 **Failure to add ``then deny`` will result in the command from ``commands.yml`` also being executed.**
 <br><br><br>
 
