@@ -52,7 +52,6 @@ This is where you will make your custom command.
 <br><br><br>
 ### Step 2. Create Custom Command In ``commands.yml``
 Once you have opened the file add the custom command under ``aliases``, then add a random command under the custom command.<br>
-**Ensure the "random command" is already registered. We recommend using a vanilla command such as ``/minecraft:say`` or ``/say`` etc.**<br>
 See here for an example!
 ```yml
 command-block-overrides: []
@@ -61,7 +60,8 @@ aliases:
   ach:
   - minecraft:say fake alias
 ```
-**Note: ``/minecraft:say fake alias`` will get overwritten by ChatControl!**
+**Note: The command ``/minecraft:say fake alias`` will get overwritten by ChatControl!**<br>
+Ensure the "random command" is already registered (works with tab completion). We recommend using a vanilla command such as ``/minecraft:say`` or ``/say`` etc.
 <br><br><br>
 
 ### Step 3. Add Rules To ``command.rs`` For The Custom Command
@@ -86,11 +86,10 @@ require channel admin write
 then command channel join standard write
 then deny
 ```
-
-Due to the ``then deny`` operator, the alias in commands.yml won't ever execute the "/say" command you put in there. Since ChatControl will deny it if you add ``then deny`` inside the ChatControl rule.
-
-NOTE: To make commands work with tab-completion using commands.yml the alias NEEDS to be created for a command that already works with tab-completion. That is why /say is used in this example as that is a vanilla command in Minecraft itself.
+Due to the ``then deny`` operator, the alias in commands.yml won't ever execute the "/say" command you put in there.<br>
+ChatControl will cancel the event if you add ``then deny`` inside the ChatControl file.
 <br><br><br>
+
 ### Step 4. Restart The Server
 Restart the server to make these changes go into full effect.
 <br><br><br><hr>
