@@ -74,6 +74,7 @@ Info: Hide the switch message when the player goes from one server to another.
 ````
 
 ## All Permissions
+````java
 public final class Permissions {
 
 	@PermissionGroup("Permissions for main commands.")
