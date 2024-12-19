@@ -12,8 +12,7 @@ In these examples we are going to make a short admin chat command "/ach" that ca
 
 ## Solution 1 (Simple)
 ### Use ``commands.yml`` to create a custom command.<br>
-In this example, we are making a command to chat in the admin channel.<br>
-The command is ``/ach <message>``
+In this example, we are making a command ``/ach <message>``, to chat in the admin channel.<br>
 <br>
 *For togglable commands, see Solution 2, as it is not possible to make these types of commands in ``commands.yml`` alone.*
 
@@ -41,9 +40,8 @@ Restart the server to make these changes go into full effect.
 <br><br><br><hr>
 
 ## Solution 2 (Moderate)
-Use ``commands.yml`` to create a custom command BUT ChatControl controls how the command functions.<br>
-In this example, we are making a togglable command for the admin channel, which will switch users between two channels.<br>
-The command is ``/ach``
+Use ``commands.yml`` to create a custom command, while using ChatControl to manage how the command functions.<br>
+In this example, we are making a togglable command ``/ach``, which will switch users between the "standard" & "admin" channels.<br>
 <br><br><br>
 
 ### Step 1. Locate ``commands.yml``
@@ -72,7 +70,7 @@ Open the ``/plugins/ChatControlRed/rules/command.rs`` file and add the desired r
 # is not in the admin channel for reading.
 match ^[/]ach\b
 dont verbose
-then warn You are now writing to the admin channel!
+then warn {prefix_success} You are now writing to the admin channel.
 ignore channel admin write
 then command channel join admin write
 then deny
@@ -81,13 +79,14 @@ then deny
 # is in the admin channel for writing.
 match ^[/]ach\b
 dont verbose
-then warn You are no longer writing to the admin channel!
+then warn {prefix_success} You are no longer writing to the admin channel.
 require channel admin write
 then command channel join standard write
 then deny
 ```
-Due to the ``then deny`` operator, the alias in commands.yml won't ever execute the "/say" command you put in there.<br>
-ChatControl will cancel the event if you add ``then deny`` inside the ChatControl file.
+Due to the ``then deny`` operator, the alias in ``commands.yml`` won't ever execute the command you put in ``commands.yml`` (see step 2).<br>
+Here is where ChatControl manages how the command functions.<br>
+**Failure to add ``then deny`` will result in the command from ``commands.yml`` also being executed.**
 <br><br><br>
 
 ### Step 4. Restart The Server
