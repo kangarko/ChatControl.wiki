@@ -413,7 +413,7 @@ Parse the placeholder and only process the rule if its parsed value equals the o
 
 This is significantly more performant than parsing JavaScript, however we only support "equals" matching.
 
-Prepend "!" before the value to negate the condition.
+Prepend "!" before the value to negate the condition. This removes the need for "ignore variable" since it effectively negates it.
 
 Example:
 
