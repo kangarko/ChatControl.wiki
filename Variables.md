@@ -33,15 +33,15 @@ Discord variables are limited because we can't get the player instance, but you 
 
 | Variable Name | Description |
 |---|---|
-| {username} | Player's name, called from DiscordSRV plugin. |
-| {name} | Player's "effective" name, calling DiscordSRV plugin. |
 | {player_nick} | Player's nick (or name if not set). |
-| {channel} | Channel's name. |
-| {top_role} | Player's highest role. |
-| {top_role_initial} | The initial of player's top role. |
-| {top_role_alias} | The alias of player's top role. |
-| {all_roles} | All roles of the player. |
-| {reply} | The reply player if player is replying to a message, or empty. |
+| {channel_name} | Channel's name. |
+| {discord_username} | Player's name, called from DiscordSRV plugin. |
+| {discord_name} | Player's "effective" name, calling DiscordSRV plugin. |
+| {discord_top_role} | Player's highest role. |
+| {discord_top_role_initial} | The initial of player's top role. |
+| {discord_top_role_alias} | The alias of player's top role. |
+| {discord_all_roles} | All roles of the player. |
+| {discord_reply} | The reply player if player is replying to a message, or empty. |
 
 ## Native Variables
 
@@ -52,7 +52,7 @@ Sometimes we provide more variables than the ones above, such as {message} when 
 | Variable Name | Description |
 |---|---|
 | {player} or {player_name} | Dude's name. |
-| {sender_name} | The name of the message sender you can use in Receiver_Condition variables in your formats (If you use {player} in that keys it will return the message receiver's name and not the sender's). |
+| {sender_name} | (Only some places in the plugin) The name of the message sender you can use in Receiver_Condition variables in your formats (If you use {player} in that keys it will return the message receiver's name and not the sender's). |
 | {player_tab_name} | Player's list name. |
 | {player_display_name} | Player's display name. |
 | {player_nick} | Player's nick, or name if no nick. |
@@ -80,7 +80,7 @@ Sometimes we provide more variables than the ones above, such as {message} when 
 | {player_world} | Player's world name. Multiverse-Core aliases are supported. |
 | {player_health} | Player's health. |
 | {player_location} | Player's full location. |
-| {player_x}, {y} and {z} | Player's location points. |
+| {player_x}, {player_y} and {player_z} | Player's location points. |
 | {sender_is_player} | Return true/false depending if player is not console and not discord. |
 | {sender_is_console} | Return true/false depending if player is console. |
 | {sender_is_discord} | Return true/false depending if player is from Discord. |
@@ -108,6 +108,8 @@ Sometimes we provide more variables than the ones above, such as {message} when 
 ## PlaceholderAPI-Compatible Variables
 
 The variables below can be used with the PlaceholderAPI plugin anywhere, or, remove "chatcontrolred" from them to use them in our plugin.
+
+> Important! Always use {syntax} and NOT %syntax%. We have dropped supporting %syntax% in ChatControl 11 due to 2x slower performance since we had to parse variables 2x.
 
 | Variable Name | Description |
 |---|---|
