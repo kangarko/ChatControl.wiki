@@ -51,7 +51,7 @@ Open the ``commands.yml`` file in the root/server directory. This is the same lo
 This is where you will override these commands to ensure the correct commands are used.
 <br><br><br>
 ## Step 3. Make Changes To ``commands.yml``
-Once you have opened the file add the command aliases under ``aliases``, then place the commands using ``command namespacing`` below. These are the commands you got in **STEP 1**.<br><br>
+Once you have opened the file add the "command alias" under ``aliases``, then below that, place the commands using ``command namespacing``. These are the commands you got in **STEP 1**.<br><br>
 **Example of ``commands.yml`` setup based on the ``Private_Messages.Tell_Aliases`` settings in ChatControl.**
 
 ```yml
