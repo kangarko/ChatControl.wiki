@@ -1,5 +1,7 @@
 Making your custom commands you created in rules/commands.rs show via tab completion is easy in ChatControl 11.
 
+Thanks to @TheIntolerant for contributing!
+
 ## Solution 1: Use /dummy in the ``commands.yml``
 Open the ``commands.yml`` file in the root/server directory and use the "/dummy" command to route your custom command.
 
