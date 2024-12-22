@@ -76,6 +76,13 @@ Admin command for setting custom nick, prefix or suffix for players. Proxy is su
 ### /chc tour
 A quick tour on getting started with ChatControl, or migrating from a previous version.
 
+### /chc migrate
+Scans all files and converts ChatControl 10 syntax to 11. This command won't change legacy &c colors to mini <red> tags. Legacy colors are still supported in ChatControl 11. It will only do these things:
+
+* Replace %syntax% placeholders to {syntax}
+* Replace `&#000000` hex and `#000000` variables to `<#000000>` MiniMessage format.
+* Replace §x§0§0§0§0§0§0 to MiniMessage as well (very few people used this format).
+
 # Channels Commands
 
 ![Channels](https://i.imgur.com/rFglGaw.png)
