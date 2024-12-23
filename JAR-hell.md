@@ -14,9 +14,15 @@ The Java compiler will not be able to determine which version of the library it'
 
 Here is an example of ChatControl loading with HexNicks plugin on legacy server version, this is how a crash will appear in the game console:
 
+![a](https://i.imgur.com/w748GUm_d.webp?maxwidth=1520&fidelity=grand)
+
 Upon decompiling HexNicks, we found it shaded an outdated Adventure library without relocation. Java compiler has thus given ChatControl the outdated library to use, leading to its crash:
 
+![b](https://i.imgur.com/dzuun33.png)
+
 Here is an example of DiscordSRV, a well-made plugin shading the Adventure library in a relocated package, meaning ChatControl will properly use the official version of the library and Java knows that it should only serve DiscordSRV the library it ships with:
+
+![c](https://i.imgur.com/CzTh5kF.png)
 
 ## The solution is simple
 
