@@ -2,7 +2,7 @@ Your Minecraft server comes with many utility libraries. Some plugin developers 
 
 For example, the Adventure library is shipped since Paper 1.16 in the server jar. Its Java package, the unique location, is "net.kyori.adventure". 
 
-## Shading a library in your jar
+## Shading a library in a plugin's jar
 
 When you're developing a plugin, there's no need to include Adventure if you only plan to support Paper 1.16. However, should you wish to support Spigot, or legacy Minecraft versions, you need to bundle the library in your jar.
 
@@ -16,13 +16,13 @@ Here is an example of ChatControl loading with HexNicks plugin on legacy server 
 
 ![a](https://i.imgur.com/w748GUm_d.webp?maxwidth=1520&fidelity=grand)
 
-Upon decompiling HexNicks, we found it shaded an outdated Adventure library without relocation. Java compiler has thus given ChatControl the outdated library to use, leading to its crash:
+Upon decompiling HexNicks, we found it shaded an outdated Adventure library without relocation (the path "net.kyori.adventure" should have been changed). Java compiler has thus given ChatControl the outdated library to use, leading to its crash:
 
-![b](https://i.imgur.com/dzuun33.png)
+![b](https://i.imgur.com/5FB4PlM.png)
 
 Here is an example of DiscordSRV, a well-made plugin shading the Adventure library in a relocated package, meaning ChatControl will properly use the official version of the library and Java knows that it should only serve DiscordSRV the library it ships with:
 
-![c](https://i.imgur.com/CzTh5kF.png)
+![c](https://i.imgur.com/ysgDNIB.png)
 
 ## The solution is simple
 
