@@ -10,6 +10,7 @@
 * [Getting Help The Right Way](Getting-Help-The-Right-Way)
 * [Use Right Encoding](Use-Right-Encoding)
 * [Useful Links](Useful-Links)
+* [JAR Hell](JAR-hell)
 
 **Basics**
 * [Commands](Commands)
