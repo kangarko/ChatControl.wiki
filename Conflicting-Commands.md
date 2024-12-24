@@ -9,6 +9,7 @@ To resolve this, you can:
 * Use the command namespacing (e.g. ``/PluginName:Command``)
 > For example, chatcontrol commands follow this syntax:<br>
 > ``/chatcontrol:Command``, such as ``/chatcontrol:msg`` etc<br>
+
 **This ensures the desired version of the command is used.**
 <br><br> 
 
