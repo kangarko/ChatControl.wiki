@@ -1,3 +1,11 @@
+## Known broken plugins:
+
+* HexNicks
+
+This is an error they need to fix, as explained below.
+
+<hr>
+
 Your Minecraft server comes with many utility libraries. Some plugin developers use them in writing their plugins, however they include them in their plugin jar in a wrong way, causing conflicts.
 
 For example, the Adventure library is shipped since Paper 1.16 in the server jar. Its Java package, the unique location, is "net.kyori.adventure". 
