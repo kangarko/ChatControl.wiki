@@ -8,14 +8,14 @@ To resolve this, you can:
 * Adjust plugin configurations to rename or prioritise commands.
 * Use the command namespacing (e.g. ``/PluginName:Command``)
 > Typically it follows this syntax, however, due to how ChatControl registers commands this syntax is slightly different.<br>
-> For ChatControl, the syntax is as follows ``/FirstCommandAlias:Command``<br><br>
+> For ChatControl, the syntax is as follows ``/chatcontrol:Command``<br><br>
 > **For Example, this is my settings for Private Messages**
 > ```yml
 >  # The tell command aliases.
 >  # EDIT AS YOU WISH BUT THERE MUST BE AT LEAST ONE ALIAS
 >  Tell_Aliases: [tell, w, m, t, pm, message, msg, whisper]
 >```
-> Which means the ``command namespacing`` will follow this syntax ``/tell:tell``, ``/tell:w``, ``/tell:m`` etc
+> Which means the ``command namespacing`` will follow this syntax ``/chatcontrol:tell`` etc
 
 **This ensures the desired version of the command is used.**
 <br><br> 
@@ -36,14 +36,14 @@ Open ``/plugins/ChatControlRed/settings.yml``, this will help you work out the `
 ```
 Based on these settings, the ``command namespacing`` will follow this syntax:
 ```
-/tell:tell
-/tell:w
-/tell:m
-/tell:t
-/tell:pm
-/tell:message
-/tell:msg
-/tell:whisper
+/chatcontrol:tell
+/chatcontrol:w
+/chatcontrol:m
+/chatcontrol:t
+/chatcontrol:pm
+/chatcontrol:message
+/chatcontrol:msg
+/chatcontrol:whisper
 ```
 <br><br>
 ## Step 2. Open ``commands.yml`` File
@@ -57,21 +57,21 @@ Once you have opened the file add the "command alias" under ``aliases``, then be
 ```yml
 aliases:
   tell:
-  - tell:tell $1-
+  - chatcontrol:tell $1-
   w:
-  - tell:w $1-
+  - chatcontrol:w $1-
   m:
-  - tell:m $1-
+  - chatcontrol:m $1-
   t:
-  - tell:t $1-
+  - chatcontrol:t $1-
   pm:
-  - tell:pm $1-
+  - chatcontrol:pm $1-
   message:
-  - tell:message $1-
+  - chatcontrol:message $1-
   msg:
-  - tell:msg $1-
+  - chatcontrol:msg $1-
   whisper:
-  - tell:whisper $1-
+  - chatcontrol:whisper $1-
 ```
 <br><br>
 ## Step 4. Restart The Server
