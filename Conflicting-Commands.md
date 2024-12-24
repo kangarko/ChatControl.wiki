@@ -7,16 +7,8 @@ To resolve this, you can:
 * Override vanilla commands in ``commands.yml`` or with command management plugins.
 * Adjust plugin configurations to rename or prioritise commands.
 * Use the command namespacing (e.g. ``/PluginName:Command``)
-> Typically it follows this syntax, however, due to how ChatControl registers commands this syntax is slightly different.<br>
-> For ChatControl, the syntax is as follows ``/chatcontrol:Command``<br><br>
-> **For Example, this is my settings for Private Messages**
-> ```yml
->  # The tell command aliases.
->  # EDIT AS YOU WISH BUT THERE MUST BE AT LEAST ONE ALIAS
->  Tell_Aliases: [tell, w, m, t, pm, message, msg, whisper]
->```
-> Which means the ``command namespacing`` will follow this syntax ``/chatcontrol:tell`` etc
-
+> For example, chatcontrol commands follow this syntax:<br>
+> ``/chatcontrol:Command``, such as ``/chatcontrol:msg`` etc<br>
 **This ensures the desired version of the command is used.**
 <br><br> 
 
