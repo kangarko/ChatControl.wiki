@@ -47,8 +47,12 @@ The only mandatory part option. Specifies what message this part prints to chat 
 #### "Sender_Permission"
 Optional permission that the message sender must have, for this part to be shown to players.
 
-#### "Receiver_Permission"
-Permission that makes the part only show to the receivers having it, regardless if the sender has it or not. Useful for showing administrators extra message information.
+#### "Sender_Variable"
+Syntax is: "Sender_Variable: {placeholder} value" or you can prefix the value with "!" to negate it.
+
+This will only show the format part if the variable parsed for the message sender equals the given value.
+
+For example: "Sender_Variable: {player_gamemode} creative" or "Sender_Variable: {player_gamemode} !creative".
 
 #### "Sender_Condition"
 A JavaScript script that must return true (boolean) for this part to show. You can use "player" variable in the script to get Bukkit Player class as the sender.
@@ -57,8 +61,18 @@ You can use variables inside that condition, but you must make the script return
 
 See chat.yml format for examples.
 
+WARNING: Parsing JavaScript imposes a performance penalty.
+
+#### "Receiver_Permission"
+Permission that makes the part only show to the receivers having it, regardless if the sender has it or not. Useful for showing administrators extra message information.
+
+#### "Receiver_Variable"
+See "Sender_Variable" above but the variable is parsed against every receiver.
+
 #### "Receiver_Condition"
-Works like sender condition but is evaluated against every receiver and so the "player" variable will change for every receiver.
+Works like sender condition but is evaluated against every receiver and so the "player" variable will change for every receiver. 
+
+WARNING: Parsing JavaScript imposes a performance penalty, especially if it's compiled for every message receiver.
 
 #### "Hover"
 Simple list of texts to show when hovering over this part with mouse.
