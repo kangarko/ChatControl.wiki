@@ -1,31 +1,20 @@
-Want to change messages like "Wait (x) seconds before chatting again" in antispam, in" /chc announce" and many, many more? Welcome to localization.
-
-ChatControl speaks your language! We offer plenty of world's languages that will translate the vast majority of plugin's messages to your language, or to what you choose yourself.
-
-**Video tutorial below, click the image to watch:**
-
-[![Video tutorial](https://i.imgur.com/yi8jNco.png)](https://www.youtube.com/watch?v=19B1C2UxDfY "Click to Watch!")
+Here, you'll learn how to change messages like "Wait (x) seconds before chatting again" in antispam, in" /chc announce" and many, many more.
 
 **Important: Some messages cannot be reloaded, you have to do a clean restart.**
 
-## Available Localizations
-For up-to-date information about what languages we support, please see the Locale key in `settings.yml`.
+## Listing and changing a localization
+For a list of languages we support natively, see the `Locale` key in `settings.yml`.
 
-## Changing A Localization
-By default, the localization is set to English (_en_). To change this, edit the Locale key in `settings.yml` file to one of the available localizations described in the comments above the key.
+## Custom localization
+1. Type **/chc dumplocale** in the game. We will generate a lang/en_US.json file (or whatever language you used in the `Locale` key in `settings.yml`.
+2. Edit the file to your liking. Set a message to "none" to hide it if an empty value does not work.
+3. If a new version of the plugin adds more lang keys, simply re-run the command again to update your disk file. We will default to the embedded lang file in our plugin jar if a key is missing.
 
-![Localization file](https://i.imgur.com/dD0keZ1.png)
+## Tips
 
-## Making Your Own Localization
-Customizing any message is as simple as opening the localization/ folder and then editing the messages_X.yml file, where X represents the Locale key from `settings.yml`, such as messages_en.yml. Simply make direct changes to that file and you're good!
+### Using the right encoding
+Make sure you save the language file in UTF-8 encoding. See [Encoding](https://github.com/kangarko/ChatControl-Red/wiki/Use-Right-Encoding) for a tutorial.
 
-> Before you edit your localization, check the [Encoding](https://github.com/kangarko/ChatControl-Red/wiki/Use-Right-Encoding) article to prevent losing your messages.
+### Removing prefixes such as [X] or [!]
 
-## Customizing /channel or /chc
-To customize /channel, edit the Channels section in your locale file. You can also set Use_Alternative_Header to true in the same section and then edit the "Header_Alternative" and "Header_Alternative_Channel" keys.
-
-To customize /chc, edit Commands section in your locale file. You can also set Use_Alternative_Header to true in the same section at the bottom and then edit the "Alternative_Header" key to completely change your /chc command output.
-
-## Removing prefixes such as [X] or [!]
-
-You can either remove them completely in the Prefix section of your localization file, or prepend messages that should not have them added with "@noprefix" such as [this example](https://i.imgur.com/3xkIOfS.png).
+You can either remove them completely in language file (search for "prefix-"), or prepend messages that should not have them added with "@noprefix" such as [this example](https://i.imgur.com/3xkIOfS.png).
