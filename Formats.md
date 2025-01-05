@@ -66,11 +66,17 @@ WARNING: Parsing JavaScript imposes a performance penalty.
 #### "Receiver_Permission"
 Permission that makes the part only show to the receivers having it, regardless if the sender has it or not. Useful for showing administrators extra message information.
 
+You can use {sender_name} and {channel_name} variables which are replaced before this condition is evaluated. See [Variables](https://github.com/kangarko/ChatControl-Red/wiki/Variables#placeholderapi-syntax) article for examples.
+
 #### "Receiver_Variable"
 See "Sender_Variable" above but the variable is parsed against every receiver.
 
+You can use {sender_name} and {channel_name} variables which are replaced before this condition is evaluated. See [Variables](https://github.com/kangarko/ChatControl-Red/wiki/Variables#placeholderapi-syntax) article for examples.
+
 #### "Receiver_Condition"
 Works like sender condition but is evaluated against every receiver and so the "player" variable will change for every receiver. 
+
+You can use {sender_name} and {channel_name} variables which are replaced before this condition is evaluated. See [Variables](https://github.com/kangarko/ChatControl-Red/wiki/Variables#placeholderapi-syntax) article for examples.
 
 WARNING: Parsing JavaScript imposes a performance penalty, especially if it's compiled for every message receiver.
 
