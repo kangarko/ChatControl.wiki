@@ -38,11 +38,6 @@ The "This message is not secure" is Microsoft's way of misinformation to get as 
 See this issue for a tutorial by @iRollNeed: https://github.com/kangarko/ChatControl-Red/issues/2880#issuecomment-2513653251
 <br><br>
 
-### Gradients
-We do not support gradients for players to type in their chat messages for now, however, here is how to use gradients in your chat format in formats/ folder:
-![a](https://i.imgur.com/wwpcq9D.png)
-<br><br>
-
 ### Essentials / CMI nicks won't work
 Set Tag.Backward_Compatible to true in settings.yml.
 <br><br>
@@ -56,11 +51,7 @@ You must use {chat_color} and {chat_decoration} in your formats to apply chat co
 <br><br>
  
 ### How to use HEX colors (Minecraft 1.16+)?
-Simply use the following syntax: `#123456` anywhere as you would with `&c` color codes. Click [here](https://htmlcolorcodes.com/) for a cool RGB color generator.
-<br><br>
-
-### I am unable to remove individual chat messages with latest ProtocolLib dev builds
-Since [build #548](https://ci.dmulloy2.net/job/ProtocolLib/548/) ProtocolLib seems to have done major changes to the way they handle packets, which tends to break other plugins' features that are based on ProtocolLib. We advise you to stay with the latest stable version available on spigot to avoid such issues.
+Use MiniMessage syntax such as `<#123456>`. Legacy colors like `&c` are still supported. Click [here](https://htmlcolorcodes.com/) for a cool RGB color generator.
 <br><br>
 
 ### How to edit "Goal Reached" for Toast notifications?
@@ -157,10 +148,14 @@ Edit these messages in localization/messages_en.yml. See [Localization](Localiza
 Open rules/global.rs, find "ignore string minecraft:|youtube.com|imgur.com" line and simply put "|yourdomain.com" at the end of it. You can separate multiple domains to ignore with "|".
 <br><br>
 
-### My URL / domains are broken / Ad filter doesn't work, all dots are removed! (Example: www.google.com becomes www google com)
-1. This change is not coming from ChatControl. Essentials is known to do that, try adding your players `essentials.chat.url` and `essentials.msg.url` permissions
+### My URL / domains are broken / not clickable / Ad filter doesn't work, all dots are removed! (Example: www.google.com becomes www google com)
+1. If you have Essentials, try adding your players `essentials.chat.url` and `essentials.msg.url` permissions
 2. Make sure you don't use "Suggest_Command" in your format part as this is known to break links.
-3. Alternativelly, this can be fixed by adding " &r" after the URL. So it ends up looking like this: ``https://mineacademy.org/ &r``
+3. Since ChatControl 11, you need to use MiniMessage syntax to make links clickable in rules or formats such as `<click:open_url:'https://google.com'>https://google.com</click>`
+4. For chat, turn Make_Chat_Links_Clickable option in settings.yml to true to make links clickable automatically.
+
+Use https://webui.advntr.dev/ for help.
+
 ### Rules, channels or chat don't show or show when not supposed to (Towny/Factions/Plot Squared, ...)
 Please see [this](Listener-Priorities) article on how to fix it.
 <br><br>
