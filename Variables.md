@@ -129,35 +129,35 @@ The variable below will properly parse the eternal tags for the sending player, 
 
 ## PlaceholderAPI-Compatible Variables
 
-The variables below can be used with the PlaceholderAPI plugin anywhere, or, remove "chatcontrolred" from them to use them in our plugin.
+The variables below can be used with the PlaceholderAPI plugin anywhere, or, remove "chatcontrol" from them to use them in our plugin.
 
 > Important! Always use {syntax} and NOT %syntax%. We have dropped supporting %syntax% in ChatControl 11 due to 2x slower performance since we had to parse variables 2x.
 
 | Variable Name | Description |
 |---|---|
-| {chatcontrolred_label_channel} | The first command alias that triggers channel command, such as "/channel". This is set in settings.yml.  |
-| {chatcontrolred_label_ignore} | The first command alias that triggers ignore command. |
-| {chatcontrolred_label_mail} | The first command alias that triggers mail command. |
-| {chatcontrolred_label_me} | The first command alias that triggers me command. |
-| {chatcontrolred_label_mute} | The first command alias that triggers mute command. |
-| {chatcontrolred_label_motd} | The first command alias that triggers motd command. |
-| {chatcontrolred_label_tag} | The first command alias that triggers tag command. |
-| {chatcontrolred_label_reply} | The first command alias that triggers reply command. |
-| {chatcontrolred_label_spy} | The first command alias that triggers spy command. |
-| {chatcontrolred_label_tell} | The first command alias that triggers tell command. |
-| {chatcontrolred_label_toggle} | The first command alias that triggers toggle command. |
-| `{chatcontrolred_player_is_spying_<channel>}` | Returns "true" or "false" if the player is spying the given channel. |
-| `{chatcontrolred_player_is_spying_<mode>}` | Returns "true" or "false" if the player is spying the given mode. Modes available: `chat`, `command`, `private_message`, `mail`, `sign`, `book` and `anvil`. |
-| `{chatcontrolred_player_in_channel_<channel>}` | Returns "true" or "false" if the player is in the given channel. |
-| {chatcontrolred_channel} | Returns the player's current channel he's writing into. |
-| `{chatcontrolred_player_channel_mode_<channel>}` | Returns the channel mode ("read" or "write") or "none" if player has no such channel. |
-| {chatcontrolred_player_nick} | Return player's nick, or player's name if not set. |
-| {chatcontrolred_player_prefix} | Return player's prefix set with /tag, or "" if not set. | 
-| {chatcontrolred_player_suffix} | Return player's suffix set with /tag, or "" if not set. |
-| {chatcontrolred_reply_target} | Returns "none" or the /reply player if any. |
-| {chatcontrolred_player_newcomer} | Returns "true" or "false" whether or not the player is newcomer. Newcomer limits are set in settings.yml. |
-| `{chatcontrolred_is_ignoring_<mode>}` | Returns "true" or "false" if the player is ignoring the given mode via /toggle command. Modes available: `mail`, `announcement`, `me`, `pm`, `chat`, `soundnotify`.  |
-| `{chatcontrolred_data_<key>}` | Returns a custom variable. This is set in rules with data-related operators, see [Rules](Rules). See rules/chat.rs for example (search for @bot name demo rule). |
+| {chatcontrol_label_channel} | The first command alias that triggers channel command, such as "/channel". This is set in settings.yml.  |
+| {chatcontrol_label_ignore} | The first command alias that triggers ignore command. |
+| {chatcontrol_label_mail} | The first command alias that triggers mail command. |
+| {chatcontrol_label_me} | The first command alias that triggers me command. |
+| {chatcontrol_label_mute} | The first command alias that triggers mute command. |
+| {chatcontrol_label_motd} | The first command alias that triggers motd command. |
+| {chatcontrol_label_tag} | The first command alias that triggers tag command. |
+| {chatcontrol_label_reply} | The first command alias that triggers reply command. |
+| {chatcontrol_label_spy} | The first command alias that triggers spy command. |
+| {chatcontrol_label_tell} | The first command alias that triggers tell command. |
+| {chatcontrol_label_toggle} | The first command alias that triggers toggle command. |
+| `{chatcontrol_player_is_spying_<channel>}` | Returns "true" or "false" if the player is spying the given channel. |
+| `{chatcontrol_player_is_spying_<mode>}` | Returns "true" or "false" if the player is spying the given mode. Modes available: `chat`, `command`, `private_message`, `mail`, `sign`, `book` and `anvil`. |
+| `{chatcontrol_player_in_channel_<channel>}` | Returns "true" or "false" if the player is in the given channel. |
+| {chatcontrol_channel} | Returns the player's current channel he's writing into. |
+| `{chatcontrol_player_channel_mode_<channel>}` | Returns the channel mode ("read" or "write") or "none" if player has no such channel. |
+| {chatcontrol_player_nick} | Return player's nick, or player's name if not set. |
+| {chatcontrol_player_prefix} | Return player's prefix set with /tag, or "" if not set. | 
+| {chatcontrol_player_suffix} | Return player's suffix set with /tag, or "" if not set. |
+| {chatcontrol_reply_target} | Returns "none" or the /reply player if any. |
+| {chatcontrol_player_newcomer} | Returns "true" or "false" whether or not the player is newcomer. Newcomer limits are set in settings.yml. |
+| `{chatcontrol_is_ignoring_<mode>}` | Returns "true" or "false" if the player is ignoring the given mode via /toggle command. Modes available: `mail`, `announcement`, `me`, `pm`, `chat`, `soundnotify`.  |
+| `{chatcontrol_data_<key>}` | Returns a custom variable. This is set in rules with data-related operators, see [Rules](Rules). See rules/chat.rs for example (search for @bot name demo rule). |
 
 ## The '+' Plus Letter And Trailing Space Removal
 
