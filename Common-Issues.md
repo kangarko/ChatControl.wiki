@@ -151,10 +151,8 @@ Open rules/global.rs, find "ignore string minecraft:|youtube.com|imgur.com" line
 ### My URL / domains are broken / not clickable / Ad filter doesn't work, all dots are removed! (Example: www.google.com becomes www google com)
 1. If you have Essentials, try adding your players `essentials.chat.url` and `essentials.msg.url` permissions
 2. Make sure you don't use "Suggest_Command" in your format part as this is known to break links.
-3. Since ChatControl 11, you need to use MiniMessage syntax to make links clickable in rules or formats such as `<click:open_url:'https://google.com'>https://google.com</click>`
+3. Since ChatControl 11, you need to use MiniMessage syntax to make links clickable in rules or formats such as `<click:open_url:'https://google.com'>https://google.com</click>`. Use https://webui.advntr.dev/ for help.
 4. For chat, turn Make_Chat_Links_Clickable option in settings.yml to true to make links clickable automatically.
-
-Use https://webui.advntr.dev/ for help.
 
 ### Rules, channels or chat don't show or show when not supposed to (Towny/Factions/Plot Squared, ...)
 Please see [this](Listener-Priorities) article on how to fix it.
