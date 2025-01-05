@@ -1,12 +1,12 @@
 A variable (placeholder) is a message in brackets `{}`, which is replaced by the actual data. Example: {player} is replaced with the player name. ChatControl supports thousands of placeholders and you can even create your own ones!
 
-> PLACEHOLDER API: Use the `{syntax}` as the `%syntax%` syntax is unsupported to avoid double-parsing and performance dragging, see note below. You also will need to prefix the variable with the plugin's name, i.e. {origin_origin} if using the Origins plugin because just {origin} will NOT work.
+#### **PlaceholderAPI**: Use the `{syntax}` as the `%syntax%` syntax is unsupported to avoid double-parsing and performance dragging, see note below. You also will need to prefix the variable with the plugin's name, i.e. {origin_origin} if using the Origins plugin because just {origin} will NOT work.
 
-> LUCKPERMS: When using LuckPerms, to avoid double prefixes, we suggest you use {luckperms_prefix} from PlaceholderAPI plugin instead of {player_prefix} from Vault.
+#### **LuckPerms**: When using LuckPerms, to avoid double prefixes, we suggest you use {luckperms_prefix} from PlaceholderAPI plugin instead of {player_prefix} from Vault.
 
 For a tutorial on variables in variables/ folder, see [JavaScript Variables](JavaScript-Variables).
 
-> TIP: Use "/chc info variable <message>" to test different variables in a demo message.
+#### **TIP**: Use "/chc info variable <message>" to test different variables in a demo message.
 
 **Warning:** We may lowercase placeholders for performance reasons. If your PlaceholderAPI contains a variable with Uppercased Letters that doesn't work, try writing it in all lower space: Such as {VotingPlugin_alltimetotal} to {votingplugin_alltimetotal}
 
