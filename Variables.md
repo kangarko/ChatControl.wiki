@@ -105,6 +105,30 @@ Sometimes we provide more variables than the ones above, such as {message} when 
 | {prefix_announce} | Return the announce prefix from your localization. |
 | {data_X} | Returns a custom variable. This is set in rules with data-related operators, see [Rules](Rules). See rules/chat.rs for example (search for @bot name demo rule). |
 
+## PlaceholderAPI Syntax
+
+Starting ChatControl 11, always use the {syntax} in your variables, even in extensions requiring %syntax%.
+
+### Using **ParseOther** extension
+
+The key Receiver_Condition inside the same-land format part will, thanks to {sender_name} already being parsed in a Format, replace the land's name where the sender is standing and evaluate it with the land's name where the receiver is standing, and print it in the chat for the receiver of the chat message if both are equal.
+
+```yaml
+same-land:
+    Receiver_Condition: "'{parseother_{{sender_name}}_{lands_land_name_plain_here}}' == '{lands_land_name_plain_here}'"
+    Message: "&8[&c{lands_land_name_plain_here}&8] "
+```
+
+
+### Using **ChangeOutput** extension
+
+The variable below will properly parse the eternal tags for the sending player, and print the tag or "&8None Active" if the player has no tag.
+
+`{changeoutput_contains_input:{eternaltags_active}_matcher:true_ifmatch:{eternaltags_tag}_else:&8None Active+}`
+
+
+
+
 ## PlaceholderAPI-Compatible Variables
 
 The variables below can be used with the PlaceholderAPI plugin anywhere, or, remove "chatcontrolred" from them to use them in our plugin.
