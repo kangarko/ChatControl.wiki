@@ -621,6 +621,15 @@ Example:
 ignore discord
 ````
 
+#### `ignore muted`
+Do not apply the rule if the sender of the message is muted either from ChatControl, LiteBans, Essentials or CMI.
+
+Example:
+
+````
+ignore muted
+````
+
 #### `require discord`
 Only apply the rule if the sender of the message is coming from Discord.
 
