@@ -19,16 +19,16 @@ aliases:
 <br>
 
 ### First example
-In the first `/staffchat` command, this command has no real command anywhere so we route to it using our /dummy command that does nothing. This is useful when you want ChatControl to manage how that command functions. See below for an example of command.rs rules you could use to do this.
+In the first example, `/staffchat` command, uses "/dummy" which is a registered command by ChatControl that does nothing. This is useful when you want ChatControl to manage how that command functions using rules. See below for an example of how you could do this. 
 <br><br>
 
 ### Second example
-In the second, we simply redirect typing `/adminchat` to `/channel send admin <message>` <br>
+In the second example, we simply redirect typing `/adminchat` to `/channel send admin <message>` <br>
 Nothing more is needed unless you wish for ChatControl to manage this command. <br>
 To add rules for this command, go to this location: ``/plugins/ChatControl/rules/command.rs`` <br>
 <br><br>
 
-### Reference for how you could set up "/staffchat" in Chatcontrol. <br>
+### Reference for how you could set up "/staffchat" using ChatControl rules. <br>
 The following needs to be added here ``/plugins/ChatControl/rules/command.rs`` <br>
 This allows ChatControl to manage how this command functions.<br>
 ```
@@ -52,7 +52,7 @@ then deny
 ```
 
 Note: Due to the ``then deny`` operator, the alias in ``commands.yml`` won't ever execute the command you put in ``commands.yml``.<br>
-However this is not needed if using the "/dummy" command provided by ChatControl.<br>
+However, this is not needed if using the "/dummy" command provided by ChatControl.<br><br>
 **Failure to add ``then deny`` will result in the command from ``commands.yml`` also being executed.**
 <br><br><br>
 
