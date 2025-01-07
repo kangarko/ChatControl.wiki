@@ -10,40 +10,49 @@ command-block-overrides: []
 ignore-vanilla-permissions: false
 aliases:
   # First example
-  my-custom-command-i-made-in-rules:
+  staffchat:
   - dummy $1-
   # Second example
   adminchat:
   - channel send admin $1-
 ```
+<br>
 
-In the first "my-custom-command-i-made-in-rules" command, this command has no real command anywhere so we route to it using our /dummy command that does nothing.
+### First example
+In the first `/staffchat` command, this command has no real command anywhere so we route to it using our /dummy command that does nothing. This is useful when you want ChatControl to manage how that command functions. See below for an example of command.rs rules you could use to do this.
+<br><br>
 
-In the second, we simply redirect typing `/adminchat` to `/channel send admin <message>`
+### Second example
+In the second, we simply redirect typing `/adminchat` to `/channel send admin <message>` <br>
+Nothing more is needed unless you wish for ChatControl to manage this command. <br>
+To add rules for this command, go to this location: ``/plugins/ChatControl/rules/command.rs`` <br>
+<br><br>
 
-Here is the rule for the /adminchat command for your reference:
-
+### Reference for how you could set up "/staffchat" in Chatcontrol. <br>
+The following needs to be added here ``/plugins/ChatControl/rules/command.rs`` <br>
+This allows ChatControl to manage how this command functions.<br>
 ```
-# This rule only executes when the player 
-# is not in the admin channel for reading.
-match ^[/]adminchat\b
+# If the user is WRITING in the STANDARD channel, this rule
+# will switch the user to the STAFF channel.
+match ^[/]staffchat\b
 dont verbose
 then warn {prefix_success} You are now writing to the admin channel.
-ignore channel admin write
+ignore channel staff write
 then command channel join admin write
 then deny
 
-# This rule only executes when the player
-# is in the admin channel for writing.
-match ^[/]adminchat\b
+# If user is WRITING in the STAFF channel, this rule
+# will switch the user to the STANDARD channel.
+match ^[/]staffchat\b
 dont verbose
 then warn {prefix_success} You are no longer writing to the admin channel.
-require channel admin write
+require channel staff write
 then command channel join standard write
 then deny
 ```
 
 Note: Due to the ``then deny`` operator, the alias in ``commands.yml`` won't ever execute the command you put in ``commands.yml``.<br>
+However this is not needed if using the "/dummy" command provided by ChatControl.<br>
 **Failure to add ``then deny`` will result in the command from ``commands.yml`` also being executed.**
 <br><br><br>
 
