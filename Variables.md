@@ -152,6 +152,7 @@ The variables below can be used with the PlaceholderAPI plugin anywhere, or, rem
 | {chatcontrol_channel} | Returns the player's current channel he's writing into. |
 | `{chatcontrol_player_channel_mode_<channel>}` | Returns the channel mode ("read" or "write") or "none" if player has no such channel. |
 | {chatcontrol_player_nick} | Return player's nick, or player's name if not set. |
+| {chatcontrol_player_nick_section} | Return player's nick using § colors, or player's name if not set. Useful for third party plugins not supporting MiniMessage format, fixes their otherwise broken hex and gradient rendering. |
 | {chatcontrol_player_prefix} | Return player's prefix set with /tag, or "" if not set. | 
 | {chatcontrol_player_suffix} | Return player's suffix set with /tag, or "" if not set. |
 | {chatcontrol_reply_target} | Returns "none" or the /reply player if any. |
