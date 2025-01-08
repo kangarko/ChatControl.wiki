@@ -154,7 +154,9 @@ The variables below can be used with the PlaceholderAPI plugin anywhere, or, rem
 | {chatcontrol_player_nick} | Return player's nick, or player's name if not set. |
 | {chatcontrol_player_nick_section} | Return player's nick using § colors, or player's name if not set. Useful for third party plugins not supporting MiniMessage format, fixes their otherwise broken hex and gradient rendering. |
 | {chatcontrol_player_prefix} | Return player's prefix set with /tag, or "" if not set. | 
+| {chatcontrol_player_prefix_section} | Similar to the one above, see {chatcontrol_player_nick_section} for what _section does. | 
 | {chatcontrol_player_suffix} | Return player's suffix set with /tag, or "" if not set. |
+| {chatcontrol_player_suffix_section} | Similar to the one above, see {chatcontrol_player_nick_section} for what _section does. | 
 | {chatcontrol_reply_target} | Returns "none" or the /reply player if any. |
 | {chatcontrol_player_newcomer} | Returns "true" or "false" whether or not the player is newcomer. Newcomer limits are set in settings.yml. |
 | `{chatcontrol_is_ignoring_<mode>}` | Returns "true" or "false" if the player is ignoring the given mode via /toggle command. Modes available: `mail`, `announcement`, `me`, `pm`, `chat`, `soundnotify`.  |
