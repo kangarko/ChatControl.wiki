@@ -222,7 +222,7 @@ public final class Permissions {
 		@Permission("Allow players use & colors in chat. Append color name at the end such as red.")
 		public static final String COLOR = "chatcontrol.color.";
 
-		@Permission("Allow players use minimessage actions in chat such as click, hover etc. Can be exploited. Supported actions: hover, click, insertion rainbow, and font")
+		@Permission("Allow players use MiniMessage tags with actions in chat such as <click>, <hover> tags etc. Warning: Those tags can be exploited. Supported actions: hover, click, insertion, rainbow, and font")
 		public static final String ACTION = "chatcontrol.action.";
 
 		@Permission("Allow players use hex colors in chat. Append color at the end such as ccffdd without #.")
