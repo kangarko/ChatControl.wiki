@@ -28,7 +28,7 @@ MySQL or MariaDB with "utf8mb4" charset (use utf8mb4_unicode_520_ci) otherwise i
 | Thermos/Cauldron 1.7.10 | Support with limitations due to missing APIs. |
 
 ## Minecraft Version
-You can run ChatControl on the following Minecraft versions below. Please note that the `x` stands for any sub-version, for example, 1.21 or 1.21.1.
+You can run ChatControl on the following Minecraft versions below. Please note that the `x` stands for any sub-version.
 
 > Many issues are often caused by incompatible other plugins such as ProtocolLib and not by your Minecraft version. Make sure all dependencies are up-to-date. We reserve the right to close tickets with startup log with errors from other plugins since they might interfere.
 
