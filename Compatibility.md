@@ -1,8 +1,8 @@
 
-## Incompatibilities
+## Known Incompatibilities
 
-* Due to how Bukkit handles chat event, our channel formatting might be incompatible with plugins like InteractiveChat, DeluxeChat or other chat plugins. Use our system or theirs, not both. You can keep using ChatControl without channel formatter just fine.
-* CMI: Open chat.yml, set both ModifyChatFormat and ClickHoverMessages to false to prevent duplicated messages when using channels.
+* **CMI**: Open their chat.yml, set both ModifyChatFormat and ClickHoverMessages to false to prevent duplicated messages when using channels.
+* **InteractiveChat**: Open their config.yml, remove "#([0-9a-fA-F])([0-9a-fA-F])([0-9a-fA-F])([0-9a-fA-F])([0-9a-fA-F])([0-9a-fA-F])" from Settings.FormattingTags.AdditionalRGBFormats list (or set the key to [] to empty list).
 * Fixing most issues can be done by adjusting your [Listener Priorities](Listener-Priorities).
 
 ## Java
