@@ -28,10 +28,12 @@ Many places you can simply put `<center>` in front of a message to make it autom
 
 You can also prefix your messages using one of the prefixes above to send it through the following means:
 
-* Action Bar (MC 1.8.8+)
-* Boss Bar (MC 1.9+)
-* Toast (MC 1.12+)
-* Title (MC 1.7.10+) - to send title and subtitle, split the message with "|"
+* Action Bar (MC 1.8.8+) prefixing your message with `<actionbar>`
+* Boss Bar (MC 1.9+) prefixing your message with `<bossbar>`
+* Toast (MC 1.12+) prefixing your message with `<toast>`
+* Title (MC 1.7.10+) - prefixing your message with `<title>`. To send title and subtitle, split the message with "|"
+
+At this time, further customizations such as boss bar color/style, toast icon or title speeds are not available.
 
 ## Image Message
 Currently, if you drop png or jpg images to your images/ folder in ChatControl, you can show them using "/chc announce image" command. Combining this with the | letter to make multiline message, you can end up with excellent messages like these:
