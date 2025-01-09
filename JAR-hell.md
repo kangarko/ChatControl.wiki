@@ -1,11 +1,3 @@
-## Known broken plugins:
-
-* HexNicks
-
-This is an error they need to fix, as explained below.
-
-<hr>
-
 Your Minecraft server comes with many utility libraries. Some plugin developers use them in writing their plugins, however they include them in their plugin jar in a wrong way, causing conflicts.
 
 For example, the Adventure library is shipped since Paper 1.16 in the server jar. Its Java package, the unique location, is "net.kyori.adventure". 
@@ -25,6 +17,8 @@ Here is an example of ChatControl loading with HexNicks plugin on legacy server 
 ![a](https://i.imgur.com/w748GUm_d.webp?maxwidth=1520&fidelity=grand)
 
 Upon decompiling HexNicks, we found it shaded an outdated Adventure library without relocation (the path "net.kyori.adventure" should have been changed). Java compiler has thus given ChatControl the outdated library to use, leading to its crash:
+
+**UPDATE**: The issue appears to have been resolved in the most recent versions of HexNicks.
 
 ![b](https://i.imgur.com/5FB4PlM.png)
 
