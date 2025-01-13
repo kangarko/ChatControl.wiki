@@ -24,7 +24,12 @@ If you're getting "Specified key was too long; max key length is 767 bytes" or a
 ***
 <br><br>
 
-# Chat
+### 1.19+: I'm getting "Chat validation error"
+To solve the error below, set enforce-secure-profile to false in server.properties while the server is stopped.
+
+![a](https://i.imgur.com/24QKeeB.png)
+
+
 ### 1.19+: Chat messages are not cancelled
 See https://github.com/kangarko/ChatControl-Red/wiki/Listener-Priorities#important-regarding-paper-119
 <br><br>
