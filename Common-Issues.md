@@ -57,6 +57,10 @@ You must use {chat_color} and {chat_decoration} in your formats to apply chat co
  
 ### How to use HEX colors (Minecraft 1.16+)?
 Use MiniMessage syntax such as `<#123456>`. Legacy colors like `&c` are still supported. Click [here](https://htmlcolorcodes.com/) for a cool RGB color generator.
+
+
+NB: In chat, since ChatControl 11, you must use the MiniMessage `<#132456>` syntax regardless of options in Performance.
+
 <br><br>
 
 ### How to edit "Goal Reached" for Toast notifications?
