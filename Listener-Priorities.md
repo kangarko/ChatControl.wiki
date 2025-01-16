@@ -11,6 +11,11 @@ Then, a plugin with higher priority can change it back, or even un-cancel it. Th
    5. HIGHEST
    6. MONITOR
 
+## NB: Make sure to restart the server (not reload) after each change.
+
+## NB: Minecraft 1.16+: If trying out priorities to resolve a plugin issue, try with and without the -MODERN prefix. 
+The -MODERN prefix will cause ChatControl to listen to another chat event, which is fired after the old chat event. Depending on which chat event your other plugin fires, we need to either check rules/format chat before or after, so you need to spend some time trying all priorities with and without the prefix.
+
 ### Example how priorities work:
 
 If we have three plugins enabled; one is a basic area protection plugin, one is a fancy plugin using signs, and another is a logging plugin. The protection plugin listens on Priority.LOWEST. It says they can't place blocks in this area, and cancels the event. 
