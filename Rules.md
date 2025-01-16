@@ -568,7 +568,19 @@ Example:
 
 ````
 ignore command /register|/reg|/r
+ignore command /r* # will match all /register /reg /r, anything starting with /r
 ````
+
+#### `require command <command>`
+Require the given command for the command rule. Use | to separate multiple labels.
+
+Example:
+
+````
+require command /register|/reg|/r
+require command /r* # will match all /register /reg /r, anything starting with /r
+````
+
 
 #### `ignore gamemode <survival/creative/adventure/spectate>`
 If sender has the given gamemode, the rule will not apply for him. You can use | to specify multiple gamemodes to ignore.
