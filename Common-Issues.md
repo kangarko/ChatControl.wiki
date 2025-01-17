@@ -21,20 +21,17 @@ Read this to save hours waiting for our reply and fix common issues yourself qui
 
 ***
 
-<br><br>
+# Chat
 
-### 1.19+: I'm getting "Chat validation error"
-To solve the error below, set enforce-secure-profile to false in server.properties while the server is stopped.
-
+### 1.19+: "Chat validation error"
 ![a](https://i.imgur.com/24QKeeB.png)
 
-
-### 1.19+: Chat messages are not cancelled
-See https://github.com/kangarko/ChatControl-Red/wiki/Listener-Priorities#important-regarding-paper-119
+Set `enforce-secure-profile` to `false` in `server.properties` while the server is stopped.
 <br><br>
 
 ### 1.19+: Chat reporting / "This message is not secure"
-Nope, Spigot and we send all messages as "system chat" so they cannot be reported. If, in the future this feature starts to work, we'll disable it with a config option to protect you privacy, sanity and freedom.
+We send all messages as "system chat" so they cannot be reported to protect you privacy, sanity and freedom.
+
 The "This message is not secure" is Microsoft's way of misinformation to get as many people as possible to enable their anti-feature and you can ignore it safely. There's no way a message can be edited (unless by our rules) if it is sent out through ChatControl Red.
 <br><br>
 
