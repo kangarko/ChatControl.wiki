@@ -8,12 +8,16 @@ Read this to save hours waiting for our reply and fix common issues yourself qui
 ***
 
 # Known issues
+
 ## BungeeCord Known Issues
 - Using `<lang>`, `<font>` and `<selector>` will disconnect modern clients. This was reported when the backend server was 1.8.8 running ViaVersion.
 # Critical Issues
+
 ### MySQL database failure
-If you're on Minecraft 1.8.8 or anything that's not the latest one, your server may have outdated database driver. MySQL 8.0 thus won't work. Use MariaDB instead. Minecraft 1.8.8 is confirmed to work with MariaDB but breaks with MySQL 8.0. Minecraft 1.17 and higher works with MySQL 8.0.
-**Make sure to set your database collation to "utf8mb4_unicode_520_ci".**
+Minecraft 1.8.8: Confirmed to work with MariaDB but breaks with MySQL 8.0. Minecraft 1.17 and higher works with MySQL 8.0.
+
+- Make sure to set your database collation to "utf8mb4_unicode_520_ci".
+
 If you're getting "Specified key was too long; max key length is 767 bytes" or any other error make sure your database supports the "utf8mb4" charset (use utf8mb4_unicode_520_ci) otherwise it won't work. Also see this [StackOverflow](https://stackoverflow.com/questions/1814532/1071-specified-key-was-too-long-max-key-length-is-767-bytes) issue for solutions to upgrading your db driver.
 <br><br>
 ***
