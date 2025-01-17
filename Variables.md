@@ -22,7 +22,7 @@ For a tutorial on variables in variables/ folder, see [JavaScript Variables](Jav
 | {player_prefix} | Player's prefix from the server he is on. |
 | {player_server} | Player's server he is on. |
 | {player_afk} | Returns true or false if player is AFK. |
-| {player_ignoring_pms} | Returns true or false if player is ignoring private messages. |
+| `{player_is_ignoring_<type>}` | Returns true or false if player is ignoring the given toggle. See Toggle.Apply_On in settings.yml for available types. |
 | {player_vanished} | Returns true or false if player is vanished. |
 
 ## DiscordSRV variables
@@ -159,7 +159,7 @@ The variables below can be used with the PlaceholderAPI plugin anywhere, or, rem
 | {chatcontrol_player_suffix_section} | Similar to the one above, see {chatcontrol_player_nick_section} for what _section does. | 
 | {chatcontrol_reply_target} | Returns "none" or the /reply player if any. |
 | {chatcontrol_player_newcomer} | Returns "true" or "false" whether or not the player is newcomer. Newcomer limits are set in settings.yml. |
-| `{chatcontrol_is_ignoring_<mode>}` | Returns "true" or "false" if the player is ignoring the given mode via /toggle command. Modes available: `mail`, `announcement`, `me`, `pm`, `chat`, `soundnotify`.  |
+| `{chatcontrol_is_ignoring_<type>}` | Returns "true" or "false" if the player is ignoring the given mode via /toggle command. See Toggle.Apply_On for available types. |
 | `{chatcontrol_data_<key>}` | Returns a custom variable. This is set in rules with data-related operators, see [Rules](Rules). See rules/chat.rs for example (search for @bot name demo rule). |
 
 ## The '+' Plus Letter And Trailing Space Removal
