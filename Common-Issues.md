@@ -27,92 +27,60 @@ Read this to save hours waiting for our reply and fix common issues yourself qui
 ![a](https://i.imgur.com/24QKeeB.png)
 
 Set `enforce-secure-profile` to `false` in `server.properties` while the server is stopped.
-<br><br>
 
 ### 1.19+: Chat reporting / "This message is not secure"
 We send all messages as "system chat" so they cannot be reported to protect you privacy, sanity and freedom.
 
 The "This message is not secure" is Microsoft's way of misinformation to get as many people as possible to enable their anti-feature and you can ignore it safely. There's no way a message can be edited (unless by our rules) if it is sent out through ChatControl Red.
-<br><br>
 
-### How to recreate TownyChat?
-See this issue for a tutorial by @iRollNeed: https://github.com/kangarko/ChatControl-Red/issues/2880#issuecomment-2513653251
-<br><br>
-
-### Essentials / CMI nicks won't work
-Set Tag.Backward_Compatible to true in settings.yml.
-<br><br>
+### 1.16+: Using HEX/RGB colors
+Use MiniMessage syntax: `<#123456>`. Legacy colors like `&c` are still supported. Click [here](https://htmlcolorcodes.com/) for a color generator.
+**NB:** In chat, since ChatControl 11, you must use the MiniMessage `<#132456>` syntax regardless of options in Performance.
 
 ### /chc color is not applied to chat
-You must use {chat_color} and {chat_decoration} in your formats to apply chat colours to chat messages, for example:
+Write {player_chat_color} and {player_chat_decoration} to format used in the channel you are writing to in formats/ folder before the {message} to apply chat colours to the message. Example:
+
 ```yml
   message: 
-    Message: "&7:&r{chat_color}{chat_decoration}{message}"
+    Message: "&7:&r{player_chat_color}{player_chat_decoration}{message}"
 ```
-<br><br>
- 
-### How to use HEX colors (Minecraft 1.16+)?
-Use MiniMessage syntax such as `<#123456>`. Legacy colors like `&c` are still supported. Click [here](https://htmlcolorcodes.com/) for a cool RGB color generator.
 
-
-NB: In chat, since ChatControl 11, you must use the MiniMessage `<#132456>` syntax regardless of options in Performance.
-
-<br><br>
-
-### How to edit "Goal Reached" for Toast notifications?
+### Toasts: How to edit "Goal Reached" for toast notifications?
 ![a](https://i.imgur.com/EHORs3y.png)
 The Toast always starts with "Goal Reached". This is due to the nature of Minecraft. Toast notifications are not intended to be used for custom messages; they are there to show advancements and rewards. All you can customize is the text that comes afterwards and the icon (on some places only).
-<br><br>
 
-### Localization messages don't work after /chc reload?
-Restart the server, some messages cannot be changed unless you do a clean start.
-<br><br>
-
-### Toast Private Messages notifications spam the chat!
+### Toasts: Private messages notifications spam the chat!
 Disable the broadcasting of advancements via the command: `/gamerule announceAdvancements false`.
-<br><br>
 
-### My chat is being duplicated!
-This is a known issue if you have CMI, EssentialsChat, DeluxeChat, mcMMO party or anything else that sends chat. You need to tweak the other plugin to remove this issue. Before opening an issue with us, run a local test server on your computer with only ChatControl Red and your production settings installed (and DiscordSRV, if you use that) and only open a ticket if the problem remains.
-**Notice:** If you're using Discord with proxy, see [this](https://github.com/kangarko/ChatControl-Red/wiki/Discord#notes).
-<br><br>
+### Language messages don't change after /chc reload?
+Restart the server, some messages cannot be changed unless you do a clean start.
 
 ### How can I turn off automatic channel join/spy for ops?
 To disable automatically joining a channel, give yourself or your group negative `chatcontrol.autojoin.{channel}.{mode}` permission. Replace {channel} with your channel name. Replace {mode} with the mode you wish to disable (write, read), or use `chatcontrol.autojoin.*` to completely disable auto-joining.
-See [Permissions](Permissions) for help on giving negative permissions.
-<br><br>
 
 ### Players can speak when muted (e.g. using BanManager / LiteBans)
-Please see [this](Listener-Priorities) article on how to fix it.
-<br><br>
+See [this](Listener-Priorities) on how to fix it.
 
 ### My emoticons :) are just showing as ? / Unicodes / Special characters not working
-**I want » in the formatting but it shows as ?**
 ![a](https://i.imgur.com/DIZsbfN.png)
-Ensure you open and save all files using the right encoding and the right program, see [Use-Right-Encoding]Use-Right-Encoding(). You may need to regenerate your file in case the unicode letters have been corrupted by wrong encoding earlier. For unicode, you can also use the escape characters `\u2642`.
-Please also make sure to surround the message that contains these characters with quotes ("").
-**Important** — some systems will simply not work with unicode, such as Windows is known to be problematic with some configuration that is unknown to us. Best case you can speak to your hosting provider or try googling. Windows 10 should work for most of you, anything below may not. Also, if your system's language is using a different char set such as Chinese, Russian, Greek, Turkish, etc., then it may not work, you can try googling on how to enable unicode on your operating system. We unfortunately can't help since we have no idea.
-<br><br>
+
+1. Use a [compatible text editor](Use-Right-Encoding) when editing yml files.
+2. Put brackets "" around the message containing emojis if it's in a yml file.
+
+If your system's language is using a different char set such as Chinese, Russian, Greek, Turkish, etc., then it may not work, you can try googling on how to enable unicode on your operating system. We unfortunately can't help since we have no idea.
 
 ### The `<center>` prefix doesn't exactly centers chat when colors/Russian/Greek etc. special characters are used!
 Unfortunately this is the case of the free library extension we are using, anyone is encouraged to make a pull request to fix that: https://github.com/kangarko/Foundation/blob/master/src/main/java/org/mineacademy/fo/ChatUtil.java
-<br><br>
 
 ### I can't see join/quit messages, even though they were properly enabled and I don't ignore them!
 If you don't have any server resourcepack, make sure `Delay_Until_Resource_Pack_Loaded` is set to `false`, otherwise the plugin will try to listen for the PlayerResourcePackStatusEvent event to fire before sending these messages.
+
 _**Spoiler Alert:** it will never fire without a server resourcepack or without a plugin that handles resourcepacks, such as ItemsAdder or Force Resourcepacks._
-<br><br>
 
-### Magic color permission does not prevent players from typing and applying &k!
-The magic &k color has "obfuscated" permission name, give a negative "chatcontrol.color.obfuscated" permission instead.
-<br><br>
-
-### My format does not display hover/click/suggest command and other interactive elements!
-If you format is over 32,000 letters we need to remove those to avoid player from being kicked out. Set "Debug" key in settings.yml to "[component]" to see if there is a console message "Message to X was too large, removing interactive elements to avoid kick." when that happens. Try making your format smaller/less text. Unfortunately this is a hard limit of Spigot.
-<br><br>
 
 ### How to put brackets around the [item] variable so it shows "I hold [Stone]"?
 You need to adjust your Javascript in variables/item.yml slightly, here is an example:
+
 ````yaml
 Value: |-
     displayName();
@@ -135,6 +103,7 @@ Value: |-
       return "\&8[&d" + wordUtils.capitalize(name) + "\&8]";
     }
 ````
+
 # Discord 
 ### Discord integration does not work / stopped working!
 Set the "Debug" option in settings.yml file to "[discord]", restart your server completely (do not reload and do not use PlugMan) and notice the console message when that happens. It will give you instructions on how to fix that, or you can open a ticket and paste the messages there.
@@ -230,17 +199,23 @@ Ensure you are not vanished, we ignore vanished players by default.
 
 ### Join/switch/quit messages from proxy (bungeecord/waterfall/velocity) don't always show if in vanish?
 If you are using a plugin such as PremiumVanish, you can force vanished users to have their messages shown if they have the permission ``chatcontrol.bypass.reach`` 
+
 **IMPORTANT NOTE**
 The permission ``chatcontrol.bypass.reach`` also gives people the ability to talk to people who ignored them etc if this permission node is also assigned to the Spigot server. Permission checks to bypass players' ignored list, are done on the spigot server, and the permission check to make sure these messages (join/switch/quit) is sent, are done on the proxy server, so to ensure you do not give regular players the permission to bypass such features, you need to make sure to only assign it to the proxy.
+
 To assign a permission node just on proxy (bungeecord/waterfall/velocity) when using a permissions plugin like LuckPerms, this is the command you need to use (assuming you have LuckPerms on all of your servers linked to a database like MySQL or a similar setup).
+
 ``/luckpermsbungee group <group_name> permission set chatcontrol.bypass.range true server:<server_name>``
 ``<group_name>`` = group/rank name
 ``<server_name>`` = Server name as stated in your LuckPerms config on proxy.
+
 If you want to check the permissions, you can run these commands if using LuckPerms.
 Remembering, you want the permission to be "true" on proxy, but "false" OR "undefined" on your spigot servers, unless you are happy for that specific group to be able to talk to people who have them ignored, etc.
+
 **For proxy** ``/luckpermsbungee group <group_name> permission check chatcontrol.bypass.range``
+
 **For Bukkit** ``/luckperms group <group_name> permission check chatcontrol.bypass.range``
-<br><br>
+
 
 # Placeholders
 ### The {server_name} is wrong!
