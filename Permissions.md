@@ -13,7 +13,7 @@ One of the best parts about ChatControl is that, you can view the required permi
 **2) The magic &k color has "obfuscated" permission name, such as "chatcontrol.color.obfuscated".**
 
 ### TIP: Channel Permissions
-You can read more about channel permissions here: https://github.com/kangarko/ChatControl-Red/wiki/Channels#auto-join.
+You can read more about channel permissions here: https://github.com/kangarko/ChatControl/wiki/Channels#auto-join.
 
 ### TIP: Color Permissions
 For legacy colors use ``chatcontrol.color.{color}``, for hex colors use ``chatcontrol.hexcolor.{color_name}``
