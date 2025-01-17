@@ -1,4 +1,4 @@
-Using logs, you can see what happened in game while you were offline. If you have MySQL enabled, these logs will go directly to your database.
+Using logs, you can see what happened in game while you were offline. If you have remote database enabled (in database.yml), these logs will go directly to your database.
 
 ![logs](https://i.imgur.com/xnqgICe.gif)
 
