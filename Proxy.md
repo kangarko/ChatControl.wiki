@@ -40,6 +40,6 @@ Example for Velocity's velocity.toml:
 
 After a restart, you should now be able to use proxy features automatically. 
 
-Note that some proxy features must manually be enabled in settings.yml of ChatControl Red. 
+Note that some proxy features must manually be enabled in settings.yml of ChatControl. 
 
 You can also forward commands to proxy using "then proxyconsole" in [Rules](Rules) and [Messages](Messages) and "/chc forward" command.
