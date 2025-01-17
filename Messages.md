@@ -114,7 +114,7 @@ require receiver script player.getHandle().ping > 10
 ````
 
 #### `require sender variable <placeholder> <value>` and `require receiver variable <placeholder> <value>`
-See https://github.com/kangarko/ChatControl-Red/wiki/Rules#require-variable-placeholder-value.
+See https://github.com/kangarko/ChatControl/wiki/Rules#require-variable-placeholder-value.
 
 #### `require sender gamemode <survival/creative/adventure/spectate>` and `require receiver gamemode <survival/creative/adventure/spectate>`
 If player does not have the given gamemode, the message will not show. You can use | to specify multiple gamemodes.
