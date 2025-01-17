@@ -31,7 +31,7 @@ Set `enforce-secure-profile` to `false` in `server.properties` while the server 
 ### 1.19+: Chat reporting / "This message is not secure"
 We send all messages as "system chat" so they cannot be reported to protect you privacy, sanity and freedom.
 
-The "This message is not secure" is Microsoft's way of misinformation to get as many people as possible to enable their anti-feature and you can ignore it safely. There's no way a message can be edited (unless by our rules) if it is sent out through ChatControl Red.
+The "This message is not secure" is Microsoft's way of misinformation to get as many people as possible to enable their anti-feature and you can ignore it safely. There's no way a message can be edited (unless by our rules) if it is sent out through ChatControl.
 
 ### 1.16+: Using HEX/RGB colors
 Use MiniMessage syntax: `<#123456>`. Legacy colors like `&c` are still supported. Click [here](https://htmlcolorcodes.com/) for a color generator.
@@ -109,7 +109,7 @@ Value: |-
 Set the "Debug" option in settings.yml file to "[discord]", restart your server completely (do not reload and do not use PlugMan) and notice the console message when that happens. It will give you instructions on how to fix that, or you can open a ticket and paste the messages there.
 <br><br>
 
-### I cannot use @ mentions or my discord plugin broke when ChatControl Red is installed!
+### I cannot use @ mentions or my discord plugin broke when ChatControl is installed!
 When you send a message, by default we have to unsend it and send it again through our own system. This makes filtering functional but poses some limitations. You can turn this off in Discord section of settings.yml.
 <br><br>
 
@@ -155,7 +155,7 @@ Set Channels.Prevent_Spying to false, unfortunately some setups and plugins caus
 # Commands
 
 ### The vanilla `/msg` is conflicting with the ChatControl `/msg` command
-See our guide on [how to fix conflicting commands.](https://github.com/kangarko/ChatControl-Red/wiki/Conflicting-Commands)
+See our guide on [how to fix conflicting commands.](Conflicting-Commands)
 <br><br>
 
 
