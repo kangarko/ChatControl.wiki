@@ -1,9 +1,12 @@
 Read this to save hours waiting for our reply and fix common issues yourself quickly.
+
 # Read this first:
 1. No support for PlugMan or /reload. Always restart if having issues.
-2. No support for old versions. Use the latest version of ChatControl and its proxy addons.
-3. To edit your settings files, use a **UTF-8** compatible text editor. WordPad or Notepad are broken. Use Notepad++ or Sublime Text. Test different UTF-8 variants until you find one that works.
+2. If using proxy: Use the SAME ChatControl version on all servers.
+3. Use a [compatible text editor](Use-Right-Encoding) when editing yml files.
+
 ***
+
 # Known issues
 ## BungeeCord Known Issues
 - Using `<lang>`, `<font>` and `<selector>` will disconnect modern clients. This was reported when the backend server was 1.8.8 running ViaVersion.
