@@ -3,7 +3,8 @@ Read this to save hours waiting for our reply and fix common issues yourself qui
 # Read this first:
 1. No support for PlugMan or /reload. Always restart if having issues.
 2. If using proxy: Use the SAME ChatControl version on all servers.
-3. Use a [compatible text editor](Use-Right-Encoding) when editing yml files.
+3. If using remote database: Your db MUST support the "utf8mb4" charset (use utf8mb4_unicode_520_ci). See this [StackOverflow](https://stackoverflow.com/questions/1814532/1071-specified-key-was-too-long-max-key-length-is-767-bytes) issue for solutions.
+4. Use a [compatible text editor](Use-Right-Encoding) when editing yml files.
 
 ***
 
@@ -17,7 +18,6 @@ Read this to save hours waiting for our reply and fix common issues yourself qui
 ### MySQL database failure
 - Minecraft 1.8.8: Confirmed to work with MariaDB but breaks with MySQL 8.0. Minecraft 1.17 and higher works with MySQL 8.0.
 - Make sure to set your database collation to "utf8mb4_unicode_520_ci".
-- Your db MUST support the "utf8mb4" charset (use utf8mb4_unicode_520_ci). See this [StackOverflow](https://stackoverflow.com/questions/1814532/1071-specified-key-was-too-long-max-key-length-is-767-bytes) issue for solutions.
 
 <br><br>
 
