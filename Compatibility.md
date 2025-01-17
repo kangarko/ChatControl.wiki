@@ -25,6 +25,7 @@ MySQL or MariaDB with "utf8mb4" charset (use utf8mb4_unicode_520_ci) otherwise i
 | Folia | Officially supported with limitations due to missing APIs. ProtocolLib required. |
 | Spigot, Purpur, PandaSpigot, JesusSpigot, and other bro-Spigot forks | Supported on a best-effort basis. We recommend you stick with Paper. |
 | Craftbukkit | Supported for Minecraft <1.16. For newer versions, use Paper. |
+| Mohist/Other hybrids | Most likely unsupported & untested. |
 | Thermos/Cauldron 1.7.10 | Support with limitations due to missing APIs. |
 
 ## Minecraft Version
