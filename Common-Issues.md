@@ -3,7 +3,7 @@ Read this to save hours waiting for our reply and fix common issues yourself qui
 # Important:
 
 1. No support for PlugMan or /reload. Always restart if having issues.
-2. If using proxy: Use the SAME ChatControl version on all servers.
+2. If using proxy: Use the SAME ChatControl version on all servers. Use the SAME Server_Name as in velocity.toml (**case sensitive**) or bungee's config.yml.
 3. If using remote database: Your db MUST support the "utf8mb4" charset (use utf8mb4_unicode_520_ci). See this [StackOverflow](https://stackoverflow.com/questions/1814532/1071-specified-key-was-too-long-max-key-length-is-767-bytes) issue for solutions.
 4. Use a [compatible text editor](Use-Right-Encoding) when editing yml files.
 5. BungeeCord: Using `<lang>`, `<font>` and `<selector>` will disconnect modern clients. This was reported when the backend server was 1.8.8 running ViaVersion.
