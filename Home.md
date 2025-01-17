@@ -10,7 +10,7 @@ This documentation covers everything from you using ChatControl for the first ti
 See what is required to run ChatControl properly.
 
 ### [Changelog](wiki/Changelog)
-What's new between ChatControl Pro and ChatControl Red and how to upgrade. We skipped the 9th generation intentionally.
+What's new between ChatControl Pro and ChatControl and how to upgrade. We skipped the 9th generation intentionally.
 
 # The Basics
 
