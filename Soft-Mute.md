@@ -46,7 +46,7 @@ _This will depend on the permissions plugin that you use, in this example, I wil
 As I cannot find an easy solution to check a player's permissions who may be offline using a toggleable command, I have provided a
 ``/softmute on`` and ``/softmute off`` solution instead.
 
-In your ``command.rs`` file in ``/ChatControl-Red/Rules`` you will want to add one of the following...
+In your ``command.rs`` file in ``/ChatControl/Rules`` you will want to add one of the following...
 
 ```
 # Telling user how to use /softmute, if used incorrectly
