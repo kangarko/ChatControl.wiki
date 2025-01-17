@@ -18,8 +18,6 @@ Illegal distribution will lead to legal action.
 
 If you have not purchased ChatControl, you are not entitled to support.
 
-We might ask you for a proof of purchase (a receipt), excuses such as "I deleted my PayPal" are not valid.
-
 <u>Discord is for volunteer-based support only.</u>
 
 <u>To contact our developers, report bugs, you need to open a ticket on Github.</u>
