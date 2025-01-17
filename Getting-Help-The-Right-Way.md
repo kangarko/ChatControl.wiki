@@ -3,7 +3,7 @@ If you have a question or a bug to report, this page guides you on how to get th
 
 # Where To Get Help
 
-1. **To get the official support given by developers**, [open a ticket on GitHub](https://github.com/kangarko/ChatControl-Red/issues).
+1. **To get the official support given by developers**, [open a ticket on GitHub](https://github.com/kangarko/ChatControl/issues).
 2. **To chat with our volunteers and community**, [join our Discord](https://mineacademy.org/discord).
 
 
