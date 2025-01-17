@@ -38,7 +38,7 @@ Now open up config.yml in plugins/DiscordSRV. Insert `, "channel-name": "channel
 
 ![discord channels json](https://i.imgur.com/JDCIaZY.png)
 
-### 5) Link channels in ChatControl Red
+### 5) Link channels in ChatControl
 
 Finally, open ChatControl's settings.yml, go to Channels.List section and paste the channel's ID to the Discord_Channel_Id key for channels you want connected.
 
