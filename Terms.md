@@ -14,7 +14,11 @@ Illegal distribution will lead to legal action.
 
 <u>You can decompile our plugins to learn but you cannot copy paste or use our code in plugins you publish online.</u>
 
-## 2. Support is only given on GitHub.
+## 2. Support is only given to paid customers and only on GitHub.
+
+If you have not purchased ChatControl, you are not entitled to support.
+
+We might ask you for a proof of purchase, excuses such as "I deleted my PayPal" are not valid.
 
 <u>Discord is for volunteer-based support only.</u>
 
