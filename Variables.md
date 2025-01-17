@@ -21,9 +21,9 @@ For a tutorial on variables in variables/ folder, see [JavaScript Variables](Jav
 | {player_group} | Player's group from permission plugin installed on his server. |
 | {player_prefix} | Player's prefix from the server he is on. |
 | {player_server} | Player's server he is on. |
-| {player_afk} | Returns true or false if player is AFK. |
+| {player_is_afk} | Returns true or false if player is AFK. |
 | `{player_is_ignoring_<type>}` | Returns true or false if player is ignoring the given toggle. See Toggle.Apply_On in settings.yml for available types. |
-| {player_vanished} | Returns true or false if player is vanished. |
+| {player_is_vanished} | Returns true or false if player is vanished. |
 
 ## DiscordSRV variables
 
