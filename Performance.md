@@ -1,9 +1,10 @@
-ChatControl Red is a highly-performant and well-optimized plugin _IF_ you understand how it works and configure it with respect to your hardware and player base.
+ChatControl is an extremely optimized plugin, if you understand how it works and configure it with respect to your hardware and player base.
 
 ## What Affects Performance
 
-The magic lays in the word "if". For example: For every chat message, we have to iterate through each word, here's some operations we do to illustrate:
+The magic lays in the word "if". For example: For every chat message, we have to do the following:
 
+* Compile each format part
 * Add gradients if used
 * Launch JavaScript if format conditions are used
 * Replace variables, including JavaScript ones
@@ -11,12 +12,18 @@ The magic lays in the word "if". For example: For every chat message, we have to
 * Log the message
 * Send it to spies (where some of the above re-applies again)
 
+All of this is up to you and can be completely disabled. 
+
 That's just an illustration for what happens with each chat message. Below you'll find the other parts of the plugin that are heavily affected based on your configuration:
 
 * Rules (rules/ folder) — their amount, conditions AND each regex 
 * Formats (formats/ folder) - each format option such as JavaScript conditions
 * Messages (messages/ folder) - their amount and conditions
 * Variables (variables/ folder) - their amount and conditions
+
+ALL of this is up to you and can be completely disabled. Saying that ChatControl has poor performance while having a huge inefficient regular expressions, hundreds of format parts with javascript conditions running on a mediocre hardware is false. 
+
+The plugin's performance is 80% dependent on you, so please review the above sections and configure carefully. 
 
 ## Optimizing Performance
 
