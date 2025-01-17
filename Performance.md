@@ -22,14 +22,14 @@ That's just an illustration for what happens with each chat message. Below you'l
 
 Here's quick tips to toggle in your settings.yml to improve ChatControl's performance:
 
+* See the Performance section and disable all keys there for maximum performance.
 * **Rules.Case_Insensitive** set to false: Disables the "match" operator evaluating messages case insensitively. 
 * **Private_Messages.Toasts** set to false: Disable write/read disk operations from showing Advancements (as popups). Notable performance boost.
-* **Messages.Async** set to "[join, death, timed]": Moves showing messages off of the main thread. Please see the command above that key for known issues and wontfixes with this!
 
-### Non-MySQL users: High CPU drain when on player quit
-This is caused by data.db being saved when players disconnect, resulting in lag if you have a large data.db (you can just open it with Notepad++ to inspect).
+### ProtocolLib
+If ProtocolLib.Enabled is on true in settings.yml, each message needs to be decoded and saved. This is NOT done nor can be improved by us since we rely on ProtocolLib APIs which further call NMS and Adventure. 
 
-You could in worst case just remove data.db or decrease Clear_Data_If_Inactive. Removing data.db would reset player channel options, their nicks, chat colors etc. **I highly recommend enabling MySQL**, as we handle data loading/saving asynchronously when using it.
+This is to support the [X] message removal feature. On servers with heavy chat load or crap hardware this will show on timings. You can disable this feature.
 
 ### Rules
 
