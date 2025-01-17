@@ -191,14 +191,14 @@ aliases:
   - []
 ```
 to commands.yml in server directory to fix this.
+
 # Join, Quit, Death and Timed Messages
-### Join messages are not shown!
-Ensure you are not vanished, we ignore vanished players by default. 
-> If you have SpectatorOnLogin in your CMI plugin, set this to false, since CMI will tell us the player is vanished and we won't show the message otherwise.
-<br><br>
 
 ### Join/switch/quit messages from proxy (bungeecord/waterfall/velocity) don't always show if in vanish?
+
 If you are using a plugin such as PremiumVanish, you can force vanished users to have their messages shown if they have the permission ``chatcontrol.bypass.reach`` 
+
+If you have SpectatorOnLogin in your CMI plugin, set this to false, since CMI will tell us the player is vanished and we won't show the message otherwise.
 
 **IMPORTANT NOTE**
 The permission ``chatcontrol.bypass.reach`` also gives people the ability to talk to people who ignored them etc if this permission node is also assigned to the Spigot server. Permission checks to bypass players' ignored list, are done on the spigot server, and the permission check to make sure these messages (join/switch/quit) is sent, are done on the proxy server, so to ensure you do not give regular players the permission to bypass such features, you need to make sure to only assign it to the proxy.
