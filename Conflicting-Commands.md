@@ -17,7 +17,7 @@ To resolve this, you can:
 
 # Guide On How To Resolve Command Conflicts!
 This guide will show you how to override vanilla commands in ``commands.yml``<br>
-If this is not what you need help with, check out [common-issues with commands](https://github.com/kangarko/ChatControl-Red/wiki/Common-Issues#commands)!
+If this is not what you need help with, check out [common-issues with commands](https://github.com/kangarko/ChatControl/wiki/Common-Issues#commands)!
 <br><br><br>
 ## Step 1. Find The Commands Namespacing.
 Open ``/plugins/ChatControlRed/settings.yml``, this will help you work out the ``command namespacing`` syntax for the conflicting commands, which is needed in **STEP 3**.<br><br>
