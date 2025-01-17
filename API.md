@@ -27,6 +27,6 @@ You can now use the party in the Party key in Channels.List in settings.yml to t
 
 ## API classes
 
-Here's our single API package. You can start in the ChatControlAPI class. Since we're not obfuscated, you'll get full unlimited access to all other parts of the plugin outside the api package.
+We recommend you use a Java decompiler such as jd_gui to view our plugin's packages, since they are not obfuscated. Here is an overview of our API package:
 
-![API](https://i.imgur.com/fLzx4x8.png)
+![API](https://i.imgur.com/Ivs0kJm.png)
