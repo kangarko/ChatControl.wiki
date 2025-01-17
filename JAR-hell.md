@@ -2,6 +2,9 @@ Your Minecraft server comes with many utility libraries. Some plugin developers 
 
 For example, the Adventure library is shipped since Paper 1.16 in the server jar. Its Java package, the unique location, is "net.kyori.adventure". 
 
+# Known broken plugins:
+- [ValioBungee](https://github.com/ProxioDev/ValioBungee/releases/tag/0.12.5) - As of 0.12.5 they incorrectly shade net.kyori.adventure without relocation into their .jar.
+
 ## Shading a library in a plugin's jar
 
 When you're developing a plugin, there's no need to include Adventure if you only plan to support Paper 1.16. However, should you wish to support Spigot, or legacy Minecraft versions, you need to bundle the library in your jar.
