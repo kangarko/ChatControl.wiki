@@ -22,4 +22,4 @@ Make sure you save the language file in UTF-8 encoding. See [Encoding](https://g
 
 ### Removing prefixes such as [X] or [!]
 
-You can either remove them completely in language file (search for "prefix-"), or prepend messages that should not have them added with "@noprefix" such as [this example](https://i.imgur.com/3xkIOfS.png).
+You can either remove them completely in language file (search for "prefix-"), or prepend messages that should not have them added with "@noprefix".
