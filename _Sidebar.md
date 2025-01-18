@@ -1,3 +1,5 @@
+* [Home](Home)
+
 **Installation**
 * [Compatibility](Compatibility)
 * [Installation](Installation)
