@@ -1,4 +1,4 @@
-![a](https://i.imgur.com/8z8Je6t.png)
+![a](https://i.imgur.com/0nQDL7V.png)
 
 ## Welcome to the ChatControl Wiki! 
 
