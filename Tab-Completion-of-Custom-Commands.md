@@ -30,8 +30,8 @@ In the second example, we simply redirect typing ``/adminchat`` to ``/channel se
 You don't need to make any other changes unless you'd like ChatControl to manage this command. <br><br>
 
 ## Step 2) Create Command Rule _(optional)_
-**Skip this step if you have the command in ``commands.yml`` which does NOT use the ``/dummy`` command.**<br>
-**Based on the setup in Step 1, these rules were made for the ``/staffchat`` command**<br><br>
+**You can skip this step if you have the actual command in ``commands.yml`` which does NOT use the ``/dummy`` command.**<br>
+**Based on the setup in Step 1, these rules were made for the ``/staffchat`` command, as we have ``/adminchat`` fully functional within that file already.**<br><br>
 
 Rules have been added to ``/plugins/ChatControl/rules/command.rs``<br>
 Which allows ChatControl to manage how this command functions.<br>
@@ -54,9 +54,7 @@ require channel staff write
 then command channel join standard write
 then deny
 ```
-
-Note: As this is not needed if using the "/dummy" command provided by ChatControl.<br><br>
-**Failure to add ``then deny`` will result in the command from ``commands.yml`` also being executed.**
+**Failure to add ``then deny`` will result in the command from ``commands.yml`` also being executed, however, this isn’t an issue when using /dummy in commands.yml.**
 <br><br><br>
 
 ---
