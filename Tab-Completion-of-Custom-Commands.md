@@ -2,8 +2,9 @@ Making your custom commands you created in rules/commands.rs show via tab comple
 
 Thanks to @TheIntolerant for contributing!
 
-## Solution 1: Use /dummy in the ``commands.yml``
-Open the ``commands.yml`` file in the root/server directory and use the "/dummy" command to route your custom command.
+# Solution 1: Use /dummy in the ``commands.yml``
+## Step 1)
+Open the ``commands.yml`` file in the root/server directory and use the "/dummy" command to route your custom command OR add the actual command.
 
 ```yml
 command-block-overrides: []
@@ -17,20 +18,23 @@ aliases:
   - channel send admin $1-
 ```
 <br>
+The "/dummy" command is provided by ChatControl and does NOTHING! This command was created to allow people to register commands in this file while using ChatControl rules to manage the command itself.<br><br>
 
-### First example
-In the first example, `/staffchat` command, uses "/dummy" which is a registered command by ChatControl that does nothing. This is useful when you want ChatControl to manage how that command functions using rules. See below for an example of how you could do this. 
+
+### Explanation for ``/staffchat`` command <br>
+In the first example, ``/staffchat`` command, uses "/dummy" which is a registered command by ChatControl that does nothing. This is useful when you want ChatControl to manage how that command functions using rules. See below for an example of how you could do this. 
 <br><br>
 
-### Second example
-In the second example, we simply redirect typing `/adminchat` to `/channel send admin <message>` <br>
-Nothing more is needed unless you wish for ChatControl to manage this command. <br>
-To add rules for this command, go to this location: ``/plugins/ChatControl/rules/command.rs`` <br>
-<br><br>
+### Explanation for ``/adminchat`` command <br>
+In the second example, we simply redirect typing ``/adminchat`` to ``/channel send admin <message>`` <br>
+You don't need to make any other changes unless you'd like ChatControl to manage this command. <br><br>
 
-### Reference for how you could set up "/staffchat" using ChatControl rules. <br>
-The following needs to be added here ``/plugins/ChatControl/rules/command.rs`` <br>
-This allows ChatControl to manage how this command functions.<br>
+## Step 2) Create Command Rule _(optional)_
+**Skip this step if you have the command in ``commands.yml`` which does NOT use the ``/dummy`` command.**<br>
+**Based on the setup in Step 1, these rules were made for the ``/staffchat`` command**<br><br>
+
+Rules have been added to ``/plugins/ChatControl/rules/command.rs``<br>
+Which allows ChatControl to manage how this command functions.<br>
 ```
 # If the user is WRITING in the STANDARD channel, this rule
 # will switch the user to the STAFF channel.
@@ -51,12 +55,13 @@ then command channel join standard write
 then deny
 ```
 
-Note: Due to the ``then deny`` operator, the alias in ``commands.yml`` won't ever execute the command you put in ``commands.yml``.<br>
-However, this is not needed if using the "/dummy" command provided by ChatControl.<br><br>
+Note: As this is not needed if using the "/dummy" command provided by ChatControl.<br><br>
 **Failure to add ``then deny`` will result in the command from ``commands.yml`` also being executed.**
 <br><br><br>
 
-## Solution 2 (Simple to Complex)
+---
+
+# Solution 2: Use a third-party plugin.
 Use a third-party plugin, which can "register commands" or create "custom commands". The level of complexity will depend on the plugin you choose to use. Usually, these plugins should register the commands making them work with tab completion! However, it will be up to you to work out if a plugin does this or not by testing it yourself.<br><br>
 For example, [CustomCommands](https://www.spigotmc.org/resources/customcommands-new-1-19-tab-completion-in-game-configs-edition.14363/). Please note, this is developed by someone else! If you need help you will need to contact them!
 
