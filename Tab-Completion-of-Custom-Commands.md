@@ -31,10 +31,10 @@ You don't need to make any other changes unless you'd like ChatControl to add ad
 
 ## Step 2) Create Command Rule _(optional)_
 **You can skip this step if you have the actual command in ``commands.yml``.**<br><br>
-Based on the setup in Step 1, we are making rules for the ``/staffchat`` command as it is using the /dummy command to manage how the command functions otherwise the command will do **nothing**.<br><br>
+Based on the setup in Step 1, we are making rules for the ``/staffchat`` command as it is using the “/dummy” command in the commands.yml file and requires rules for the command to function. <br><br>
 
 Add your specific rules to ``/plugins/ChatControl/rules/command.rs``<br>
-Which allows ChatControl to manage how this command functions.<br>
+Which allows ChatControl to manage how this command functions, see below for an example.<br>
 ```
 # If the user is WRITING in the STANDARD channel, this rule
 # will switch the user to the STAFF channel.
