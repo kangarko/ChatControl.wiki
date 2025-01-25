@@ -27,11 +27,11 @@ In the first example, ``/staffchat`` command, uses "/dummy" which is a registere
 
 ### Explanation for ``/adminchat`` command <br>
 In the second example, we simply redirect typing ``/adminchat`` to ``/channel send admin <message>`` <br>
-You don't need to make any other changes unless you'd like ChatControl to manage this command. <br><br>
+You don't need to make any other changes unless you'd like ChatControl to add additional functionality to this command. <br><br>
 
 ## Step 2) Create Command Rule _(optional)_
 **You can skip this step if you have the actual command in ``commands.yml``.**<br><br>
-**Based on the setup in Step 1, we are making rules for the ``/staffchat`` command as it is using the /dummy command to manage how the command functions otherwise the command will do **nothing**.<br><br>
+Based on the setup in Step 1, we are making rules for the ``/staffchat`` command as it is using the /dummy command to manage how the command functions otherwise the command will do **nothing**.<br><br>
 
 Add your specific rules to ``/plugins/ChatControl/rules/command.rs``<br>
 Which allows ChatControl to manage how this command functions.<br>
