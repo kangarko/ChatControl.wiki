@@ -3,6 +3,7 @@
 **Installation**
 * [Compatibility](Compatibility)
 * [Installation](Installation)
+* [Upgrading to 11](Upgrading-to-11)
 * [Proxy (BungeeCord/Velocity)](Proxy)
 * [Discord](Discord)
 * [Supported Plugins](Hooks)
