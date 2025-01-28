@@ -4,7 +4,10 @@ I recoded about 70% of the plugin, brought full Adventure and MiniMessage suppor
 
 # Upgrading
 
-## From ChatControl Free, Pro or v8
+## Upgrading From ChatControl Pro (8, 9)
+Please use ChatControl 10 first, then upgrade to 11.
+
+## From ChatControl Free
 Not possible except for /rules, although specifically for these archaic versions some operators might have been changed. You will be informed in the console about this.
 
 ## From ChatControl 10:
