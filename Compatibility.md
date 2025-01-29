@@ -40,8 +40,8 @@ You can run ChatControl on the following Minecraft versions below. Please note t
 | 1.19.x | Native. |
 | 1.18.x | Native. |
 | 1.17.x | Native. |
-| 1.16.x | Native. |
-| 1.15.x | Native. |
+| 1.16.x | Possibly unsupported due to a class path conflict, see [#3048](https://github.com/kangarko/ChatControl/issues/3048). If you purchased already and it's broken, contact us at mineacademy.org/contact to get a full refund. |
+| 1.15.x | Possibly unsupported due to a class path conflict, see [#3048](https://github.com/kangarko/ChatControl/issues/3048). If you purchased already and it's broken, contact us at mineacademy.org/contact to get a full refund. |
 | 1.14.x | Native. |
 | 1.13.x | Native. |
 | 1.12.x | Native. |
