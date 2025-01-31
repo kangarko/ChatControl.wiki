@@ -1,9 +1,12 @@
+Some plugin developers improperly shade libraries which are already shipped with modern server versions without relocating them, breaking our plugin.
+
+If you were sent here, try loading ChatControl WITHOUT ANY OTHER PLUGINS on your server. If it loads properly, add the plugins one-by-one until you find the culprit, then read this page and in most cases you'll need to contact the other developer to fix their bad coding practices.
+
+## Explainer for beginners
+
 Your Minecraft server comes with many utility libraries. Some plugin developers use them in writing their plugins, however they include them in their plugin jar in a wrong way, causing conflicts.
 
 For example, the Adventure library is shipped since Paper 1.16 in the server jar. Its Java package, the unique location, is "net.kyori.adventure". 
-
-# Known broken plugins:
-- [ValioBungee](https://github.com/ProxioDev/ValioBungee/releases/tag/0.12.5) - As of 0.12.5 they incorrectly shade net.kyori.adventure without relocation into their .jar.
 
 ## Shading a library in a plugin's jar
 
