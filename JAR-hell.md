@@ -34,7 +34,7 @@ Here is an example of DiscordSRV, a well-made plugin shading the Adventure libra
 
 ## The solution is simple
 
-Plugin developers need to configure their favorite tool like Maven or Gradle to relocate the dependencies they shade into a unique package, ideally prefixed with their own package name.
+Plugin developers need to configure their favorite tool like Maven or Gradle to **relocate the library** they shade into the plugin jar to be contained in a unique package, ideally prefixed with their own package name.
 
 * Maven class relocation: https://maven.apache.org/plugins/maven-shade-plugin/examples/class-relocation.html
 * Gradle task relocation: https://gradleup.com/shadow/configuration/relocation/
