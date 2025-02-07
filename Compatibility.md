@@ -17,6 +17,9 @@ MySQL or MariaDB with "utf8mb4" charset (use utf8mb4_unicode_520_ci) otherwise i
 ## Proxy (BungeeCord/Waterfall, Velocity, Redis etc.)
 * See [Proxy](Proxy) page.
 
+## Redis
+Proxy addons have Redis support, however my knowledge of their API is limited and so is my time into this integration. Since we're open source, new feature suggestions will be added on a PR basis.
+
 ## Server Mod
 
 | Server Distribution | Compatibility |
