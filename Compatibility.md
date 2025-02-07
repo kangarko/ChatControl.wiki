@@ -18,7 +18,7 @@ MySQL or MariaDB with "utf8mb4" charset (use utf8mb4_unicode_520_ci) otherwise i
 * See [Proxy](Proxy) page.
 
 ## Redis
-Proxy addons have Redis support, however my knowledge of their API is limited and so is my time into this integration. Since we're open source, new feature suggestions will be added on a PR basis.
+Proxy addons have Redis support, however my knowledge of their API is limited. Chat and data sync (i.e. /list command) is confirmed to sync properly. For further features, contributions are welcome as we're now open source.
 
 ## Server Mod
 
