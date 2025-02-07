@@ -14,7 +14,7 @@ MySQL or MariaDB with "utf8mb4" charset (use utf8mb4_unicode_520_ci) otherwise i
 ## Supported Plugins
 * See [Hooks](Hooks) page.
 
-## Proxy (BungeeCord/Waterfall, Velocity, Redis etc.)
+## Proxy (BungeeCord/Waterfall, Velocity)
 * See [Proxy](Proxy) page.
 
 ## Redis
