@@ -7,6 +7,10 @@ Rules are used to match [advertisements](https://mineacademy.org) in messages, s
 ### New: Introducing web-based rules creator
 Do you have a list of words you want to block? Simply visit [https://app.mineacademy.org/chatcontrol-rules-generator](https://app.mineacademy.org/chatcontrol-rules-generator) and turn them into regex-based, effective rules!
 
+### Clickable links:
+
+Use MiniMessage click event, [use this tool for simple setup](https://webui.advntr.dev/). For example: `Visit <click:open_url:'https://google.com'>google.com</click>`
+
 ***
 
 How they work is that they are simple regular expressions that we test against every message. When matched, they can execute numerous operators you define. The rules/ folder contains files for all aspects of the game:
