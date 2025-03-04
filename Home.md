@@ -1,1 +1,1 @@
-## The documentation has been moved to [docs.mineacademy.org](https://docs.mineacademy.org)
+## The documentation has been moved to [docs.mineacademy.org](https://docs.mineacademy.org/chatcontrol)
